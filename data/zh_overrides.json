@@ -1,0 +1,277 @@
+{
+ "C-FX-31": {
+  "about": [
+   "<p>开放权重模型让企业无需从零开始预训练：开发者可以基于开放权重起步，把资源集中投入自有数据，构建专有模型。</p>",
+   "<p>本课程完整走一遍自定义 Nemotron 模型的开发流程——通过继续预训练完成领域适配，使用多种技术进行后训练，再到推理优化。你将亲手实践模型定制的全生命周期，并了解每个阶段背后的 NVIDIA 软件栈。完成后，你能够针对具体问题选择合适的技术、执行并评估结果，并把模型部署到生产环境。</p>"
+  ],
+  "objectives": [
+   "<ul><li>说明开放模型在 AI 生态中的作用，以及企业定制开放模型所能获得的价值</li><li>通过生成合成预训练数据并配置继续预训练任务，让 Nemotron 模型适配新领域</li><li>使用监督微调、LoRA、可验证奖励强化学习与同策略蒸馏对 Nemotron 进行后训练，构建训练环境并大规模运行强化学习</li><li>针对给定问题、数据集与算力预算，选择合适的定制技术（继续预训练、监督微调、LoRA、可验证奖励强化学习或同策略蒸馏）</li><li>通过量化与蒸馏优化定制模型，将其部署在兼容 OpenAI 的端点之后，并通过多模型路由满足成本与延迟目标</li></ul>"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "C-MF-03": {
+  "about": [
+   "<p>本课程围绕工业资产生命周期管理场景，讲解如何用 NVIDIA NeMo Agent Toolkit（NAT）从零构建可观测、可扩展的多智能体工作流。课程使用 NASA 涡轮风扇发动机时序数据集，带你理解智能体配置、工具定义与评测框架等 NAT 核心机制，并通过可观测性与监控能力，定位端到端工作流中的延迟瓶颈与准确率问题。</p>"
+  ],
+  "objectives": [
+   "<ul><li>使用 NAT 与 NASA 涡轮风扇发动机时序数据集，从零开发多智能体工作流</li><li>通过智能体配置、工具定义与评测框架等 NAT 特性，理解多智能体方案的内部机制</li><li>增强方案能力：修改现有工具定义、添加新工具，并通过提示工程改进效果</li><li>利用可观测性与监控特性，获得端到端工作流的细粒度可见性，识别延迟瓶颈与准确率问题</li></ul>"
+  ],
+  "topics": [
+   "<ul><li>NVIDIA NeMo Agent Toolkit（NAT）</li><li>NVIDIA NV-Tesseract 时序基础模型</li></ul>"
+  ],
+  "outline": [
+   {"part": "课程介绍", "time": "", "items": ["与讲师见面", "在 learn.nvidia.com/join 创建账户"]},
+   {"part": "构建可观测、可扩展的多智能体工作流", "time": "", "items": ["代理式工作流简介", "NVIDIA NeMo Agent Toolkit（NAT）", "数据检索与绘图工具", "深入工作流与数据输出", "动手练习"]},
+   {"part": "休息", "time": "60 分钟", "items": []},
+   {"part": "可观测性与监控", "time": "", "items": ["可观测性指标与工具", "配置与绘图调整", "长链查询与文档观测", "动手练习"]},
+   {"part": "休息", "time": "15 分钟", "items": []},
+   {"part": "NAT 评测", "time": "", "items": ["评测动机与 NAT 自定义评估器", "时序分析", "NVIDIA NV-Tesseract", "动手练习"]},
+   {"part": "总结回顾", "time": "", "items": ["回顾关键要点并答疑", "完成测评以获得证书", "填写课程问卷"]}
+  ],
+  "prerequisites": ["<ul><li>具备 Python 基础</li></ul>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "C-FX-29": {
+  "about": [
+   "<p>AI 智能体会读取文件、调用 API、运行代码，并代表用户跨系统执行操作。每增加一个工具、数据源或权限，既扩展了智能体的能力，也扩大了攻击者可以触及的范围。</p>",
+   "<p>本课程覆盖智能体 AI 安全从攻击到防御的完整过程：说明智能体如何构建、攻击者如何瞄准它们，以及分层防御与负责任的部署实践如何降低风险。动手实验把这些理念应用到你亲手构建、攻击并防御的小型智能体系统上。</p>"
+  ],
+  "objectives": [
+   "<ul><li>用威胁模型与对手画像描述智能体系统的安全轮廓</li><li>识别智能体的组成部件，以及部件之间的信任边界</li><li>认识针对智能体系统的主要攻击类别及其成立条件</li><li>比较不同防御措施能阻止什么、仍暴露什么，并将它们分层组合</li><li>规划负责任的部署，落实问责、透明与可审计</li></ul>"
+  ],
+  "topics": ["<p>课程按六个部分展开，从安全基础一直到最终测评。</p>"],
+  "outline": [
+   {"part": "0. 安全基础", "time": "", "items": ["系统保护什么，以及如何被攻破", "安全属性与对应威胁", "信任边界与威胁建模"]},
+   {"part": "1. AI 智能体的解剖与维度", "time": "", "items": ["模型、执行框架、工具、记忆与权限", "塑造智能体能力与风险的设计维度", "实验：给编码智能体一个任务，再把工作拆分给一个小型智能体团队"]},
+   {"part": "2. 攻击向量分类", "time": "", "items": ["对手画像：从外部攻击者到用户与内部人员", "提示注入、工具投毒、记忆与数据投毒、供应链攻击", "实验：分别从外部、以用户身份、从内部攻击你的智能体系统"]},
+   {"part": "3. 现有防御机制", "time": "", "items": ["运行时防护：护栏、监控与人工监督", "安全设计、身份与访问管理、加固", "实验：把智能体系统限制在沙箱中，再对每项防御重放攻击"]},
+   {"part": "4. 构建负责任的智能体系统", "time": "", "items": ["问责、透明与可审计", "风险评估、事件响应与持续监督", "实验：测试权限如何在智能体之间传递，并为你使用的系统规划一次审查"]},
+   {"part": "5. 总结与测评", "time": "", "items": ["课程关键要点", "进一步学习资源", "针对你所构建、攻击与防御的系统完成最终测评"]}
+  ],
+  "prerequisites": ["<ul><li>熟悉大语言模型</li><li>了解智能体系统基础</li><li>了解网络安全基础</li></ul>", "<p>涉及工具：Python、JupyterLab、OpenAI Codex、NVIDIA OpenShell。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "C-FX-06": {
+  "about": [
+   "<p>本课程讲解如何基于 NVIDIA Riva 与 NeMo 构建端到端对话式 AI 应用：覆盖 ASR 语音识别、NLP 与 TTS 语音合成的完整流水线，并把应用部署到 Kubernetes 集群。课程从音频到频谱图再到文本的 ASR 示例入手，逐步深入到模型定制与生产级部署。</p>"
+  ],
+  "objectives": [
+   "<ul><li>在 Riva 上定制并部署 ASR 与 TTS 模型</li><li>在 Riva 上构建并部署包含 ASR、NLP 与 TTS 模型的端到端对话式 AI 流水线</li><li>使用 Helm Chart 在 Kubernetes 集群中部署可扩展的生产级对话式 AI 应用</li></ul>"
+  ],
+  "topics": ["<ul><li>对话式 AI 简介</li><li>定制对话式 AI 流水线</li><li>推理与部署</li></ul>"],
+  "outline": [
+   {"part": "课程介绍", "time": "", "items": ["与讲师见面", "在 courses.nvidia.com/join 创建账户"]},
+   {"part": "对话式 AI 简介", "time": "", "items": ["完成 ASR 模型示例：从音频到频谱图再到文本", "探索解码器、定制方法与更多模型，包括逆文本归一化（ITN）、标点与大小写、语种识别", "部署 Riva ASR"]},
+   {"part": "休息", "time": "60 分钟", "items": []},
+   {"part": "定制对话式 AI 流水线", "time": "", "items": ["探索频谱图生成器模型与声码器模型", "使用文本归一化与字素到音素（G2P）转换定制发音", "在 Riva 中部署完整的 ASR-NLP-TTS 定制流水线"]},
+   {"part": "休息", "time": "15 分钟", "items": []},
+   {"part": "推理与部署挑战", "time": "", "items": ["理解推理部署流程", "分析非功能性需求及其影响", "使用 Helm Chart 在 Kubernetes 集群中部署对话式 AI 应用"]},
+   {"part": "休息", "time": "15 分钟", "items": []},
+   {"part": "总结回顾", "time": "", "items": ["回顾学习要点并答疑", "完成测评以获得证书", "填写课程问卷", "了解如何搭建自己的 AI 应用开发环境"]}
+  ],
+  "prerequisites": [],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "C-TC-01": {
+  "about": [
+   "<p>本课程面向网络安全、金融欺诈、产品缺陷与设备健康等场景，讲解如何训练并部署 AI 模型来自动定义“正常行为”、快速识别异常。你将使用 GPU 加速的 XGBoost、自编码器与 GAN，在有标签和无标签数据上构建、训练并评估异常检测模型。</p>"
+  ],
+  "objectives": [
+   "<ul><li>使用 XGBoost、自编码器与 GAN 准备数据，并构建、训练和评估模型</li><li>在有标签与无标签数据集中检测异常</li><li>无论原始数据是否有标签，都能把异常分类到多个类别</li></ul>"
+  ],
+  "topics": ["<ul><li>技术栈：NVIDIA RAPIDS、XGBoost、TensorFlow、Keras、pandas、自编码器、GAN</li><li>先修：具备使用 Python 的专业数据科学经验；有训练深度神经网络的经验</li></ul>"],
+  "outline": [
+   {"part": "课程介绍", "time": "", "items": ["与讲师见面", "在 courses.nvidia.com/join 创建账户"]},
+   {"part": "使用 GPU 加速 XGBoost 检测网络数据异常", "time": "", "items": ["使用提供的数据集为 GPU 加速准备数据", "使用 XGBoost 训练二分类与多分类器", "在部署前评估并改进模型性能"]},
+   {"part": "休息", "time": "60 分钟", "items": []},
+   {"part": "使用 GPU 加速自编码器检测网络数据异常", "time": "", "items": ["构建并训练基于深度学习的自编码器，以处理无标签数据", "应用技术把异常分离到多个类别", "探索 GPU 加速自编码器的其他应用"]},
+   {"part": "休息", "time": "15 分钟", "items": []},
+   {"part": "项目：使用 GAN 检测网络数据异常", "time": "", "items": ["训练无监督学习模型来生成新数据", "用新数据把问题转化为监督学习问题", "将该新方法与更成熟的方法比较性能"]},
+   {"part": "测评与答疑", "time": "15 分钟", "items": []}
+  ],
+  "prerequisites": ["<ul><li>具备使用 Python 的专业数据科学经验</li><li>有训练深度神经网络的经验</li></ul>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "C-MF-02": {
+  "about": [
+   "<p>本课程讲解如何用 AI 预测性维护避免设备故障与非计划停机。你将使用时序数据与 XGBoost、LSTM、时序自编码器来预测设备故障，并在故障样本有限时用异常检测补充，最终把异常映射到故障模式、估计部件剩余使用寿命（RUL）。</p>"
+  ],
+  "objectives": [
+   "<ul><li>使用基于 AI 的预测性维护预防故障与非计划停机</li><li>识别可能导致高昂故障的异常检测关键挑战</li><li>使用时序数据与基于 XGBoost 的机器学习分类模型预测结果</li><li>使用基于 LSTM 的模型预测设备故障</li><li>在故障样本数据有限时，使用时序自编码器进行异常检测来预测故障</li></ul>"
+  ],
+  "topics": ["<ul><li>技术栈：Python、TensorFlow、Keras、XGBoost、NVIDIA RAPIDS、cuDF、LSTM、自编码器</li><li>先修：具备 Python 经验；了解数据处理与深度学习基础</li></ul>"],
+  "outline": [
+   {"part": "课程介绍", "time": "", "items": ["与讲师见面", "在 courses.nvidia.com/join 创建账户"]},
+   {"part": "使用 RAPIDS 训练时序 XGBoost 模型", "time": "", "items": ["使用 RAPIDS cuDF 为高效 GPU 数据摄取准备真实数据", "分别训练 GPU 加速与仅 CPU 的 XGBoost 分类模型", "比较并讨论 CPU、GPU 以及 GPU+cuDF 下 XGBoost 的性能与准确率"]},
+   {"part": "休息", "time": "60 分钟", "items": []},
+   {"part": "使用 Keras 与 TensorFlow 训练时序 LSTM 模型", "time": "", "items": ["为时序模型训练准备序列数据", "使用 Keras 构建并训练含 LSTM 层的深度学习模型", "评估模型准确率"]},
+   {"part": "休息", "time": "15 分钟", "items": []},
+   {"part": "训练用于异常检测的自编码器", "time": "", "items": ["构建并训练 LSTM 自编码器", "开发并训练一维卷积自编码器", "尝试不同超参数并比较模型结果"]},
+   {"part": "测评与答疑", "time": "15 分钟", "items": []}
+  ],
+  "prerequisites": ["<ul><li>具备 Python 经验</li><li>了解数据处理与深度学习基础</li></ul>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-OV-41": {
+  "about": [
+   "<p>本课程最初在 GTC 2025 上讲授。实验围绕 NVIDIA GPU 加速库与 AI 模型，带你加速 ROS 2 机器人工作负载，重点覆盖 AI 感知与导航场景，并探索 Isaac 的 AI 与仿真工具如何与 ROS 2 集成。</p>"
+  ],
+  "objectives": [
+   "<ul><li>学会使用 NVIDIA GPU 加速库加速 ROS 2 工作负载，提升实时应用中的 AI 与机器人性能</li><li>利用 AI 与 GPU 加速的 ROS 2 软件包优化机器人工作负载，重点覆盖 AI 感知与导航</li><li>理解通过 GPU 加速提升 ROS 2 软件包性能、降低延迟的技术</li><li>探索 NVIDIA Isaac 的 AI 与仿真工具同 ROS 2 的集成，无缝增强机器人应用</li></ul>"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-OV-55": {
+  "about": [
+   "<p>OpenUSD 系统课是 NVIDIA 官方 OpenUSD 自学路径（托管于 docs.nvidia.com/learn-openusd），从基础概念到应用实践，共 8 学时。课程正文与章节以该官方学习站为准。</p>"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页当前为占位内容；课程简介依据本站课程清单与官方学习站入口整理。"
+ },
+ "S-OV-13": {
+  "about": [
+   "<p>本课程讲解如何基于 Omniverse SDK、API 与微服务扩展 Kit 应用，构建工业级 3D 数字孪生工作流。课程从准备数字孪生开始，依次覆盖数字孪生场景搭建、交互功能探索，以及为数字孪生物体添加物理属性。</p>"
+  ],
+  "objectives": [],
+  "topics": ["<ul><li>Omniverse、Extensions、应用开发、Kit SDK、Physics</li><li>课程模块：入门、准备数字孪生、搭建数字孪生场景、探索数字孪生的交互功能、为数字孪生添加物理</li></ul>"],
+  "outline": [],
+  "prerequisites": ["<ul><li>先完成《Developing an Omniverse Kit-Based Application》与《Learn OpenUSD》学习路径</li></ul>", "<p>涉及工具：Git、VS Code、Omniverse Kit SDK 与 Kit App Template 仓库；硬件最低要求请参考 Omniverse 技术规格。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-OV-16": {
+  "about": [
+   "<p>本课程通过动手实验讲解如何用 Python 创建 Omniverse Extension，为数字孪生应用扩展功能。课程分为多个模块：模块一创建并启用扩展；模块二扩展功能以生成 USD 资产。</p>"
+  ],
+  "objectives": [],
+  "topics": ["<ul><li>Omniverse、Omniverse Extensions、OpenUSD Variants、应用开发</li><li>模块一：创建并启用扩展——使用 Kit App Template 生成新扩展</li><li>模块二：扩展功能以生成 USD 资产——使用 Omniverse 命令为扩展添加功能</li></ul>"],
+  "outline": [],
+  "prerequisites": ["<ul><li>具备基础编程能力；熟悉 Python、终端命令、GitHub 与计算机图形学会更有帮助（并非必需）</li><li>建议使用 Windows/Linux 机器完成课程内容</li></ul>", "<p>涉及工具：Git、VS Code、Omniverse Kit SDK 与 Kit App Template 仓库；硬件最低要求请参考 Omniverse 技术规格。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-OV-53": {
+  "about": [
+   "<p>本课程讲解如何创建一个 Omniverse 扩展，用 AI 把自然语言描述转换为逼真的 3D 材质。传统材质制作耗时、依赖专业技术、迭代受限且质量不稳定，本课程用 AI 服务解决这些挑战。</p>",
+   "<p>你将构建一个 AI 驱动的 Omniverse 扩展，把“亮红色金属漆”这类文本描述在数秒内转换为照片级 3D 材质；学习把 AI 服务集成到内容创作流程，掌握 Omniverse 的 UI 创建、生命周期管理与资源管理等框架模式，并用异步操作保持界面响应。课程还会讲解如何与 NVIDIA Cloud Functions（NVCF）及 FLUX.1 模型通信、解析响应与处理错误，用计算机视觉从生成图像中提取材质属性，并在 3D 场景中创建与应用 USD 材质。</p>"
+  ],
+  "objectives": [
+   "<ul><li>为 Omniverse 扩展实现响应式用户界面，并用异步编程保持 UI 流畅</li><li>集成 NVIDIA Cloud Functions（NVCF），利用 FLUX.1 模型生成 AI 材质，并处理 API 响应与错误</li><li>应用计算机视觉技术分析生成图像并提取材质属性</li><li>为 3D 物体创建并应用 OpenUSD 材质</li><li>采用错误处理、限流、完整日志与资源管理等专业开发实践</li></ul>"
+  ],
+  "topics": ["<ul><li>Omniverse 平台、NVIDIA Cloud Functions（NVCF）、OpenUSD、自定义扩展开发、3D 应用工作流、NVIDIA NIM 微服务</li><li>课程模块：扩展框架基础、NVCF 集成与 FLUX.1 通信、计算机视觉分析与材质属性提取、USD 材质创建与应用</li></ul>"],
+  "outline": [],
+  "prerequisites": ["<ul><li>操作系统：Windows 10、Windows 11 或 Ubuntu 22.04；最低硬件规格请参考 Omniverse 技术需求</li><li>DGX Cloud 访问：基础应用测试可使用演示模式；生产测试需要访问 NVCF（DGX Cloud Serverless Inference）</li></ul>", "<p>涉及工具：Python、VS Code、Git/GitHub、Omniverse Kit SDK、Kit App Template 仓库、OpenUSD、NVIDIA NIM 微服务、PyTorch。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-OV-11": {
+  "about": [
+   "<p>NVIDIA Omniverse 是用于构建复杂 3D 与工业数字化工作流应用的平台。NVIDIA 提供 Omniverse Kit SDK 与免费模板，帮助开发者从零构建可轻松定制和扩展的 starter 应用。</p>",
+   "<p>本课程讲解使用 Kit SDK 开发此类应用的基础：如何访问 kit-app-template GitHub 仓库、使用 Kit SDK 模板创建应用，以及用简单方法通过扩展定制应用。</p>"
+  ],
+  "objectives": [],
+  "topics": ["<ul><li>Omniverse、Kit SDK、Extensions、应用开发</li><li>模块一：克隆 Kit 仓库——把 kit-app-template 仓库从 GitHub 复制到本地</li><li>模块二：用模板创建应用——使用内置 kit 命令创建、构建并启动一个基础应用</li><li>模块三：添加扩展——通过添加扩展来扩展应用功能</li></ul>"],
+  "outline": [],
+  "prerequisites": ["<ul><li>具备基础编程能力；熟悉 Python、终端命令、GitHub 与计算机图形学会更有帮助（并非必需）</li><li>建议使用 Windows/Linux 机器完成课程内容</li></ul>", "<p>涉及工具：Git、VS Code、Omniverse Kit App Template 仓库；硬件最低要求请参考 Omniverse 技术规格。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-AC-03": {
+  "about": [
+   "<p>NVIDIA 开发者工具覆盖桌面与移动平台，帮助开发者构建、调试与剖析前沿软件。本课程讲解两款工具的有效用法：Nsight Systems 与 Nsight Compute。</p>",
+   "<p>Nsight Systems 提供应用性能的系统级可视化，帮助开发者在任意数量与规模的 CPU、GPU 上优化瓶颈；Nsight Compute 是面向 CUDA 应用的交互式 kernel 剖析器，通过图形界面与命令行提供详细性能指标与 API 调试能力。课程遵循最佳实践：先用 Nsight Systems 分析应用整体结构与并行化机会，再用 Nsight Compute 分析并优化单个 CUDA kernel。</p>"
+  ],
+  "objectives": [
+   "<ul><li>使用 Nsight Systems 分析应用整体结构，并发现并行化机会</li><li>使用 Nsight Compute 分析并优化单个 CUDA kernel</li></ul>"
+  ],
+  "topics": ["<ul><li>NVIDIA Nsight Systems</li><li>NVIDIA Nsight Compute</li></ul>"],
+  "outline": [],
+  "prerequisites": ["<ul><li>熟悉使用 CUDA 的机器学习应用</li><li>相关培训：《Fundamentals of Accelerated Computing with CUDA C/C++》</li></ul>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-AC-13": {
+  "about": [
+   "<p>本课程是自学式动手工作坊，讲解如何利用 Nsight Analysis System 进行性能分析。Nsight Systems 时间线等可视化剖析器适合观察硬件利用率，但面对产生数百万事件的复杂大型应用时很难使用。本工作坊将带你用 Python 以编程方式分析性能数据、识别瓶颈，并生成符合自身需求的自定义报告。</p>",
+   "<p>课程从 Nsight Analysis System 基础讲到构建自己的分析“recipe”：学习浏览剖析器数据、创建自定义查询、构建报告来回答复杂性能问题。课程以动手为主，通过练习让你创建并扩展分析脚本。</p>"
+  ],
+  "objectives": [
+   "<ul><li>理解 Nsight Analysis System 的基础</li><li>编写自定义 Python 脚本（“recipe”）分析 Nsight Systems 性能数据</li><li>熟悉 Nsight Analysis 数据模式并创建自定义数据查询</li><li>构建自定义报告，识别单节点与多节点应用的性能瓶颈</li><li>自动化性能分析与验证任务</li><li>分析难以通过可视化检查的大型复杂性能数据集</li></ul>"
+  ],
+  "topics": ["<ul><li>Nsight Systems 剖析器</li><li>Nsight Analysis System 与自定义分析的 Recipe 系统</li><li>探索 Nsight Analysis 数据模式</li><li>使用 Data Service 进行自定义查询</li><li>构建 Nsight Analysis 报告</li><li>创建与扩展自定义 recipe</li></ul>"],
+  "outline": [
+   {"part": "1. 概述", "time": "", "items": ["理解剖析器在性能优化中的作用", "了解 Nsight Systems 剖析器与 Nsight Analysis System", "认识编程式分析对大型复杂应用的优势"]},
+   {"part": "2. Recipe 系统", "time": "", "items": ["了解用于创建自定义分析脚本的“recipe”系统", "探索内置 recipe 的用法"]},
+   {"part": "3. 探索数据", "time": "", "items": ["理解 Nsight Analysis System 提供的事件数据模式", "了解数据中的跨表引用"]},
+   {"part": "4. Data Service", "time": "", "items": ["学习从 Data Service 读取数据表", "为分析创建自定义表", "对数据进行过滤与时间调整"]},
+   {"part": "5. 构建 Nsight Analysis 报告", "time": "", "items": ["学习从零构建自定义分析报告", "计算 GPU 利用率等指标", "了解 recipe 内的多报告支持"]},
+   {"part": "6. 练习", "time": "", "items": ["在动手编码练习中应用所学", "从零创建自定义 recipe", "为现有 recipe 扩展新功能"]}
+  ],
+  "prerequisites": ["<ul><li>熟悉 Python 编程与 Jupyter notebook</li><li>了解性能剖析的基本概念</li><li>具备计算机体系结构（CPU、GPU、内存等）的概念性知识</li></ul>", "<p>涉及工具：Python、NVIDIA Nsight Systems。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "S-AC-14": {
+  "about": [
+   "<p>本课程是自学式动手工作坊，讲解如何使用 NVIDIA Nsight Systems 识别并消除 AI 应用中的性能瓶颈。现代 AI 流水线涉及 CPU、GPU 与多种加速器之间的复杂交互，性能优化颇具挑战。课程将带你剖析、分析并优化一个真实的 AI 视频处理应用。</p>",
+   "<p>课程以视频分割流水线（常用于视频会议背景虚化）为例：使用剖析工具识别瓶颈、理解数据传输的低效之处，并应用优化技术获得显著性能提升。课程强调动手，通过 Jupyter notebook 与交互式剖析会话即时应用所学概念。</p>"
+  ],
+  "objectives": [
+   "<ul><li>使用 NVIDIA Nsight Systems 剖析 AI 应用并识别性能瓶颈</li><li>用 NVTX（NVIDIA Tools Extension）标注代码，获得更好的可视化与分析</li><li>分析并优化主机 CPU 与 GPU 内存之间的数据传输</li><li>利用 GPU 加速库消除不必要的数据移动</li><li>使用 Nsight Systems 插件与多报告分析获得更深入的性能洞察</li><li>把优化策略应用到真实 AI 流水线，获得显著加速</li></ul>"
+  ],
+  "topics": ["<ul><li>NVIDIA Nsight Systems 剖析器</li><li>用于代码标注的 NVTX（NVIDIA Tools Extension）</li><li>使用 PyNvVideoCodec 进行 GPU 加速视频处理</li><li>使用 CV-CUDA 执行计算机视觉操作</li><li>面向推理流水线的 PyTorch 优化</li><li>内存传输优化技术</li><li>多节点与多 GPU 性能分析</li><li>Nsight Systems 插件与自定义采集器</li></ul>"],
+  "outline": [
+   {"part": "1. 简介", "time": "", "items": ["理解用于背景虚化的视频分割流水线", "了解组件：ffmpeg、OpenCV 与 PyTorch", "回顾使用 Nsight Systems 的优化流程"]},
+   {"part": "2. 第一轮优化", "time": "", "items": ["用 NVTX 标注应用，提升剖析可见性", "使用 Nsight Systems 生成基线剖析", "浏览 Nsight Systems GUI 与时间线视图", "识别初始性能瓶颈"]},
+   {"part": "3. 优化数据传输", "time": "", "items": ["分析 CPU-GPU 数据传输模式与瓶颈", "使用 PyNvVideoCodec 实现 GPU 加速的视频解码/编码", "消除不必要的主机-设备内存拷贝", "通过剖析验证优化效果"]},
+   {"part": "4. Nsight Systems 插件", "time": "", "items": ["探索 Nsight Systems 插件架构", "使用内置采集插件获取扩展指标", "了解如何创建自定义数据采集器"]},
+   {"part": "5. 高级分析", "time": "", "items": ["了解面向并行应用的多报告分析", "使用 recipe 脚本对多份报告做统计分析", "识别负载均衡问题与通信模式", "生成自动化性能报告"]},
+   {"part": "6. 多节点性能", "time": "", "items": ["在分布式计算环境中剖析应用", "结合 Slurm 等集群调度器使用 Nsight Systems", "为大规模应用应用数据采集策略", "分析跨多个节点与 rank 的性能"]}
+  ],
+  "prerequisites": ["<ul><li>具备 Python 编程经验并熟悉 Jupyter notebook</li><li>理解 GPU 计算概念（了解 CUDA 有帮助但非必需）</li><li>熟悉深度学习框架，尤其是 PyTorch</li><li>了解视频处理的基本概念</li></ul>", "<p>涉及工具：Python、NVIDIA Nsight Systems、NVTX、PyTorch、PyNvVideoCodec、CV-CUDA、OpenCV、ffmpeg。</p>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "C-DS-04": {
+  "about": [
+   "<p>本课程讲解如何构建并部署加速的端到端表格数据处理流水线：从大规模 ETL、分布式计算与 DataFrame 转换，到特征工程、多 GPU 训练与 Triton 推理服务器部署，帮助你最大化硬件利用率并提升数据科学产出。</p>"
+  ],
+  "objectives": [
+   "<ul><li>为大型数据集开发并部署加速的端到端数据处理流水线</li><li>使用分布式计算扩展数据科学工作流</li><li>执行利用硬件加速、避免隐藏减速的 DataFrame 转换</li><li>通过特征工程与快速实验改进机器学习方案</li><li>通过优化内存管理与硬件利用率提升数据处理流水线性能</li></ul>"
+  ],
+  "topics": ["<ul><li>技术栈：Python、cuDF、Dask、Plotly、NVTabular、cuML、Forest Inference Library、PyTorch、NVIDIA Triton 推理服务器</li><li>先修：了解表格数据的标准数据科学工作流；了解使用 Dask 的分布式计算；完成 DLI《加速数据科学基础》，或能使用 cuDF 操作数据并具备 cuML 建模经验</li></ul>"],
+  "outline": [
+   {"part": "课程介绍", "time": "", "items": ["与讲师见面", "在 courses.nvidia.com/join 创建账户"]},
+   {"part": "高级抽取、转换与加载（ETL）", "time": "", "items": ["讨论数据规模增长带来的当前挑战", "在大型数据集上高效执行 ETL", "讨论隐藏的性能减速，并正确执行 DataFrame 转换", "讨论用于监控和优化硬件利用率的诊断工具", "以有利于下游分析的方式持久化数据"]},
+   {"part": "休息", "time": "60 分钟", "items": []},
+   {"part": "使用 PyTorch 分布式数据并行（DDP）进行多 GPU 训练", "time": "", "items": ["构建并比较分类模型", "基于新旧特征的预测能力进行特征选择", "执行超参数调优", "使用深度学习创建嵌入，并对嵌入做聚类"]},
+   {"part": "休息", "time": "15 分钟", "items": []},
+   {"part": "部署", "time": "", "items": ["使用 Triton 推理服务器部署数据处理流水线", "讨论各类调优参数以优化性能"]},
+   {"part": "测评与答疑", "time": "", "items": []}
+  ],
+  "prerequisites": ["<ul><li>了解表格数据的标准数据科学工作流</li><li>了解使用 Dask 的分布式计算</li><li>完成 DLI《加速数据科学基础》，或能使用 cuDF 操作数据并具备 cuML 建模经验</li></ul>"],
+  "note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。"
+ },
+ "EDU-F-NT-00": {
+  "about": [
+   "<p>NVIDIA Academy 目录中的《网络入门》课程条目，目前内容尚未开放，清单中的日期为占位（预计 2029 年）。该课程定位为网络基础入门，具体大纲与先修要求待官方发布。</p>"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页当前为占位模板，暂无正式课程内容；简介依据本站课程清单整理。"
+ },
+ "C-FX-18": {
+  "about": [
+   "<p>本课程原为讲师工作坊《在生产环境大规模部署 RAG 工作流》，现已从 NVIDIA DLI 公开目录下架，官方课程页不再提供。其后续内容可参考《规模化部署 RAG 工作流（入门）》（S-FX-19）。</p>"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "课程已下架，官方页面不再提供；简介依据本站课程清单摘要整理。"
+ }
+}

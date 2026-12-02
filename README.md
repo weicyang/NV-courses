@@ -1,0 +1,39 @@
+# NVIDIA DLI 课程地图
+
+把 NVIDIA 深度学习培训中心（DLI）的课程整理成静态站点：56 门课程、9 个方向，每门课程一个独立详情页。
+
+## 结构
+
+- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明
+- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）
+- `data/courses.json` — 课程数据（由 `tools/build_data.py` 从官方数据构建）
+- `tools/` — 数据抓取、解析与站点生成脚本
+- `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮）
+
+## 本地预览
+
+```bash
+python -m http.server 8000
+# 打开 http://localhost:8000/
+```
+
+## 重新构建
+
+```bash
+python tools/build_data.py   # 需要 tools/cache/ 中的官方 API 缓存
+python tools/build_site.py
+```
+
+## 部署
+
+GitHub Pages：Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`。
+
+## 内容说明
+
+- 官方中文：38 门课程直接整理官方简体中文内容
+- 英文摘译：15 门仅有英文官方页的课程由本站摘译并标注
+- 页面待完善：2 门官方页面仍为占位内容
+- 已下架：1 门课程保留存档页
+- 版本合并：8 组讲师工作坊（C-）与在线自主（S-）合并为一页对比
+
+本站为非官方课程导览，课程版权归 NVIDIA 所有；价格、时长与证书以官方页面为准。

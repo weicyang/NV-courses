@@ -1,0 +1,7018 @@
+{
+ "stats": {
+  "courses": 56,
+  "categories": 9,
+  "on_sale": 39,
+  "with_zh": 36,
+  "with_official_zh": 38,
+  "with_official_en": 51,
+  "translated": 15,
+  "instructor_versions": 30,
+  "self_paced_versions": 34,
+  "merged_pairs": 8,
+  "generated": "2026-12-02"
+ },
+ "categories": [
+  {
+   "id": "ai-app",
+   "name": "AI 应用开发",
+   "color": "#4338ca",
+   "desc": "围绕大语言模型构建应用：LLM 应用基础、提示工程、RAG 检索、Agent 智能体与多模态。",
+   "subs": [
+    {
+     "id": "app-basic",
+     "name": "应用基础与 Prompt",
+     "desc": "从模型生命周期到提示工程，建立 LLM 应用开发的起点。",
+     "courses": [
+      "C-FX-30",
+      "C-FX-09",
+      "C-FX-11"
+     ]
+    },
+    {
+     "id": "rag",
+     "name": "RAG 与检索",
+     "desc": "从 RAG 智能体到生产部署与检索评估，覆盖检索增强生成全链路。",
+     "courses": [
+      "C-FX-15",
+      "S-FX-19",
+      "S-FX-32",
+      "S-FX-45",
+      "C-FX-18"
+     ]
+    },
+    {
+     "id": "agent",
+     "name": "Agent 智能体",
+     "desc": "代理式 AI 架构、多智能体工作流、深度研究智能体与智能体安全。",
+     "courses": [
+      "S-FX-39",
+      "C-FX-25",
+      "S-FX-40",
+      "S-FX-43",
+      "C-FX-29",
+      "C-MF-03"
+     ]
+    },
+    {
+     "id": "multimodal",
+     "name": "多模态与生成式",
+     "desc": "多模态智能体与扩散模型，连接文本、图像和视频生成。",
+     "courses": [
+      "C-FX-17",
+      "C-FX-08"
+     ]
+    }
+   ],
+   "courses": [
+    "C-FX-30",
+    "C-FX-09",
+    "C-FX-11",
+    "C-FX-15",
+    "S-FX-19",
+    "S-FX-32",
+    "S-FX-45",
+    "C-FX-18",
+    "S-FX-39",
+    "C-FX-25",
+    "S-FX-40",
+    "S-FX-43",
+    "C-FX-29",
+    "C-MF-03",
+    "C-FX-17",
+    "C-FX-08"
+   ],
+   "count": 16
+  },
+  {
+   "id": "inference",
+   "name": "推理与部署",
+   "color": "#c2410c",
+   "desc": "模型压缩、推理优化与规模化部署，让模型在真实业务里跑得动、跑得起。",
+   "courses": [
+    "C-FX-27",
+    "S-FX-24",
+    "C-FX-06"
+   ],
+   "count": 3
+  },
+  {
+   "id": "training",
+   "name": "训练与微调",
+   "color": "#0f766e",
+   "desc": "从深度学习基础到 Transformer、模型并行、多 GPU 训练与知识注入、轻量定制。",
+   "courses": [
+    "C-FX-01",
+    "C-FX-03",
+    "C-FX-07",
+    "C-MG-01",
+    "C-FX-26",
+    "C-FX-31",
+    "S-FX-34"
+   ],
+   "count": 7
+  },
+  {
+   "id": "cuda",
+   "name": "算子与加速计算",
+   "color": "#1d4ed8",
+   "desc": "CUDA C++ / Python 编程与 Nsight 性能剖析，掌握 GPU 加速的底层能力。",
+   "courses": [
+    "C-AC-01",
+    "C-AC-02",
+    "S-AC-03",
+    "S-AC-13",
+    "S-AC-14"
+   ],
+   "count": 5
+  },
+  {
+   "id": "robotics",
+   "name": "机器人与物理 AI",
+   "color": "#6d28d9",
+   "desc": "Isaac 机器人开发、运动数据生成、软件在环测试，以及 Cosmos 世界模型。",
+   "courses": [
+    "S-OV-35",
+    "C-OV-07",
+    "C-OV-05",
+    "S-OV-37",
+    "S-OV-39",
+    "S-OV-41",
+    "S-OV-57"
+   ],
+   "count": 7
+  },
+  {
+   "id": "omniverse",
+   "name": "3D 仿真与数字孪生",
+   "color": "#0e7490",
+   "desc": "OpenUSD 与 Omniverse Kit：构建、扩展和运营数字孪生与 3D 应用。",
+   "courses": [
+    "S-OV-15",
+    "S-OV-55",
+    "S-OV-13",
+    "S-OV-16",
+    "S-OV-53",
+    "S-OV-11"
+   ],
+   "count": 6
+  },
+  {
+   "id": "industry",
+   "name": "行业 AI 应用",
+   "color": "#b45309",
+   "desc": "工业检测、预测性维护、异常检测、Jetson 边缘 AI 与实时视频分析。",
+   "courses": [
+    "C-MF-01",
+    "C-MF-02",
+    "C-TC-01",
+    "C-RX-02",
+    "S-IV-01",
+    "T-DS-02"
+   ],
+   "count": 6
+  },
+  {
+   "id": "data",
+   "name": "数据科学",
+   "color": "#15803d",
+   "desc": "用 RAPIDS 在 GPU 上加速数据处理与端到端数据科学工作流。",
+   "courses": [
+    "C-DS-02",
+    "C-DS-04"
+   ],
+   "count": 2
+  },
+  {
+   "id": "infra",
+   "name": "基础设施与网络",
+   "color": "#475569",
+   "desc": "AI 数据中心、拥塞控制与 DOCA 网络加速，支撑大规模 AI 工厂。",
+   "courses": [
+    "S-NP-04",
+    "S-NP-03",
+    "C-NP-01",
+    "EDU-F-NT-00"
+   ],
+   "count": 4
+  }
+ ],
+ "layout": [
+  [
+   "ai-app",
+   "app-basic",
+   [
+    "C-FX-30",
+    "C-FX-09",
+    "C-FX-11"
+   ]
+  ],
+  [
+   "ai-app",
+   "rag",
+   [
+    "C-FX-15",
+    "S-FX-19",
+    "S-FX-32",
+    "S-FX-45",
+    "C-FX-18"
+   ]
+  ],
+  [
+   "ai-app",
+   "agent",
+   [
+    "S-FX-39",
+    "C-FX-25",
+    "S-FX-40",
+    "S-FX-43",
+    "C-FX-29",
+    "C-MF-03"
+   ]
+  ],
+  [
+   "ai-app",
+   "multimodal",
+   [
+    "C-FX-17",
+    "C-FX-08"
+   ]
+  ],
+  [
+   "inference",
+   null,
+   [
+    "C-FX-27",
+    "S-FX-24",
+    "C-FX-06"
+   ]
+  ],
+  [
+   "training",
+   null,
+   [
+    "C-FX-01",
+    "C-FX-03",
+    "C-FX-07",
+    "C-MG-01",
+    "C-FX-26",
+    "C-FX-31",
+    "S-FX-34"
+   ]
+  ],
+  [
+   "cuda",
+   null,
+   [
+    "C-AC-01",
+    "C-AC-02",
+    "S-AC-03",
+    "S-AC-13",
+    "S-AC-14"
+   ]
+  ],
+  [
+   "robotics",
+   null,
+   [
+    "S-OV-35",
+    "C-OV-07",
+    "C-OV-05",
+    "S-OV-37",
+    "S-OV-39",
+    "S-OV-41",
+    "S-OV-57"
+   ]
+  ],
+  [
+   "omniverse",
+   null,
+   [
+    "S-OV-15",
+    "S-OV-55",
+    "S-OV-13",
+    "S-OV-16",
+    "S-OV-53",
+    "S-OV-11"
+   ]
+  ],
+  [
+   "industry",
+   null,
+   [
+    "C-MF-01",
+    "C-MF-02",
+    "C-TC-01",
+    "C-RX-02",
+    "S-IV-01",
+    "T-DS-02"
+   ]
+  ],
+  [
+   "data",
+   null,
+   [
+    "C-DS-02",
+    "C-DS-04"
+   ]
+  ],
+  [
+   "infra",
+   null,
+   [
+    "S-NP-04",
+    "S-NP-03",
+    "C-NP-01",
+    "EDU-F-NT-00"
+   ]
+  ]
+ ],
+ "courses": [
+  {
+   "code": "C-FX-30",
+   "slug": "c-fx-30",
+   "codes": [
+    "C-FX-30"
+   ],
+   "category": "ai-app",
+   "subcategory": "app-basic",
+   "title_zh": "AI 模型与应用开发基础",
+   "title_en": "AI Model and Application Development Fundamentals",
+   "summary": "端到端覆盖 AI 模型与应用生命周期：大规模数据处理、模型定制、推理优化与部署，理解各环节对算力、存储与网络的消耗，建立 AI 应用开发全景认知。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-FX-30",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "AI 模型与应用开发基础",
+     "title_en": "AI Model and Application Development Fundamentals",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-30%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-30%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>随着各组织竞相大规模构建 AI 并将其投入实际应用，开发、适配和部署 AI 模型与应用的能力已变得至关重要。本基础课程将端到端讲解这一生命周期，从大规模数据处理和模型定制，到推理优化与部署，并使用业界领先的工具和技术。 </p>",
+     "<p>学员将在各个阶段获得实践经验。在此过程中，他们将了解每个阶段如何使用 NVIDIA 全栈架构中的计算、存储和网络资源，以及这些需求如何影响实际的设计选择。完成课程后，学员将能够分析 AI 开发生命周期中需要权衡的因素，并将这些概念应用于自己的用例和环境。 </p>"
+    ],
+    "objectives": [
+     "<p>通过学习本课程，您将学会：</p>",
+     "<ul><li>描述 AI 模型与应用开发生命周期的各个阶段，并说明数据、模型和计算资源在每个阶段如何相互关联</li><li>使用 CUDA-X 库对海量数据集进行去噪、过滤和索引，为下游 AI 工作负载做好准备</li><li>使用 NVIDIA NeMo 提供的专用工具和技术，高效开发专有模型</li><li>使用 NVIDIA Dynamo 部署和优化推理工作负载</li><li>说明 AI 工作负载如何使用 NVIDIA 的全栈架构，并使用 Kubernetes、SLURM、可观测性技术栈及其它 NVIDIA 工具运行这些工作负载，并进行大规模性能管理</li></ul>"
+    ],
+    "topics": [
+     "<p><b>使用的工具、库和框架：</b> NVIDIA AI Enterprise</p>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>具备机器学习和深度学习概念的基础知识</li><li>对计算机硬件有基本了解</li><li>具备基本的 Python 知识</li><li>有一些命令行使用经验</li></ul>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-09",
+   "slug": "c-fx-09",
+   "codes": [
+    "C-FX-09",
+    "S-FX-26"
+   ],
+   "category": "ai-app",
+   "subcategory": "app-basic",
+   "title_zh": "构建基于大语言模型 (LLM) 的应用",
+   "title_en": "Rapid Application Development with Large Language Models (LLMs)",
+   "summary": "借助开源生态与预训练 LLM 快速开发应用，覆盖 NIM 微服务与部署链路，是 DLI 经典的 LLM 应用入门工作坊。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有 / 在售 新收录",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Generative AI/LLM",
+    "NIMS"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-09",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "构建基于大语言模型 (LLM) 的应用",
+     "title_en": "Rapid Application Development with Large Language Models (LLMs)",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-09%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-09%2BV2-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-26",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "快速搭建大语言模型 (LLM) 应用",
+     "title_en": "Rapid Application Development with Large Language Models (LLMs)",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-26%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-26%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>大语言模型 (LLM) 在技术和可访问性方面的最新进展，为企业简化运营操作、降低成本和大规模提高生产力带来了前所未有的机会。企业还可以使用 LLM 驱动的应用程序为客户提供创新的和改进的服务，或加强客户关系。例如企业可以通过 AI 虚拟助手提供客户支持，或使用情感分析应用从客户反馈中提取有价值的见解。</p>",
+     "<p>在本课程中，您将通过探索包括预训练的 LLM 等开源生态系统，深入理解 LLM 应用的开发并掌握相关的实践知识，从而能够快速开发基于 LLM 的应用。</p>"
+    ],
+    "objectives": [
+     "<p>通过参与本课程，您将能够：</p>",
+     "<ul><li>查找、引入和使用 HuggingFace 模型库及其依赖的 Transformers API</li><li>使用编码器模型执行语义分析、嵌入、问答和零样本分类等任务</li><li>使用解码器模型生成代码、无边界回答和对话等序列</li><li>利用检索增强生成（RAG）的状态管理和组合技巧，引导 LLM 生成更安全、有效和准确的对话</li></ul>"
+    ],
+    "topics": [
+     "<p> 课程涵盖了大型语言模型的完整内容，首先介绍 Transformer 的基础知识，接着是大语言模型的基本原理，最后深入到模型/智能体编排。每个部分都帮助学员掌握开发有用 LLM 应用所需的知识和技能。 </p>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "30 分钟",
+      "items": [
+       "分析编码器模型在不同 NLP 任务中的应用场景。",
+       "探讨轻量级模型在文本嵌入、分类、子集筛选和零样本预测中的实用性。"
+      ]
+     },
+     {
+      "part": "序列到序列与解码器",
+      "time": "1 小时",
+      "items": [
+       "介绍用于序列生成和自回归任务的 GPT 风格解码器模型。",
+       "应用编码器-解码器架构于机器翻译、小样本任务等场景。"
+      ]
+     },
+     {
+      "part": "午休",
+      "time": "1 小时",
+      "items": []
+     },
+     {
+      "part": "多模态架构",
+      "time": "1 小时",
+      "items": [
+       "在 LLM 工作流中集成多种数据模态（文本、图像、音频）。",
+       "探索如 CLIP 等多模态模型用于跨模态学习、视觉问答以及扩散模型实现文本引导的图像生成。"
+      ]
+     },
+     {
+      "part": "扩展文本生成",
+      "time": "1 小时",
+      "items": [
+       "探讨 LLM 推理挑战与部署策略，包括优化的服务器部署。",
+       "将 LLM 融入可扩展的实际应用，支持更大规模的数据仓库和用户群体。"
+      ]
+     },
+     {
+      "part": "编排与智能体",
+      "time": "1 小时",
+      "items": [
+       "介绍 LangChain 在 LLM 编排和智能体工作流中的作用。",
+       "探索智能体和工具调用，实现自然语言与标准应用及数据的集成。"
+      ]
+     },
+     {
+      "part": "结业评测",
+      "time": "45 分钟",
+      "items": [
+       "构建集成文本生成、多模态学习和智能体编排的 LLM 应用。"
+      ]
+     },
+     {
+      "part": "回顾与结束",
+      "time": "15 分钟",
+      "items": [
+       "回顾重点内容并解答学员最终问题。",
+       "完成全部内容后可获得结业证书。",
+       "填写课程反馈问卷。"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>需具备入门级深度学习知识，建议熟悉 PyTorch 和迁移学习。完成 <a href=\"https://courses.nvidia.com/courses/course-v1:DLI+S-FX-01+V1-ZH/\" target=\"_blank\" rel=\"noopener\"> DLI 的《深度学习新手入门》</a> 或 <a href=\"https://www.nvidia.cn/training/instructor-led-workshops/fundamentals-of-deep-learning/\" target=\"_blank\" rel=\"noopener\">《深度学习基础 —— 理论与实践入门》</a>课程，或具备类似经验即可满足要求。 </li><li>需具备中级 Python 编程经验，包括面向对象编程和相关库的使用。完成 <a href=\"https://www.w3schools.com/python/default.asp\" target=\"_blank\" rel=\"noopener\">W3Schools 的 Python 教程</a>或具备类似经验即可达到要求。 </li></ul>",
+     "<p><b>涉及工具、库与框架：</b>Python、 <a href=\"https://huggingface.co\" target=\"_blank\" rel=\"noopener\">HuggingFace</a>, <a href=\"https://huggingface.co/docs/transformers/index\" target=\"_blank\" rel=\"noopener\">Transformers</a>, <a href=\"https://python.langchain.com/docs/get_started/introduction\" target=\"_blank\" rel=\"noopener\">LangChain</a>, and <a href=\"https://www.langchain.com/langgraph\" target=\"_blank\" rel=\"noopener\">LangGraph</a></p>",
+     "<p><b>相关课程推荐：</b></p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-11",
+   "slug": "c-fx-11",
+   "codes": [
+    "C-FX-11"
+   ],
+   "category": "ai-app",
+   "subcategory": "app-basic",
+   "title_zh": "利用提示工程构建大语言模型（LLM）应用",
+   "title_en": "Building LLM Applications With Prompt Engineering",
+   "summary": "通过现代提示工程技术（角色设定、少样本、思维链等）构建多种 LLM 应用。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "繁中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-11",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "繁中"
+     ],
+     "title_zh": "利用提示工程构建大语言模型（LLM）应用",
+     "title_en": "Building LLM Applications With Prompt Engineering",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-11%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-11%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>大语言模型（LLM）具有强大的能力，全球的企业机构都在尝试将其整合到产品和内部应用中，例如文本生成、大规模文档分析和聊天机器人助手等等。</p>",
+     "<p>在各种应用中融入 LLM 的最快方法是通过使用先进的提示工程技术，这也是相对于检索增强生成（RAG）、参数高效微调（PEFT）等更高级 LLM 技术的基础技能。在本课程中，您将使用由开源 Llama-3.1 大语言模型驱动的 NVIDIA NIM™（一套用于部署 AI 模型的推理微服务，是一个预构建容器工具），和当前流行的 LangChain 库，学习使用提示工程一系列基本技能，以用于构建基于 LLM 的应用。</p>"
+    ],
+    "objectives": [
+     "<p>参加本次培训，您将能够：</p>",
+     "<ul><li>理解如何应用迭代式提示工程最佳实践，以创建基于LLM的应用程序，用于各种与语言相关的任务。</li><li>熟练使用 LangChain 来组织和编排 LLM 工作流。</li><li>编写应用代码，利用 LLM 执行生成任务，比如文档分析、聊天机器人等。</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "开场",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "45 分钟",
+      "items": [
+       "了解为什么提示工程是与大语言模型（LLM）交互的核心",
+       "讨论如何使用提示工程来开发多种基于 LLM 的应用",
+       "了解 NVIDIA LLM NIM，它被用于部署本课程中使用的 Llama 3.1 LLM"
+      ]
+     },
+     {
+      "part": "提示词入门",
+      "time": "60 分钟",
+      "items": [
+       "熟悉课程环境",
+       "使用 OpenAI API 和 LangChain 创建并查看你的第一个提示响应。",
+       "学习如何流式传输 LLM 响应，以及批量发送 LLM 提示，比较性能差异",
+       "练习迭代式提示开发的过程",
+       "创建并使用你的第一个提示模板",
+       "完成一个小项目，在一批输入上执行分析和生成任务"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "LangChain 表达式语言（LCEL），运行时， 链",
+      "time": "75 分钟",
+      "items": [
+       "了解 LangChain 运行时，以及用 LangChain 表达式语言（LCEL）将它们组合成链的能力",
+       "编写自定义函数并将其转换为运行时，以包含进 LangChain 链中",
+       "将多个 LCEL 链组合成一个更大的应用链",
+       "通过组合并行 LCEL 链来发挥并行工作的能力",
+       "完成一个小项目，借助 LCEL 和并行执行，对一批输入执行分析和生成任务"
+      ]
+     },
+     {
+      "part": "带消息的提示词",
+      "time": "45 分钟",
+      "items": [
+       "了解两种核心聊天消息类型：人类消息和 AI 消息，以及如何在应用代码中明确地使用它们",
+       "通过一种被称为少样本提示的技术，为聊天模型提供指导性示例",
+       "明确使用系统消息，这将允许您为聊天模型定义一个总体的角色和职责",
+       "使用思维链提示来增强 LLM 执行复杂推理任务的能力",
+       "管理消息以保留对话历史，构建聊天机器人",
+       "完成一个小项目，构建一个简单但灵活的聊天机器人应用，能够担任各种角色"
+      ]
+     },
+     {
+      "part": "结构化输出",
+      "time": "60 分钟",
+      "items": [
+       "探索一些基本方法，使用 LLM 批量生成结构化数据以供下游使用",
+       "结合 Pydantic 类和 LangChain 的 `JsonOutputParser` 生成结构化输出",
+       "学习如何从长篇文本中提取数据和进行标记",
+       "完成一个小项目，使用结构化数据生成技术对非结构化文本文档执行数据提取和文档标记"
+      ]
+     },
+     {
+      "part": "使用工具、构建智能体",
+      "time": "75 分钟",
+      "items": [
+       "创建一个能够推理何时适合使用工具，并将工具使用结果整合到其响应中的智能体",
+       "完成一个小项目，创建一个 LLM 智能体，能够利用外部 API 调用来增强其响应，提供实时数据"
+      ]
+     },
+     {
+      "part": "评估测试和总结",
+      "time": "30 分钟",
+      "items": [
+       "回顾所学要点并回答问题",
+       "完成评估并获得证书",
+       "填写培训调查表",
+       "获得进一步学习的建议"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>本课程主要面向中级及以上水平的 Python 开发者，具备对 LLM 基础概念的扎实理解会有所帮助，但并非必需。</p>",
+     "<p>使用的工具、库和框架：NVIDIA NIM, LangChain, Llama 3.1</p>",
+     "<p>课程评测方式：基于技能的编码项目，挑战学生编写各种基于 LLM 的应用代码的能力</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-15",
+   "slug": "c-fx-15",
+   "codes": [
+    "C-FX-15",
+    "S-FX-15"
+   ],
+   "category": "ai-app",
+   "subcategory": "rag",
+   "title_zh": "构建大语言模型 RAG 智能体",
+   "title_en": "Building RAG Agents with LLMs",
+   "summary": "在真实环境中利用 RAG 实现并部署可扩展的智能体系统：工具调用、文档检索与方案规划，兼顾规模化扩展。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有 / 在售 新收录",
+   "languages": [
+    "EN",
+    "简中",
+    "日"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-15",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "日"
+     ],
+     "title_zh": "构建大语言模型 RAG 智能体",
+     "title_en": "Building RAG Agents with LLMs",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-15%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-15%2BV1-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-15",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "日"
+     ],
+     "title_zh": "大语言模型 —— RAG 智能体入门",
+     "title_en": "Building RAG Agents with LLMs",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-15%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-15%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>大语言模型 (LLM) 驱动智能体这项技术正备受个人和企业的青睐，这一技术极大地提升了工作效率，为人们带来新兴的能力和机会。近期一项重要发展是以检索为基础的 LLM 系统的普及化，这些系统可以通过使用工具、查看文件和规划来进行信息交互。 这些系统非常有趣，为人们生活更加便利提供了前所未有的机会；但它们仍需与大型深度学习模型进行大量查询，并需要实现高效的部署实施。</p>",
+     "<p>通过课程，您将学习如何设计检索增强生成系统，并将其打包成可交付的形式。在此过程中，您将学习高级 LLM 组合技术，可用于内部推理、对话管理和工具开发。</p>",
+     "<p>参加本次培训，您将学到：</p>"
+    ],
+    "objectives": [
+     "<ul><li>构建 LLM 系统，利用内部和外部推理组件实现与用户的可预测交互</li><li>设计对话管理和文档推理系统，用于维护状态并将信息强制转换为结构化格式</li><li>利用嵌入模型进行高效的内容检索的相似性查询和生成对话护栏</li><li>开发、模块化和评估检索增强生成模型，无需任何微调即可回答有关研究论文数据集的问题</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "LLM 推理接口和微服务",
+      "time": "60 分钟",
+      "items": [
+       "熟悉课程环境，并了解用于软件模块化和资源交付的微服务",
+       "讨论推理用例的 LLM 服务选项，包括本地部署和可扩展部署策略及价值主张",
+       "熟悉 GPT4 和 NGC 托管的 NVIDIA AI Foundation Model 端的远程接入点"
+      ]
+     },
+     {
+      "part": "使用 LangChain, Gradio 和 LangServe 设计大语言模型训练数据集",
+      "time": "120 分钟",
+      "items": [
+       "学习如何使用 LangChain，通过功能性 LangChain Express Language (LCEL) 语法将多个 LLM 模块链接起来",
+       "将内部/外部推理规范化，并将它们模块化为可运行单元",
+       "使用 LangServe 通过接口发送 LLM 链，与 Gradio 前端交互"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "维护对话状态并集成知识提取",
+      "time": "75 分钟",
+      "items": [
+       "了解运行状态逻辑，以便在链运行时保持该状态",
+       "利用槽位填充进行知识提取，维护智能知识库",
+       "集成一个对话管理聊天机器人，强制用户输入凭据、从数据库接口检索信息，并维护对话状态"
+      ]
+     },
+     {
+      "part": "长篇文档处理策略",
+      "time": "45 分钟",
+      "items": [
+       "了解文档分块、精简和重构策略",
+       "使用相同的 LLM 链接技能构建一个总结研究论文的系统，通过导出 while-loop 运行文件来实现"
+      ]
+     },
+     {
+      "part": "语义相似性和护栏嵌入",
+      "time": "60 分钟",
+      "items": [
+       "理解编码器与解码器的优势和嵌入的工作方式",
+       "使用向量表示来推理段落的含义和相似性",
+       "设计一个通过定制化输入通道来回答问题或礼貌拒绝的护栏系统"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "实施高效文档检索的向量存储",
+      "time": "60 分钟",
+      "items": [
+       "将向量存储转为有助于自动化向量推理的结构",
+       "将向量存储纳入检索增强生成工作流中，根据对话历史和预处理的文档池进行推理"
+      ]
+     },
+     {
+      "part": "评估测试和总结",
+      "time": "60 分钟",
+      "items": [
+       "回顾所学要点",
+       "在前端部署检索组件并运行评估，完成评估并获得证书",
+       "填写培训调查表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>熟悉深度学习基础原理，对 PyTorch 和迁移学习有一定了解者优先。参加过 DLI 的《深度学习新手入门》或《深度学习基础——理论与实践入门》课程或拥有类似经验即可满足要求具备中级 Python 编程经验，包括面向对象编程和库的使用。参加过 Python Tutorial 或拥有类似经验即可满足要求</p>",
+     "<p>使用的工具、库和框架：Python, LangChain, NVIDIA AI Foundation Endpoints, FAISS, Gradio, LangServe, FastAPI</p>",
+     "<p>课程评测方式：搭建 RAG 功能聊天机器人，可基于研究论文库回答问题</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-19",
+   "slug": "s-fx-19",
+   "codes": [
+    "S-FX-19"
+   ],
+   "category": "ai-app",
+   "subcategory": "rag",
+   "title_zh": "规模化部署 RAG 工作流",
+   "title_en": "Introduction to Deploying RAG Pipelines for Production at Scale",
+   "summary": "面向生产级 RAG 部署：使用 Helm 与 NVIDIA NIM 完成端到端部署，覆盖监控、自动扩缩容与线上热更新。为已下架 C-FX-18 的替代入门课。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "4 小时",
+   "duration_official": "04:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$90"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-19",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "4 小时",
+     "raw_hours": "自主 4h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "规模化部署 RAG 工作流",
+     "title_en": "Introduction to Deploying RAG Pipelines for Production at Scale",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-19%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-19%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>检索增强生成（RAG）工作流正在改变现代企业运营的方方面面。网上无数教程都演示了如何构建一个简单的 RAG 应用，但它们通常都无法应对巨大的流量和大规模的文档。</p>",
+     "<p>本课程将为您弥补这个重要的环节，探讨生产级部署的最佳实践。从基础设施搭建，到基于 Helm 端到端部署 NVIDIA NIM，再到各个组件的定制。我们将一步一步带领您掌握如何将早期概念验证项目转化为企业级部署。</p>"
+    ],
+    "objectives": [
+     "<p>通过学习本课程，您将能够：</p>",
+     "<ul><li>使用 Helm 和 NVIDIA RAG Operator 将 RAG 应用部署到 Kubernetes 集群上</li><li>利用 NVIDIA NIM 实现可扩展的容器化 LLM 和嵌入模型</li><li>连接、更新、添加和自动扩展应用组件</li><li>使用 Prometheus 和 Grafana 监控应用性能</li></ul>"
+    ],
+    "topics": [
+     "<ul><li><b>课程设置概述：</b>熟悉课程的交互式环境、Kubernetes 设置，并了解课程所需的 Kubernetes 概念和命令</li><li><b>基于 Kubernetes 的 RAG 应用部署：</b>如何使用 Kubernetes 和 Helm 部署 RAG 工作流，以及如何在工作流中使用单个 NIM 服务</li><li><b>监控：</b>如何使用 DCGM 监控应用程序，以及如何配置和查看 Grafana 和 Prometheus</li><li><b>自动扩展：</b>基于自定义指标使用 HPA 自动扩展应用程序，并对应用程序进行负载测试</li><li><b>自定义 RAG 工作流组件：</b>替换应用组件，例如 LLM</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>了解 <u><a href=\"https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-12+V1\" target=\"_blank\" rel=\"noopener\">基于 LLM 的应用</a></u>、<u><a href=\"https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-16+V1\" target=\"_blank\" rel=\"noopener\">RAG 工作流</a></u></li><li>熟悉 <u><a href=\"https://www.classcentral.com/course/youtube-kubernetes-tutorial-for-beginners-full-course-in-4-hours-108866\" target=\"_blank\" rel=\"noopener\">Kubernetes</a></u>、<u><a href=\"https://www.infracloud.io/kubernetes-school/basics-of-helm/\" target=\"_blank\" rel=\"noopener\">Helm</a></u></li></ul>",
+     "<p><b>工具、库、框架：</b><u><a href=\"https://www.nvidia.com/en-us/ai/\" target=\"_blank\" rel=\"noopener\">NVIDIA NIMs</a></u>，<u><a href=\"https://kubernetes.io/\" target=\"_blank\" rel=\"noopener\">Kubernetes</a></u>，<u><a href=\"https://helm.sh/\" target=\"_blank\" rel=\"noopener\">Helm</a></u>，<u><a href=\"https://grafana.com/\" target=\"_blank\" rel=\"noopener\">Grafana</a></u>，<u><a href=\"https://prometheus.io/\" target=\"_blank\" rel=\"noopener\">Prometheus</a></u></p>",
+     "<p><b>课程时长：</b> 4 学时（课件有效期 6 个月）</p>",
+     "<p><b>课程语言：</b> 中文课件，中文视频</p>",
+     "<p><b>课程价格：</b> 90 美元（可使用支付宝购买，以人民币结算）</p>",
+     "<p><b>课程模式：</b> 个人在线自主学习，包含视频，并能够使用云端完全配置的 GPU 加速工作站进行实验练习。</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-32",
+   "slug": "s-fx-32",
+   "codes": [
+    "S-FX-32"
+   ],
+   "category": "ai-app",
+   "subcategory": "rag",
+   "title_zh": "评估 RAG 和语义检索系统",
+   "title_en": "Evaluating RAG and Semantic Search Systems",
+   "summary": "面向企业合规与真实业务场景，系统化评估 RAG 与语义检索系统的检索质量与生成可靠性。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "3 小时",
+   "duration_official": "03:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-32",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "3 小时",
+     "raw_hours": "自主 3h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "评估 RAG 和语义检索系统",
+     "title_en": "Evaluating RAG and Semantic Search Systems",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-32%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-32%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>随着大语言模型（LLM）和检索增强生成（RAG）系统逐渐成为企业级人工智能应用的核心，对严格且具备领域认知的评估需求也在迅速增长。本课程将为您提供一套全面且实践导向的 RAG 与语义搜索系统评估入门知识，重点关注真实企业环境中的关键要求，如合规性、数据复杂性以及不断变化的信息需求。您将深入了解从经典的基于关键词搜索和 BM25 排序到现代向量存储与语义检索的发展过程，并获得使用最新工具与框架的实践经验。</p>",
+     "<p>课程内容涵盖基础概念与高级评估策略，包括领域特定指标、时间序列数据处理，以及检索与生成组件的独立评估。您将学习如何生成和策划高质量的测试集，应用 LLM-as-a-Judge 技术实现可扩展评估，并定制合成数据生成工作流，以模拟真实的用户查询和业务场景。课程结束后，您将具备设计、实施并持续改进评估工作流的能力，确保您的 RAG 和搜索系统能够提供可信、相关且最新的结果。</p>"
+    ],
+    "objectives": [
+     "<p><b>通过参加本课程，您将能够：</b></p>",
+     "<ul><li>理解在企业环境中部署 RAG 和语义搜索解决方案的重要性及其独特挑战，包括如何整合旧有和现代检索系统。 </li><li>通过实践学习使用 <a href=\"https://github.com/explodinggradients/ragas\" target=\"_blank\" rel=\"noopener\">Ragas</a> 等评估框架，并掌握应用 LLM-as-a-Judge 等技术进行基于指标和定性系统性能评估的方法。 </li><li>培养生成、定制和验证合成测试集的技能，使其能反映真实用户查询和特定领域需求，以支持稳健的持续评估和测试驱动开发。 </li><li>学习如何独立评估和调试 RAG 工作流中的检索与生成阶段，利用标准和自定义指标识别并解决性能瓶颈。 </li><li>探索处理时间序列数据、特定领域语言及不断变化的合规标准的方法，确保评估方法始终符合企业不断演变的需求。 </li><li>运用提示工程和数据策划技术引导合成数据生成，提高测试数据在模型评估与训练中的质量与相关性。 </li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li> 对 Python 有基本了解 </li><li> 具备 LLM 和 RAG 概念的基础知识 </li><li> 有一定数据处理和评估工作流经验者优先，但非必需 </li></ul>",
+     "<p><b>课程时长：</b> 3 学时（课件有效期 6 个月）</p>",
+     "<p><b>课程语言：</b>中文课件，英文视频</p>",
+     "<p><b>学习模式：</b>个人在线自主学习，包含视频，并能够使用云端完全配置的 GPU 加速工作站进行实验练习。</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-45",
+   "slug": "s-fx-45",
+   "codes": [
+    "S-FX-45"
+   ],
+   "category": "ai-app",
+   "subcategory": "rag",
+   "title_zh": "使用 Nemotron Retriever 构建和评估文档检索系统",
+   "title_en": "Building and Evaluating Retrieval for Agentic Applications with NVIDIA Nemotron",
+   "summary": "使用 NVIDIA Nemotron 检索模型为智能体应用构建文档检索系统，并进行量化评测与调优。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "4 小时",
+   "duration_official": "04:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "S-FX-45",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "4 小时",
+     "raw_hours": "自主 4h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 Nemotron Retriever 构建和评估文档检索系统",
+     "title_en": "Building and Evaluating Retrieval for Agentic Applications with NVIDIA Nemotron",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-45%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-45%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> 智能体应用经常需要从报告、手册和政策文件等文档中获取信息。要用好这些信息，光找到相关文本还不够。文档处理要保留原意，检索要找到回答问题所需的证据，应用也要恰当地使用这些证据。开发者需要理解这些环节如何衔接，才能构建出可评测、可改进的系统。 </p>",
+     "<p> 在这门可自主安排进度的实操课程中，您将使用 NVIDIA Nemotron 模型，为智能体应用集成文档处理和检索功能，并评测集成效果。您将先了解文档中的信息如何转化为答案，再借助编码智能体接入文档提取、嵌入和重排序服务。随后，您将把检索功能集成到一个简单的应用中，评测检索为应用提供的信息和应用生成的答案，并根据证据判断哪些地方需要改进。 </p>",
+     "<p> 课程使用英国竞争与市场管理局《2024 至 2025 年度报告及财务报表》中的叙述性段落和财务表格作为贯穿全程的案例。借助这个案例，可以观察不同的文档处理和检索决策会对真实文档内容产生什么影响。您将在预先配置好的浏览器学习环境中操作，其中配备了编辑器、终端、编码智能体和辅导助手。编码智能体会协助实现和测试变更，由您作出工程决策、检查结果，并判断证据支持哪些结论。 </p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够：</p>",
+     "<ul><li>解释文档处理与检索如何协同工作，以及各环节如何为应用提供支持</li><li>判断处理后的文档是否保留了任务所需的信息，并识别何时需要换一种处理方法</li><li>将 Nemotron 模型集成到检索工作流中，再将该工作流接入一个简单的智能体应用</li><li>评测检索结果和应用生成的答案，区分集成仅能正常运行和集成确实能提供有用信息这两种情况</li><li>诊断不足之处，并结合改进方案的收益、局限和成本说明改进理由</li></ul>"
+    ],
+    "topics": [
+     "<p>本课程涵盖以下主题和技术：</p>",
+     "<ul><li>文档内容提取、来源引用，以及如何保留叙述性文本和表格的原意</li><li>使用 Nemotron 模型进行页面布局检测、光学字符识别 (OCR) 和表格结构恢复</li><li>文本片段准备、嵌入，以及稠密检索与词项检索的比较</li><li>重排序，以及为应用的上下文筛选证据</li><li>借助编码智能体进行实现、测试和检查</li><li>智能体应用中的检索请求、工具执行和证据传递</li><li>评测检索到的文本片段和有证据支持的答案，并分析失败案例</li><li>对照比较、问题诊断、复用和工程权衡</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "了解课程目标，熟悉学习应用，包括其中的编码智能体和能根据当前学习情境提供帮助的辅导助手这五道简短的问题可以自愿作答，帮助您了解自己的起点，便于日后对照作答时的水平查看学习进步",
+      "time": "",
+      "items": []
+     },
+     {
+      "part": "追踪源文档中的信息，了解它如何经过准备和检索，最终用于生成答案检查处理后的文本和表格是否保留了回答问题所需的信息，以及这些信息的原意分析各环节的职责，判断工作流变更时哪些已有成果可以复用",
+      "time": "",
+      "items": []
+     },
+     {
+      "part": "指导编码智能体接入文档提取和嵌入服务，然后检查并测试实现结果验证托管服务的集成，保留文本片段、向量和源材料之间的对应关系评测检索结果，查看检索找到了哪些文本片段、重排序如何改变了片段顺序，以及哪些证据最终传给了应用",
+      "time": "",
+      "items": []
+     },
+     {
+      "part": "了解应用如何验证检索请求、执行获准的操作，以及如何将证据返回给 Nemotron 模型借助编码智能体完成并测试应用与检索功能的集成评测应用实际生成的答案，包括证据不足或证据含义不明确时生成的答案，并检查应用防护措施的局限",
+      "time": "",
+      "items": []
+     },
+     {
+      "part": "先定位问题的可能原因，再决定如何修改解读课程提供的检索对比结果、多次生成的答案和失败请求结合质量表现、可复用的成果和实测工作量，说明工程建议适用于哪些条件，并论证在这些条件下采纳该建议的理由",
+      "time": "",
+      "items": []
+     },
+     {
+      "part": "回顾这项包含五道题的可选自测，对比自己现在和课程开始时的回答使用检索决策指南、互动术语表和技术参考资料巩固所学规划如何迈出第一步，将课程中的方法应用到自己的项目中",
+      "time": "",
+      "items": []
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>具备使用 Python 应用和 API 的经验</li><li>熟悉 LLM 和智能体的使用，能够指导编码智能体完成任务，并检查和测试它所做的修改</li><li>无需具备检索工作流、嵌入、重排序或 Nemotron 模型的使用经验</li></ul>",
+     "<p><strong>使用的工具、模型和服务：</strong>Python、托管的 NVIDIA API、<a href=\"https://build.nvidia.com/nvidia/nemotron-page-elements-v3\" target=\"_blank\" rel=\"noopener\">Nemotron Page Elements v3</a>、<a href=\"https://build.nvidia.com/nvidia/nemotron-ocr-v2\" target=\"_blank\" rel=\"noopener\">Nemotron OCR v2</a>、<a href=\"https://build.nvidia.com/nvidia/nemotron-table-structure-v1\" target=\"_blank\" rel=\"noopener\">Nemotron Table Structure v1</a>、<a href=\"https://build.nvidia.com/nvidia/nemotron-3-embed-1b\" target=\"_blank\" rel=\"noopener\">Nemotron 3 Embed 1B</a>、<a href=\"https://build.nvidia.com/nvidia/llama-nemotron-rerank-vl-1b-v2\" target=\"_blank\" rel=\"noopener\">Llama Nemotron Rerank VL 1B v2</a>、<a href=\"https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b\" target=\"_blank\" rel=\"noopener\">Nemotron 3 Super</a>，以及课程提供的学习应用，其中配备了编码智能体和辅导助手。</p>",
+     "<p>您还将查看课程提供的答案对比结果。这些结果是用 <a href=\"https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b\" target=\"_blank\" rel=\"noopener\">Nemotron 3.5 Lightning</a> 生成并预先记录的，与您使用 Nemotron 3 Super 构建的实时应用相互独立。</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-18",
+   "slug": "c-fx-18",
+   "codes": [
+    "C-FX-18"
+   ],
+   "category": "ai-app",
+   "subcategory": "rag",
+   "title_zh": "在生产环境大规模部署 RAG 工作流",
+   "title_en": "Deploying RAG Pipelines for Production at Scale",
+   "summary": "原生产级 RAG 部署工作坊，已从 DLI 目录移除（课程页 404）。入门替代课程为 S-FX-19《规模化部署 RAG 工作流（入门）》。",
+   "level": "中级",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "—"
+   ],
+   "certificate": false,
+   "status": "retired",
+   "status_label": "已下架",
+   "status_note": "已下架 10月已有",
+   "languages": [],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-FX-18",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "—",
+      "type": "unknown",
+      "amount": null
+     },
+     "certificate": false,
+     "status": {
+      "key": "retired",
+      "label": "已下架",
+      "note": "已下架 10月已有"
+     },
+     "languages": [],
+     "title_zh": "在生产环境大规模部署 RAG 工作流",
+     "title_en": null,
+     "links": {
+      "en": null,
+      "zh": null,
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程原为讲师工作坊《在生产环境大规模部署 RAG 工作流》，现已从 NVIDIA DLI 公开目录下架，官方课程页不再提供。其后续内容可参考《规模化部署 RAG 工作流（入门）》（S-FX-19）。</p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "retired",
+   "source_note": "课程已下架，官方页面不再提供；简介依据本站课程清单摘要整理。",
+   "official_overview_zh": false,
+   "official_overview_en": false
+  },
+  {
+   "code": "S-FX-39",
+   "slug": "s-fx-39",
+   "codes": [
+    "S-FX-39"
+   ],
+   "category": "ai-app",
+   "subcategory": "agent",
+   "title_zh": "代理式 AI 入门",
+   "title_en": "Agentic AI Explained",
+   "summary": "系统讲解代理式 AI 基本概念：智能体的感知—推理—行动—学习循环、架构与设计模式、角色分工及行业落地案例，共 13 个模块，无需编程基础。",
+   "level": "科普",
+   "level_official": "General Interest",
+   "hours": "1 小时",
+   "duration_official": "1:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-39",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "1 小时",
+     "raw_hours": "自主 1h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "代理式 AI 入门",
+     "title_en": "Agentic AI Explained",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-39%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-39%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<h2>本课程简介</h2>",
+     "<p>AI 正在革新科技领域，而其核心正是具有自主性的 AI。智能体能够感知环境、做出决策，并采取行动以达成目标。但究竟什么是具有自主性的 AI 呢？</p>",
+     "<p>本课程将全面介绍具有自主性的 AI，重点聚焦于能够在动态环境中感知、推理、行动并持续学习的自主软件智能体；学员将探索灵活的 智能体 设计，了解持续的感知-推理-行动-学习循环，研究不同行业中的真实应用场景，并掌握构建和部署自有 智能体 工作流所需的实用框架与工具。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够：</p>",
+     "<ul><li> 阐明使 AI 具备“自主性”的关键特征 </li><li> 识别自主系统的基本构成要素：感知、推理、行动与反馈 </li><li> 探索真实世界的应用案例 </li><li> 学习如何开始构建一个简单的智能体 </li></ul>"
+    ],
+    "topics": [
+     "<ul><li>具有自主性的 AI</li></ul>",
+     "<p>本课程包含 13 个课程与视频模块：</p>",
+     "<ul><li>导论</li><li>什么是具有自主性的 AI？</li><li>具有自主性的 AI 与生成式 AI 协同工作</li><li>智能体的核心特性</li><li>智能体架构</li><li>工程设计原则</li><li>智能体设计模式</li><li>智能体角色与协作</li><li>真实世界的应用场景</li><li>构建与扩展</li><li>框架与工具</li><li>具有自主性的 AI 当前趋势与总结</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-25",
+   "slug": "c-fx-25",
+   "codes": [
+    "C-FX-25",
+    "S-FX-41"
+   ],
+   "category": "ai-app",
+   "subcategory": "agent",
+   "title_zh": "使用大语言模型（LLM）构建代理式 AI",
+   "title_en": "Building Agentic AI Applications with Large Language Models",
+   "summary": "利用 LangGraph 与 NVIDIA NIM 设计可适配任意环境、可规模化的智能体，实现深度思考、长程推理、内容管理与实时操作。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 精选 10月已有 / 在售 新收录",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Generative AI/LLM",
+    "Nemotron"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-25",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 精选 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "使用大语言模型（LLM）构建代理式 AI",
+     "title_en": "Building Agentic AI Applications with Large Language Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-25%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-25%2BV1-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-41",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "利用大语言模型搭建代理式 AI 应用",
+     "title_en": "Building Agentic AI Applications with Large Language Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-41%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-41%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>过去几年中， AI 驱动的智能体能力不断提高，新技术不仅使它们能够进行对话，还能使用工具、开展研究，并在大规模范围内执行复杂目标。本课程使您能够开发复杂的智能体系统，这些系统可以执行深度思考、研究、软件调用和分布式操作。在整个课程中，您将获得设计智能体的实践经验，这些智能体能高效地检索和完善信息、智能地路由查询，并利用诸如 LangGraph 等编排工具以及健全的软件工程实践来并发地执行任务。课程结束时，您将建立坚实的智能体架构基础，并能构建有趣的智能体集成来补充现有的工作流和软件栈。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够:</p>",
+     "<ul><li>理解 LLM 的优势和局限性，以及为什么基于智能体的范式能在现代软件生态中增强其能力</li><li>学习如何生成结构化输出，以支持机器可解析的函数调用或 API 集成</li><li>探索检索机制和知识图谱，以获取领域知识</li><li>使用 LangGraph 等框架，尝试多智能体协作调度</li><li>实现具有弹性的系统和数据飞轮（flywheels），以支持面向生产环境的部署</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录课程"
+      ]
+     },
+     {
+      "part": "智能体抽象与 LLM 基础",
+      "time": "45 分钟",
+      "items": [
+       "讨论 LLM 的能力与局限性",
+       "引入智能体作为任务分解的抽象方式",
+       "演示最小化智能体，结合自由文本 LLM 调用"
+      ]
+     },
+     {
+      "part": "结构化输出与基本执行机制",
+      "time": "45 分钟",
+      "items": [
+       "通过基于 JSON 或任务的输出对 LLM 进行瓶颈管理",
+       "确保领域对齐与稳定的执行模式",
+       "介绍认知架构"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "检索机制与环境工具",
+      "time": "60 分钟",
+      "items": [
+       "规范化智能体访问环境的策略，使其能够与其它系统交互",
+       "为外部数据存储（DBs, APIs）开发工具接口",
+       "使用向量 RAG 编码，实现基于文档集的语义检索"
+      ]
+     },
+     {
+      "part": "知识图谱与文档图谱",
+      "time": "60 分钟",
+      "items": [
+       "规划从原始文档到规范化形式的数据演进",
+       "设定阈值/平衡目标，以驱动事件循环",
+       "构建状态池/本体（ontologies），以实现稳健的领域覆盖"
+      ]
+     },
+     {
+      "part": "多智能体系统与框架",
+      "time": "60 分钟",
+      "items": [
+       "在不同的智能体之间分解任务",
+       "规范化通信缓冲区与进程分布方案",
+       "区分不同框架及其独特的方法"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "数据飞轮与系统加固",
+      "time": "60 分钟",
+      "items": [
+       "捕获使用日志，优化领域约束或子模型",
+       "通过人机协作进行纠错",
+       "采用真实/合成数据进行迭代改进以及工作流简化"
+      ]
+     },
+     {
+      "part": "扩展与生产部署",
+      "time": "60 分钟",
+      "items": [
+       "讨论生产环境相关考虑，如资源管理、并发处理、资源利用率及多租户（multi-tenancy）架构",
+       "介绍与框架无关的模块化部署（元框架）及其选择标准",
+       "采用真实/合成数据进行迭代改进以及工作流简化"
+      ]
+     },
+     {
+      "part": "[可选] 实时智能体",
+      "time": "",
+      "items": [
+       "讨论多模态交互及与物理世界交互的智能体应用场景",
+       "探索机器人、音频系统、世界模型等最新技术进展"
+      ]
+     },
+     {
+      "part": "[可选] 负责任的智能体",
+      "time": "",
+      "items": [
+       "讨论软件设计中的常见失败模式，包括不公平性、法律责任和糟糕的软件体验",
+       "研究智能体设计中的制衡系统、标准创建及评估需求"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "15 分钟",
+      "items": [
+       "回顾所学关键内容",
+       "在服务器上部署一个智能体断点，实现分布式对话循环以完成评估，获取证书",
+       "填写调查表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>深度学习基础知识（包括注意力机制和 Transformer）。建议具备 DLI 的《深度学习新手入门》或《深度学习基础 —— 理论与实践入门》课程经验。</p>",
+     "<p>中级 Python 熟练度（包括面向对象编程及机器学习库的使用）。W3Schools 的 Python 教程或同等实践经验即可满足要求。</p>",
+     "<p>工具、库和框架：Python, PyTorch, HuggingFace, Transformers, LangChain, LangGraph</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-40",
+   "slug": "s-fx-40",
+   "codes": [
+    "S-FX-40"
+   ],
+   "category": "ai-app",
+   "subcategory": "agent",
+   "title_zh": "构建深度研究智能体",
+   "title_en": "Build a Deep Research Agent",
+   "summary": "基于 NVIDIA AI-Q Blueprint 构建自主深度研究智能体：编排多步骤调研，从企业数据生成全面、带引用的研究报告。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "4 小时",
+   "duration_official": "04:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-40",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "4 小时",
+     "raw_hours": "自主 4h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "构建深度研究智能体",
+     "title_en": "Build a Deep Research Agent",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-40%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-40%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> “构建深度研究智能体”课程是一门自主学习、注重实践的课程，旨在教会您如何使用 NVIDIA 公司的 AI-Q 研究助理蓝图来构建并部署属于您自己的深度研究智能体。现代 AI 应用已不再满足于简单的问答功能——它们需要具备智能体能力，能够自主规划、逻辑推理、跨多源检索，并综合生成全面详实的报告。本课程将从基础出发，手把手指导您部署一套完整的企业级深度研究系统。 </p>",
+     "<p> 在本课程中，您将基于 NVIDIA 公司提供的开箱即用蓝图，构建一个能执行多步骤研究任务的自主式 AI 系统，该系统融合了推理模型、检索增强生成（RAG）以及网络搜索能力。您将学习如何部署 NVIDIA Nemotron 推理模型、使用向量数据库搭建 RAG 工作流，并借助“人在环路” (human-in-the-loop) 机制编排智能体工作流。本课程强调动手实践，所有概念均通过 Jupyter 笔记本和交互式网页界面即时应用。 </p>",
+     "<p>通过参与本课程，您将掌握以下能力：</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用 NVIDIA 托管端点部署并交互调用 NVIDIA Nemotron 推理模型</li><li>构建完整的 RAG 流水线，实现多模态文档摄入与语义检索</li><li>理解智能体式 AI 工作流，包括规划、工具调用与迭代优化</li><li>部署 NVIDIA AI-Q 研究助理蓝图，实现自主式深度研究</li><li>协调并行搜索，覆盖私有文档与公开网页资源</li><li>在“人在环路”指导下生成带引用标注的综合性研究报告</li></ul>"
+    ],
+    "topics": [
+     "<p> 为切实传授深度研究智能体的构建方法，本课程将涵盖以下主题与技术： </p>",
+     "<ul><li>NVIDIA Nemotron 推理模型与测试时缩放 (test-time scaling)</li><li>NVIDIA NIM（NVIDIA 推理微服务）</li><li>检索增强生成（RAG）架构</li><li>NeMo Retriever：用于嵌入生成与重排序</li><li>Milvus 向量数据库：支持语义搜索</li><li>NV-Ingest：用于多模态文档处理</li><li>智能体工作流与“人在环路”系统</li><li>Tavily API：实现网页搜索集成</li><li>Docker Compose：用于微服务编排</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "1. 预备知识",
+      "time": "",
+      "items": [
+       "为托管模型端点生成 NVIDIA NGC API Key",
+       "为网页搜索功能生成 Tavily API Key",
+       "了解课程结构与学习目标"
+      ]
+     },
+     {
+      "part": "2. 部署推理 NIM",
+      "time": "",
+      "items": [
+       "理解 NVIDIA Nemotron 推理模型与 AI 智能体",
+       "探索推理 token 与测试时缩放 (test-time scaling) 概念",
+       "通过 NVIDIA 托管端点部署并交互调用推理模型",
+       "对比启用与未启用推理功能时的响应差异",
+       "学习如何在本地本地环境 (on-premises) 部署 NIM"
+      ]
+     },
+     {
+      "part": "3. 部署 RAG 工作流",
+      "time": "",
+      "items": [
+       "理解 RAG 基本原理，及其如何应对 LLM 的局限性",
+       "部署完整的 RAG 系统，含向量数据库与文档摄入服务",
+       "处理含文本、表格与图像的多模态文档",
+       "学习文档摄入、检索与重排序相关 API",
+       "对比启用与禁用知识库时的响应效果"
+      ]
+     },
+     {
+      "part": "4. 部署深度研究智能体",
+      "time": "",
+      "items": [
+       "区分深度研究与传统搜索及简单 RAG 的不同",
+       "部署 NVIDIA AI-Q 研究助理蓝图",
+       "创建含人工审批环节的研究计划",
+       "在 RAG 与网页资源间开展并行搜索",
+       "生成带引用标注与来源归属的综合性研究报告",
+       "通过对话式问答与迭代编辑持续优化报告"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>具备基础 Python 编程经验，并熟悉 Jupyter 笔记本操作</li><li>了解 AI/ML 相关概念（大语言模型 LLM、嵌入向量等知识有帮助但非必需）</li><li>熟悉 Docker 及容器化应用将更有优势</li><li>需免费 NVIDIA API Key（可通过<a href=\"https://catalog.ngc.nvidia.com/\" target=\"_blank\" rel=\"noopener\">NVIDIA NGC</a>获取——实验中提供详细说明）</li><li>需免费 Tavily API Key 以支持网页搜索（可通过<a href=\"https://www.tavily.com/\" target=\"_blank\" rel=\"noopener\">Tavily</a>获取——实验中提供详细说明）</li></ul>",
+     "<p><b>所用工具、库与框架：</b> Python、 <a href=\"https://developer.nvidia.com/nim\" target=\"_blank\" rel=\"noopener\">NVIDIA NIM</a>、 <a href=\"https://www.nvidia.com/en-us/AI-data-science/products/nemo/\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo</a>、 <a href=\"https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1_5\" target=\"_blank\" rel=\"noopener\">NVIDIA Nemotron</a>、 <a href=\"https://github.com/NVIDIA-AI-Blueprints/aiq-research-assistant\" target=\"_blank\" rel=\"noopener\">AI-Q 研究助理蓝图</a>、 <a href=\"https://github.com/NVIDIA-AI-Blueprints/rag\" target=\"_blank\" rel=\"noopener\">NVIDIA RAG 蓝图</a>、 <a href=\"https://milvus.io/\" target=\"_blank\" rel=\"noopener\">Milvus</a>、 <a href=\"https://www.tavily.com/\" target=\"_blank\" rel=\"noopener\">Tavily 搜索 API</a>、 <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noopener\">Docker</a></p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-43",
+   "slug": "s-fx-43",
+   "codes": [
+    "S-FX-43"
+   ],
+   "category": "ai-app",
+   "subcategory": "agent",
+   "title_zh": "使用 OpenShell 和 NemoClaw 构建安全智能体",
+   "title_en": "Securing Agents with NemoClaw and OpenShell",
+   "summary": "从一次 API 调用出发，逐步实现智能体协作、基于可靠信息的检索、深度规划与安全执行；以 NemoClaw 为参考技术栈、OpenShell 为沙箱环境。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "4 小时",
+   "duration_official": "04:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLMs"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-43",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "4 小时",
+     "raw_hours": "自主 4h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 OpenShell 和 NemoClaw 构建安全智能体",
+     "title_en": "Securing Agents with NemoClaw and OpenShell",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-43%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-43%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>现代智能体无处不在，其概念其实很简单：将模型连接到工具和记忆，并通过路由决策不断运行，直到任务完成。本课程将从零开始构建这样的系统，然后把这些理念与支撑实际部署的智能体框架 (OpenClaw 或 Hermes) 联系起来。您将从一次 API 调用起步，逐步学习智能体协作、基于可靠信息的检索、深度规划和安全执行，并使用 NVIDIA NemoClaw 作为参考技术栈来搭建系统，以 OpenShell 作为沙盒环境，保障智能体的安全运行。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，学员将能够：</p>",
+     "<ul><li>构建基本的智能体循环，并识别其核心组件</li><li>在智能体系统中实现可靠的工具使用和函数调用</li><li>使用结构化路由模式设计和协调多智能体系统</li><li>使用 OpenShell 配置智能体身份，并确保操作安全且在沙盒中进行</li><li>部署和管理自主智能体，同时构建持久化技能库</li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-29",
+   "slug": "c-fx-29",
+   "codes": [
+    "C-FX-29"
+   ],
+   "category": "ai-app",
+   "subcategory": "agent",
+   "title_zh": "使用 LLM 开发安全的 AI 智能体",
+   "title_en": "Developing Secure AI Agents with LLMs",
+   "summary": "智能体安全攻防全流程：亲手构建、攻击并防御一个小型智能体系统，掌握分层防御与负责任部署实践。 不在公开目录；GTC Berlin 2026-10 公开班仍开设。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "hidden",
+   "status_label": "非公开目录",
+   "status_note": "非公开目录 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Generative AI/LLM",
+    "Nemotron"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-29",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "hidden",
+      "label": "非公开目录",
+      "note": "非公开目录 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "使用 LLM 开发安全的 AI 智能体",
+     "title_en": "Developing Secure AI Agents with LLMs",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-29%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-29%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>AI 智能体会读取文件、调用 API、运行代码，并代表用户跨系统执行操作。每增加一个工具、数据源或权限，既扩展了智能体的能力，也扩大了攻击者可以触及的范围。</p>",
+     "<p>本课程覆盖智能体 AI 安全从攻击到防御的完整过程：说明智能体如何构建、攻击者如何瞄准它们，以及分层防御与负责任的部署实践如何降低风险。动手实验把这些理念应用到你亲手构建、攻击并防御的小型智能体系统上。</p>"
+    ],
+    "objectives": [
+     "<ul><li>用威胁模型与对手画像描述智能体系统的安全轮廓</li><li>识别智能体的组成部件，以及部件之间的信任边界</li><li>认识针对智能体系统的主要攻击类别及其成立条件</li><li>比较不同防御措施能阻止什么、仍暴露什么，并将它们分层组合</li><li>规划负责任的部署，落实问责、透明与可审计</li></ul>"
+    ],
+    "topics": [
+     "<p>课程按六个部分展开，从安全基础一直到最终测评。</p>"
+    ],
+    "outline": [
+     {
+      "part": "0. 安全基础",
+      "time": "",
+      "items": [
+       "系统保护什么，以及如何被攻破",
+       "安全属性与对应威胁",
+       "信任边界与威胁建模"
+      ]
+     },
+     {
+      "part": "1. AI 智能体的解剖与维度",
+      "time": "",
+      "items": [
+       "模型、执行框架、工具、记忆与权限",
+       "塑造智能体能力与风险的设计维度",
+       "实验：给编码智能体一个任务，再把工作拆分给一个小型智能体团队"
+      ]
+     },
+     {
+      "part": "2. 攻击向量分类",
+      "time": "",
+      "items": [
+       "对手画像：从外部攻击者到用户与内部人员",
+       "提示注入、工具投毒、记忆与数据投毒、供应链攻击",
+       "实验：分别从外部、以用户身份、从内部攻击你的智能体系统"
+      ]
+     },
+     {
+      "part": "3. 现有防御机制",
+      "time": "",
+      "items": [
+       "运行时防护：护栏、监控与人工监督",
+       "安全设计、身份与访问管理、加固",
+       "实验：把智能体系统限制在沙箱中，再对每项防御重放攻击"
+      ]
+     },
+     {
+      "part": "4. 构建负责任的智能体系统",
+      "time": "",
+      "items": [
+       "问责、透明与可审计",
+       "风险评估、事件响应与持续监督",
+       "实验：测试权限如何在智能体之间传递，并为你使用的系统规划一次审查"
+      ]
+     },
+     {
+      "part": "5. 总结与测评",
+      "time": "",
+      "items": [
+       "课程关键要点",
+       "进一步学习资源",
+       "针对你所构建、攻击与防御的系统完成最终测评"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>熟悉大语言模型</li><li>了解智能体系统基础</li><li>了解网络安全基础</li></ul>",
+     "<p>涉及工具：Python、JupyterLab、OpenAI Codex、NVIDIA OpenShell。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-MF-03",
+   "slug": "c-mf-03",
+   "codes": [
+    "C-MF-03"
+   ],
+   "category": "ai-app",
+   "subcategory": "agent",
+   "title_zh": "构建可观测、可扩展的多智能体工作流",
+   "title_en": "Building Observable and Scalable Multi-Agent Workflows",
+   "summary": "面向工业资产生命周期管理的多智能体工作流：基于 NeMo Agent Toolkit（NAT）+ NIM + Tesseract 时序基础模型，实现数据查询分析、预测、剩余寿命估计与异常检测。 不在公开目录；2026-09 仍有 NVIDIA 公开班（资产生命周期管理方向）。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "hidden",
+   "status_label": "非公开目录",
+   "status_note": "非公开目录 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-MF-03",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "hidden",
+      "label": "非公开目录",
+      "note": "非公开目录 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "构建可观测、可扩展的多智能体工作流",
+     "title_en": "Building Observable and Scalable Multi-Agent Workflows",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MF-03%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MF-03%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程围绕工业资产生命周期管理场景，讲解如何用 NVIDIA NeMo Agent Toolkit（NAT）从零构建可观测、可扩展的多智能体工作流。课程使用 NASA 涡轮风扇发动机时序数据集，带你理解智能体配置、工具定义与评测框架等 NAT 核心机制，并通过可观测性与监控能力，定位端到端工作流中的延迟瓶颈与准确率问题。</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用 NAT 与 NASA 涡轮风扇发动机时序数据集，从零开发多智能体工作流</li><li>通过智能体配置、工具定义与评测框架等 NAT 特性，理解多智能体方案的内部机制</li><li>增强方案能力：修改现有工具定义、添加新工具，并通过提示工程改进效果</li><li>利用可观测性与监控特性，获得端到端工作流的细粒度可见性，识别延迟瓶颈与准确率问题</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>NVIDIA NeMo Agent Toolkit（NAT）</li><li>NVIDIA NV-Tesseract 时序基础模型</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "",
+      "items": [
+       "与讲师见面",
+       "在 learn.nvidia.com/join 创建账户"
+      ]
+     },
+     {
+      "part": "构建可观测、可扩展的多智能体工作流",
+      "time": "",
+      "items": [
+       "代理式工作流简介",
+       "NVIDIA NeMo Agent Toolkit（NAT）",
+       "数据检索与绘图工具",
+       "深入工作流与数据输出",
+       "动手练习"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "可观测性与监控",
+      "time": "",
+      "items": [
+       "可观测性指标与工具",
+       "配置与绘图调整",
+       "长链查询与文档观测",
+       "动手练习"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "NAT 评测",
+      "time": "",
+      "items": [
+       "评测动机与 NAT 自定义评估器",
+       "时序分析",
+       "NVIDIA NV-Tesseract",
+       "动手练习"
+      ]
+     },
+     {
+      "part": "总结回顾",
+      "time": "",
+      "items": [
+       "回顾关键要点并答疑",
+       "完成测评以获得证书",
+       "填写课程问卷"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>具备 Python 基础</li></ul>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-17",
+   "slug": "c-fx-17",
+   "codes": [
+    "C-FX-17"
+   ],
+   "category": "ai-app",
+   "subcategory": "multimodal",
+   "title_zh": "使用多模态模型构建 AI 智能体",
+   "title_en": "Building AI Agents with Multimodal Models",
+   "summary": "构建可理解图像、视频等多模态输入的 AI 智能体，打通多模态模型与智能体工作流。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 精选 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Generative AI/LLM",
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-17",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 精选 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "使用多模态模型构建 AI 智能体",
+     "title_en": "Building AI Agents with Multimodal Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-17%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-17%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>就像人类拥有多种感官来感知周围的世界一样，计算机也有各种传感器来帮助感知人类世界。在医疗行业，计算机断层扫描（CT）提供了用于检测潜在危险异常的 3D 表示。机器人行业，激光雷达被用来帮助机器人感知深度并在周围复杂的地形中导航。本课程中，学员将探索不同的融合技术，开发能使用多种不同数据类型进行推理的神经网络智能体。</p>",
+     "<p>参加本次培训，您将学到：</p>"
+    ],
+    "objectives": [
+     "<ul><li>不同的数据类型及如何使其适用于神经网络</li><li>模型融合，以及早期融合、晚期融合和中期融合的区别</li><li>使用 OCR 进行 PDF 提取</li><li>模态和智能体编排的区别</li><li>使用视频搜索和摘要（VSS）定制 NVIDIA AI Blueprints</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "早期和晚期融合",
+      "time": "60 分钟",
+      "items": [
+       "使用相机和 LiDAR 数据预测物体位置",
+       "转换各种数据类型，使其适用于神经网络"
+      ]
+     },
+     {
+      "part": "中间融合",
+      "time": "60 分钟",
+      "items": [
+       "探索有效多模态模型架构背后的理论",
+       "训练对比预训练模型",
+       "创建向量数据库"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "模型映射（projection）",
+      "time": "120 分钟",
+      "items": [
+       "将 Llama 2 转换为视觉语言模型（VLM）",
+       "使用光学字符识别（OCR）工具处理 PDF"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "模型编排",
+      "time": "120 分钟",
+      "items": [
+       "使用 Cosmos Nemotron 分析视频",
+       "使用 VSS 回答用户关于视频内容的查询",
+       "使用 NVIDIA AI Blueprints 进行编排"
+      ]
+     },
+     {
+      "part": "评估测试和总结",
+      "time": "60 分钟",
+      "items": [
+       "回顾所学要点",
+       "通过映射将预训练模型转换为能够接收不同的数据类型，完成评估并获得证书",
+       "填写培训调查表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>对深度学习概念有基本的理解熟悉至少一个深度学习框架，比如 TensorFlow, PyTorch 或者 Keras，本课程使用的是 PyTorch</p>",
+     "<p>使用的工具、库和框架：PyTorch, CLIP</p>",
+     "<p>课程评测方式：基于所学实现模型映射</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-08",
+   "slug": "c-fx-08",
+   "codes": [
+    "C-FX-08",
+    "S-FX-14"
+   ],
+   "category": "ai-app",
+   "subcategory": "multimodal",
+   "title_zh": "构建基于扩散模型的生成式 AI 应用",
+   "title_en": "Generative AI with Diffusion Models",
+   "summary": "深入去噪扩散模型：构建 U-Net 从纯噪声生成图像，结合 CLIP 实现文本到图像生成。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "US$30",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "即将下架 10月已有 / 在售 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-08",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "构建基于扩散模型的生成式 AI 应用",
+     "title_en": "Generative AI with Diffusion Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-08%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-08%2BV1-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-14",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "生成式 AI - 扩散模型基础",
+     "title_en": "Generative AI with Diffusion Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-14%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-14%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>得益于计算能力的提升和科学理论的进步，生成式 AI 离我们越来越近，特别是其在创造性内容生成、数据增强、仿真规划、异常检测、药物研发和个性化推荐等诸多方面所展现出的非凡成就，生成式 AI 将在各行各业中扮演愈发重要的角色。在本课程中，我们将深入探讨去噪扩散模型，这是当下从文本转换为图像的一种非常流行的手段，正在颠覆着多个行业的发展。</p>",
+     "<p>参加本次培训，您将学习：</p>"
+    ],
+    "objectives": [
+     "<ul><li>构建 U-Net 模型从纯噪声出发生成图像</li><li>使用去噪扩散过程提高生成图像的质量</li><li>使用上下文的嵌入向量控制图像的输出</li><li>使用对比语言-图像预训练 (CLIP) 神经网络按照英文文本提示生成图像</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "从U-Net 到扩散模型",
+      "time": "60 分钟",
+      "items": [
+       "构建一个U-Net，即一种图像自编码器",
+       "学习转置卷积来放大图像",
+       "学习非序列化的神经网络和残差连接",
+       "尝试向 U-Net 注入噪声来生成新图像"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "10 分钟",
+      "items": []
+     },
+     {
+      "part": "扩散过程",
+      "time": "90 分钟",
+      "items": [
+       "了解如何使用前向扩散过程 (DDPM) 创建一系列噪声越来越大的图像",
+       "了解如何在噪声生成序列中向前跳过以加快网络训练 (DDIM)",
+       "使用贝叶斯定理去除图像中的噪声以进行反向扩散过程"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "通过上下文进行控制",
+      "time": "60 分钟",
+      "items": [
+       "了解如何通过添加上下文嵌入来更改扩散过程的输出",
+       "添加额外的模型优化，例如",
+       "正弦位置嵌入",
+       "高斯误差线性单元（GELU） 激活函数",
+       "注意力机制"
+      ]
+     },
+     {
+      "part": "使用 CLIP 将文本转换为图像",
+      "time": "60 分钟",
+      "items": [
+       "循序解析 CLIP 架构，了解它如何将图像嵌入与文本嵌入关联起来",
+       "使用 CLIP 来训练文本到图像的扩散模型"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "10 分钟",
+      "items": []
+     },
+     {
+      "part": "当下领先的模型",
+      "time": "60 分钟",
+      "items": [
+       "了解多种目前最先进的生成式 AI 模型，并将它们与课上所学的概念关联起来",
+       "讨论提示工程以及如何更好地影响生成式 AI 模型的输出"
+      ]
+     },
+     {
+      "part": "值得信赖的人工智能和总结",
+      "time": "60 分钟",
+      "items": [
+       "了解内容真实性以及如何构建值得信赖的模型",
+       "回顾所学要点并解答问题",
+       "完成评估并获得证书",
+       "填写培训调查表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>熟悉 PyTorch熟悉深度学习</p>",
+     "<p>使用的工具、库和框架：PyTorch, CLIP</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-27",
+   "slug": "c-fx-27",
+   "codes": [
+    "C-FX-27"
+   ],
+   "category": "inference",
+   "subcategory": null,
+   "title_zh": "大规模部署与优化 AI 推理",
+   "title_en": "Deploying and Optimizing AI Inference at Scale",
+   "summary": "从自回归解码、KV Cache、内存带宽与调度等推理第一性原理出发，设计并优化基于 vLLM / Kubernetes 的大规模 LLM 推理系统。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-27",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "大规模部署与优化 AI 推理",
+     "title_en": "Deploying and Optimizing AI Inference at Scale",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-27%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-27%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>随着基础模型向更深层次的测试时计算 (test-time computation) 演进，推理成为主要的扩展瓶颈。延迟、吞吐量和成本由少数几个关键因素决定：自回归解码、KV-Cache 增长、内存带宽以及在竞争条件下的调度。本课程从这些新的推理规律出发，从基本原理开始，带您逐步构建真实系统。</p>",
+     "<p>您将从在 Kubernetes 上部署单体式和网关式 vLLM 开始，建立基准行为，然后过渡到使用内置 KV-aware 路由与调度的 NVIDIA Dynamo，操作聚合式与非聚合式推理架构。重点在于可观测性：您将部署完整的堆栈 (Prometheus、Grafana、Loki、Tempo)，以监控指标、捕获结构化日志并执行分布式追踪。最终您将理解推理阶段的时间和成本是花在了哪里——以及不同的架构设计在生产环境中会如何影响时间成本曲线。</p>"
+    ],
+    "objectives": [
+     "<ul><li>从第一性原理出发思考 LLM 推理，包括预填充 (prefill) 与解码 (decode) 的对比、KV-Cache 扩展以及内存与计算之间的权衡</li><li>在 Kubernetes 上部署基于 vLLM 的推理系统，从单体式服务开始</li><li>使用 NVIDIA Dynamo 实现聚合式与非聚合式推理，并支持 KV-aware 的路由与调度</li><li>暴露推理服务并跟踪 token 级别使用情况，用于监控与成本管理</li><li>部署 Prometheus、Grafana、Loki 和 Tempo，以观察请求、标记和系统组件层面的推理行为</li><li>使用关键指标（如 TTFT、跨 token 延迟、吞吐量和尾延迟）衡量推理性能</li><li>通过实证基准比较单体式、网关式与非聚合式推理系统之间的架构权衡</li></ul>",
+     "<p>在本课程中，学习者将使用 NVIDIA Dynamo 在分布式环境中部署模型。</p>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "15min",
+      "items": [
+       "认识讲师"
+      ]
+     },
+     {
+      "part": "LLM 推理原理、K8s 基础与单体架构",
+      "time": "60min",
+      "items": [
+       "推理的物理原理（理论）",
+       "新的扩展定律",
+       "理论：优化的检查项（规模化前）",
+       "架构与工具入门"
+      ]
+     },
+     {
+      "part": "网关层与韧性工程 (Resilience Engineering)",
+      "time": "120min",
+      "items": [
+       "理论：控制平面与可靠性模式"
+      ]
+     },
+     {
+      "part": "打破单体架构",
+      "time": "120min",
+      "items": [
+       "解耦：预填充与解码分离（理论）",
+       "MoE 挑战：密集型与稀疏型 + 专家并行",
+       "Dynamo 架构：KVBM + NIXL + Planner + 可观测性堆栈 (Observability Stack)"
+      ]
+     },
+     {
+      "part": "Dynamo 架构实战",
+      "time": "60min",
+      "items": [
+       "动手实践"
+      ]
+     },
+     {
+      "part": "回顾",
+      "time": "60min",
+      "items": [
+       "回顾关键要点并解答总结性问题",
+       "完成评估以获得证书",
+       "填写课程调查问卷"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li></li><li>命令行操作熟练</li><li>具备配置文件（例如 YAML、JSON）使用经验</li><li>熟悉容器及基于容器的工作流（例如 Docker），并对 Kubernetes 有基本了解</li><li>对大语言模型 (LLM) 推理概念有基本理解</li><li>熟悉分布式计算概念，如数据并行或模型并行</li></ul>",
+     "<p><b>使用的工具/技术/框架：</b></p>",
+     "<ul><li><a href=\"https://developer.NVIDIA.com/dynamo\" target=\"_blank\" rel=\"noopener\">NVIDIA Dynamo</a></li></ul>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-24",
+   "slug": "s-fx-24",
+   "codes": [
+    "S-FX-24"
+   ],
+   "category": "inference",
+   "subcategory": null,
+   "title_zh": "大语言模型压缩：剪枝、蒸馏与量化",
+   "title_en": "The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified",
+   "summary": "掌握剪枝、蒸馏、量化三大模型压缩技术，在大规模场景部署高性能、低成本 LLM。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM",
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-24",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "大语言模型压缩：剪枝、蒸馏与量化",
+     "title_en": "The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-24%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-24%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>近年来，大型语言模型（LLM）的能力不断提升，在工业界催生了许多全新的应用场景，当前规模最大的模型在多数主流的人工智能推理基准上已接近饱和表现。然而，现代大模型庞大的参数规模也带来了关键挑战：巨大的内存占用显著推高了计算成本，增加了部署难度，并在在线环境中造成推理时延的上升。本课程聚焦于“模型压缩”这一关键技能，即在尽可能保持模型效果的前提下，系统性地降低模型规模和计算开销。课程将系统讲解并配合实操练习三类核心方法：剪枝（Pruning）、知识蒸馏（Knowledge Distillation）和量化（Quantization）。</p>",
+     "<p>课程内容设计上紧密结合理论与实战。一方面会讲解各类技术的基本原理和实现机制，并系统分析在精度、速度以及硬件约束之间必须面对的权衡；另一方面会示范如何将多种方法组合使用以获得更高的整体效率。此外，课程还将覆盖完整的优化流程：从模型压缩到高效部署，再到使用业界标准工具进行严谨的性能评测。完成课程后，你将具备将这些技术应用到实际项目中的实践能力，并能验证所得深度学习模型在资源利用上的优化效果。</p>",
+     "<p>在本课程中，你将学习如何针对具体的工业或科研问题选择合适的模型压缩方法，理解在精度、时延、成本和硬件需求等方面的权衡，并掌握基于 NVIDIA 技术栈将这些方法真正落地部署的实践能力。</p>",
+     "<p>你将学会如何：</p>"
+    ],
+    "objectives": [
+     "<ul><li>压缩策略设计：根据项目约束，为特定的工业或科研场景选择最合适的模型压缩方法。</li><li>权衡分析：理解并评估不同压缩技术在精度、时延、成本和硬件要求等维度的关键权衡。</li><li>量化实现：应用多种量化技术，在显著降低模型规模与计算需求的同时，有效维持模型性能。</li><li>剪枝执行：掌握包括结构化权重剪枝在内的多种剪枝策略，在不显著牺牲精度的前提下降低模型复杂度与参数量。</li><li>蒸馏应用：实现软知识蒸馏，将大模型中的知识高效迁移到更小的学生模型中。</li><li>部署优化：综合运用多种压缩方法，并结合部署解决方案，对压缩后的模型进行高效评测和实战部署。</li><li>课程考核：学员将把所学技术应用于一个全新的真实用例，通过达到指定精度目标来完成课程考核。</li></ul>",
+     "<p>在课程结束时，你将能够为 LLM 选择合适的模型压缩方法，在尽量不牺牲精度的前提下缩小模型规模，并能将这些技术应用于自己的模型和项目中。</p>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-06",
+   "slug": "c-fx-06",
+   "codes": [
+    "C-FX-06"
+   ],
+   "category": "inference",
+   "subcategory": null,
+   "title_zh": "构建对话式 AI 应用",
+   "title_en": "Building Conversational AI Applications",
+   "summary": "用 NeMo 定制 ASR / TTS 模型，用 Riva 部署端到端对话 AI 流水线，并以 Helm / Kubernetes 实现生产级扩展。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "9 小时",
+   "duration_official": "09:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-06",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "9 小时",
+     "raw_hours": "讲师 9h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "构建对话式 AI 应用",
+     "title_en": "Building Conversational AI Applications",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-06%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-06%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程讲解如何基于 NVIDIA Riva 与 NeMo 构建端到端对话式 AI 应用：覆盖 ASR 语音识别、NLP 与 TTS 语音合成的完整流水线，并把应用部署到 Kubernetes 集群。课程从音频到频谱图再到文本的 ASR 示例入手，逐步深入到模型定制与生产级部署。</p>"
+    ],
+    "objectives": [
+     "<ul><li>在 Riva 上定制并部署 ASR 与 TTS 模型</li><li>在 Riva 上构建并部署包含 ASR、NLP 与 TTS 模型的端到端对话式 AI 流水线</li><li>使用 Helm Chart 在 Kubernetes 集群中部署可扩展的生产级对话式 AI 应用</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>对话式 AI 简介</li><li>定制对话式 AI 流水线</li><li>推理与部署</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "",
+      "items": [
+       "与讲师见面",
+       "在 courses.nvidia.com/join 创建账户"
+      ]
+     },
+     {
+      "part": "对话式 AI 简介",
+      "time": "",
+      "items": [
+       "完成 ASR 模型示例：从音频到频谱图再到文本",
+       "探索解码器、定制方法与更多模型，包括逆文本归一化（ITN）、标点与大小写、语种识别",
+       "部署 Riva ASR"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "定制对话式 AI 流水线",
+      "time": "",
+      "items": [
+       "探索频谱图生成器模型与声码器模型",
+       "使用文本归一化与字素到音素（G2P）转换定制发音",
+       "在 Riva 中部署完整的 ASR-NLP-TTS 定制流水线"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "推理与部署挑战",
+      "time": "",
+      "items": [
+       "理解推理部署流程",
+       "分析非功能性需求及其影响",
+       "使用 Helm Chart 在 Kubernetes 集群中部署对话式 AI 应用"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "总结回顾",
+      "time": "",
+      "items": [
+       "回顾学习要点并答疑",
+       "完成测评以获得证书",
+       "填写课程问卷",
+       "了解如何搭建自己的 AI 应用开发环境"
+      ]
+     }
+    ],
+    "prerequisites": []
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-01",
+   "slug": "c-fx-01",
+   "codes": [
+    "C-FX-01",
+    "S-FX-01"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "深度学习基础 —— 理论与实践入门",
+   "title_en": "Fundamentals of Deep Learning",
+   "summary": "DLI 经典第一课：通过端到端项目掌握深度学习核心概念与实践（数据增强、迁移学习、CNN 等）。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "即将下架 精选 10月已有 / 在售 精选 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-01",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 精选 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "深度学习基础 —— 理论与实践入门",
+     "title_en": "Fundamentals of Deep Learning",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-01%2BV3",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-01%2BV3-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-01",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 精选 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "深度学习新手入门",
+     "title_en": "Getting Started with Deep Learning",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-01%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-01%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>全球的组织机构和企业正在运用人工智能 (AI) 来应对所面临的巨大挑战和机遇，例如医疗专业人员采用 AI 为病人提供更准确、更快速的诊断，零售企业使用 AI 提供个性化的客户购物体验，汽车制造商应用 AI 让私家车、共享出行和运输服务更加安全和高效。深度学习是一种功能强大的 AI 方法，它运用多层人工神经网络在目标检测、语音识别和语言翻译等任务中实现了出色的准确性。即便是那些让软件编写专家都觉得过于复杂和无从下手的数据，计算机都可以通过深度学习方法来从这些数据中学习和识别模式。</p>",
+     "<p>在本课程中，结合动手实践，您将主要学习深度学习在计算机视觉领域的原理和应用开发技能，并了解自然语言处理的基础知识。您将从零开始训练深度学习模型，运用相关工具和技巧，来获得高精确度的结果。您还将学习使用免费、先进的经过训练的模型，来大幅节省时间，快速落地深度学习应用。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够：</p>",
+     "<ul><li>学到训练深度学习模型所需的基础技能和工具</li><li>了解常见的深度学习数据类型和模型架构</li><li>通过数据增强优化数据集，提高模型精准度</li><li>通过模型间的迁移学习，用较少的数据和计算量获得高效的结果</li><li>利用先进的深度学习框架自信地运作自己的项目</li></ul>"
+    ],
+    "topics": [
+     "<p><strong>课程涵盖的技术：</strong>PyTorch，Pandas，卷积神经网络（CNNS），数据增强，迁移学习，自然语言处理</p>"
+    ],
+    "outline": [
+     {
+      "part": "介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "深度学习机制",
+      "time": "180 分钟",
+      "items": [
+       "通过训练一个计算机视觉模型，来学习深度学习训练的过程",
+       "利用卷积神经网络来提高视觉应用中的预测精度",
+       "应用数据增强来增强数据集，并改进模型泛化能力"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "预训练模型",
+      "time": "120 分钟",
+      "items": [
+       "集成一个预先训练好的图像分类模型，以创建一个自动狗门",
+       "利用迁移学习创建个性化的狗门，只让自家的狗进入",
+       "使用大语言模型 (LLM) 根据提供的文本回答问题"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "目标分类：",
+      "time": "120 分钟",
+      "items": [
+       "创建并训练一个能够分析彩色图像的模型",
+       "构建一个能够最大限度利用小数据集的数据生成器",
+       "结合迁移学习和特征提取提升训练速度",
+       "探讨可以进一步提升技能的先进神经网络架构和当下研究领域"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "15 分钟",
+      "items": [
+       "回顾所学关键内容",
+       "完成测试并获取证书",
+       "填写培训调查表",
+       "了解如何设置您自有的 AI 应用开发环境"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>&gt; 了解 Python 3 中的编程基本概念，如函数、循环、字典和数组</p>",
+     "<p>&gt; 熟悉 Pandas 数据结构</p>",
+     "<p>&gt; 了解如何计算线性回归</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-03",
+   "slug": "c-fx-03",
+   "codes": [
+    "C-FX-03"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "构建基于 Transformer 的自然语言处理应用",
+   "title_en": "Building Transformer-Based Natural Language Processing Applications",
+   "summary": "用 PyTorch 搭建 Transformer，基于 BERT 构建命名实体识别（NER）应用，并用 ONNX / TensorRT 部署到 Triton 推理服务器。",
+   "level": "高级",
+   "level_official": "Technical - Advanced",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中",
+    "日"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-03",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中",
+      "日"
+     ],
+     "title_zh": "构建基于 Transformer 的自然语言处理应用",
+     "title_en": "Building Transformer-Based Natural Language Processing Applications",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-03%2BV3",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-03%2BV3-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>在过去的十年中，自然语言处理 (NLP) 的应用呈爆炸式增长。随着人工智能助手的大量出现，以及企业将更多的人机交互体验融入到业务中，理解如何使用 NLP 技术来操作、分析和生成基于文本的数据是至关重要的。现代技术可以像人类一样，捕捉语言的细微差别、使用情境和复杂程度。如果设计正确得当，开发人员可以使用这些技术来构建强大的 NLP 应用，在聊天机器人、AI 语音代理等众多程序中实现自然顺畅的人机交互。</p>",
+     "<p>深度学习模型在 NLP 中得到了广泛的应用，因为它们能够对众多语境和语言进行准确的概括。基于Transformer的模型，比如BERT (Bidirectional Encoder Representations from Transformers)，在问答系统的SQuAD指标、实体识别、意图识别、情感分析等方面实现了与人类基准相媲美的准确率，推动了NLP产生革命性的进展。</p>",
+     "<p>在此课程中，您将学习如何使用基于 Transformer 的自然语言处理模型完成文本分类任务（如文档归类）和命名实体识别 (NER) 任务，以及如何分析各种模型特性、限制和特点，从而基于衡量标准、应用领域和可用资源来为特定用例选定最适合的模型。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够：</p>",
+     "<ul><li>了解 NLP 文本嵌入任务的快速演进，如 Word2Vec、基于递归神经网络 (RNN) 的嵌入和 Transformer 。</li><li>在不使用 RNN 的情况下，如何利用 Transformer 架构特点（尤其是自注意力机制）创建语言模型。</li><li>使用自监督机制优化 BERT、Megatron 和其他变体中的 Transformer 架构，以取得更好的 NLP 结果。</li><li>利用经过预训练的现代 NLP 模型来完成多个任务，如文本分类、NER 和问答系统。</li><li>管理推理挑战，以及为实时应用部署经过优化的模型。</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "创建账户，登录课程"
+      ]
+     },
+     {
+      "part": "Transformer 入门",
+      "time": "120 分钟",
+      "items": [
+       "在PyTorch中构建Transformer架构",
+       "计算自注意力矩阵",
+       "使用Transformer预训练模型将英语翻译成德语"
+      ]
+     },
+     {
+      "part": "午休",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "自监督、BERT及更多",
+      "time": "120 分钟",
+      "items": [
+       "构建文本分类项目，对摘要内容进行分类",
+       "构建命名实体识别 (NER) 项目，以识别文本中的疾病名称",
+       "使用特定领域的模型提高项目的精准度"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "NLP 推理和部署",
+      "time": "120 分钟",
+      "items": [
+       "学习如何在NVIDIA Triton上部署NLP项目以进行实时推理",
+       "为部署准备模型",
+       "使用 NVIDIA® TensorRT™优化模型",
+       "部署模型和测试"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "15 分钟",
+      "items": [
+       "回顾所学关键内容",
+       "完成测试并获取证书",
+       "填写调查表",
+       "了解如何设置您自有的深度学习环境，以及讨论其他资源和培训"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>具备 Python 编码和使用库函数与参数的经验具备对深度学习框架（如 TensorFlow、PyTorch 或 Keras）的基本理解具备对神经网络的基本了解</p>",
+     "<p>满足如上知识要求，推荐学习这些内容: Python Tutorial, Overview of Deep Learning Frameworks, PyTorch Tutorial, Deep Learning in a Nutshell, 深度学习揭秘（中文字幕）</p>",
+     "<p>工具、库和框架: PyTorch, pandas, NVIDIA NeMo™, NVIDIA Triton™推理服务器</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-07",
+   "slug": "c-fx-07",
+   "codes": [
+    "C-FX-07"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "模型并行 —— 构建和部署大型神经网络",
+   "title_en": "Model Parallelism: Building and Deploying Large Neural Networks",
+   "summary": "面向超大模型（GPT 级 LLM、巨型 ViT 等）的模型并行训练与部署：流水线并行、张量并行等关键技术。",
+   "level": "高级",
+   "level_official": "Technical - Advanced",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-07",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "模型并行 —— 构建和部署大型神经网络",
+     "title_en": "Model Parallelism: Building and Deploying Large Neural Networks",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-07%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-07%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>超大型的深度神经网络 (DNN)，无论是用于自然语言处理 (如 GPT)、计算机视觉 (如规模巨大的视觉 Transformer)，还是语音 AI (如 Wave2Vec 2)，都具有区别于其较小规模同类模型的特殊属性。基于海量数据集训练出来的 DNN 的规模越来越大，使得它们只需再经过少量示例训练就能够适应新任务要求，从而加快了向通用人工智能的迈进。使用庞大的数据集，训练包含数百亿到千亿参数的模型并非易事，这需要独特的方法来综合运用人工智能、高性能计算 (HPC) 和系统知识。本课程的目标就是学习如何训练超大型的神经网络并将其部署到生产中。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够：</p>",
+     "<ul><li>跨多个服务器训练神经网络</li><li>使用激活检查点、梯度累积和各种形式的模型并行等技术，来克服与大型模型内存占用相关的挑战</li><li>捕获并了解训练性能特征以优化模型架构</li><li>使用 TensorRT-LLM 将超大型多 GPU 模型部署到生产环境</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录课件系统"
+      ]
+     },
+     {
+      "part": "训练大模型",
+      "time": "120 分钟",
+      "items": [
+       "了解训练大型模型的需求和主要挑战",
+       "了解训练大规模所需的基本技术和工具",
+       "了解分布式训练和 Slurm 作业调度程序",
+       "使用数据并行训练 GPT 模型",
+       "分析训练过程并理解执行的性能"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "模型并行高级技能",
+      "time": "120 分钟",
+      "items": [
+       "使用一系列节省内存的技术来增加模型规模",
+       "了解 tensor 和并行工作流",
+       "超越自然语言处理，了解 DeepSpeed",
+       "自动调整模型性能",
+       "了解混合专家（MoE）模型"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "大模型推理",
+      "time": "120 分钟",
+      "items": [
+       "理解与大型模型相关的部署挑战",
+       "探索模型缩减技术",
+       "学习使用 TensorRT-LLM 库",
+       "学习使用 Triton 推理服务器",
+       "理解将 GPT 检查点部署到生产环境的过程",
+       "查看提示工程的示例"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "30 分钟",
+      "items": [
+       "回顾今日所学",
+       "完成评估测试和获取证书",
+       "填写反馈表",
+       "了解如何设置您自己的 AI 应用开发环境"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>熟悉 PyTorch熟悉深度学习和数据并行训练概念先学习过《数据并行 —— 用多 GPU 训练神经网络》 和《构建基于 Transformer 的自然语言处理应用》课程会很有帮助（可选）</p>",
+     "<p>使用的工具、技术、框架：PyTorch, Megatron-LM, DeepSpeed, Slurm, Triton Inference Server</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-MG-01",
+   "slug": "c-mg-01",
+   "codes": [
+    "C-MG-01"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "数据并行 —— 用多 GPU 训练神经网络",
+   "title_en": "Data Parallelism: How to Train Deep Learning Models on Multiple GPUs",
+   "summary": "学习在多个 GPU 之间分配数据与训练负载，掌握数据并行训练的关键技术与扩展方法。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中",
+    "日"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-MG-01",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中",
+      "日"
+     ],
+     "title_zh": "数据并行 —— 用多 GPU 训练神经网络",
+     "title_en": "Data Parallelism: How to Train Deep Learning Models on Multiple GPUs",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MG-01%2BV3",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MG-01%2BV3-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>现代“深度学习”正面临的数据集规模和模型复杂程度不断增加的挑战。因此，要想卓有成效且高效地训练模型，需要有强大的计算能力。学习在深度学习模型训练期间在多个 GPU 之间分配数据，使得更多基于深度学习应用开发成为可能。</p>",
+     "<p>此外，有效使用配备多个 GPU 的系统可缩短训练时间，从而加快应用开发速度并进一步缩短迭代周期。能够使用多个 GPU 执行训练的团队将具有更大的优势，可以在更短的时间内构建基于更多数据进行训练的模型，大幅提高工程师的工作效率。</p>",
+     "<p>此课程将为您讲解如何应用各种技术在多 GPU 上进行数据并行的深度学习训练，以缩短数据密集型应用所需的训练时间。通过使用深度学习工具、框架和工作流来运作神经网络训练，您将学习如何通过将数据分配到多个 GPU 来缩短模型训练时间，同时保持单个 GPU 上的训练准确性。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够：</p>",
+     "<ul><li>了解如何运用多个 GPU 进行数据并行深度学习训练</li><li>在训练时实现更大吞吐量，以充分利用多个 GPU</li><li>使用 Pytorch 分布式数据并行将训练分发到多个 GPU</li><li>了解并运用关于多 GPU 训练性能和准确性的算法的注意事项</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "随机梯度下降和批量大小的影响",
+      "time": "120 分钟",
+      "items": [
+       "了解单一线程顺序数据处理的问题，以及通过并行处理加速应用的原理",
+       "理解损失函数、梯度下降和随机梯度下降 (SGD)",
+       "了解批量大小对准确性和训练时间的影响，并着眼于其对多 GPU 系统的运用"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "使用 PyTorch 分布式数据并行 (DDP) 在多个 GPU 上进行训练",
+      "time": "120 分钟",
+      "items": [
+       "学习 DDP 如何协调在多个 GPU 之间的训练",
+       "重构单 GPU 训练的程序，以便使用 DDP 在多个 GPU 上运行"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "在扩展到多个 GPU 时保持模型准确性",
+      "time": "90 分钟",
+      "items": [
+       "了解在多个 GPU 上并行训练时，哪些情况可能会导致准确性降低",
+       "学习将训练扩展到多个 GPU 时保持准确性的技巧"
+      ]
+     },
+     {
+      "part": "评估测试",
+      "time": "30 分钟",
+      "items": [
+       "运用课上所学，完成本课程的测验题目，以获得培训证书"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "15 分钟",
+      "items": [
+       "回顾今日所学",
+       "填写反馈表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>使用 Python 进行深度学习训练的经验</p>",
+     "<p>技术：PyTorch、PyTorch 分布式数据并行、NCCL</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-26",
+   "slug": "c-fx-26",
+   "codes": [
+    "C-FX-26",
+    "S-FX-44"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "为大语言模型添加新知识",
+   "title_en": "Adding New Knowledge to LLMs",
+   "summary": "端到端模型定制流水线：先定义评估标准，再测基线、探提示上限、生成训练数据并微调，把开源 LLM 变成领域专用 AI 资产。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有 / 非公开目录 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-FX-26",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "为大语言模型添加新知识",
+     "title_en": "Adding New Knowledge to LLMs",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-26%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-26%2BV2-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-44",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "hidden",
+      "label": "非公开目录",
+      "note": "非公开目录 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "为大语言模型注入新知识",
+     "title_en": "Adding New Knowledge to LLMs",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-44%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-44%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> 大语言模型 (LLM) 的功能越来越强大，但生产工作流往往需要超越通用能力的功能。团队需要的模型能够遵循本地分类体系、返回可靠的数据结构、权衡领域特性，并在部署前在可度量的任务上取得改进。 </p>",
+     "<p> 在这个全天实验课程中，您将为特定领域分流工作流设计并运行端到端的模型定制工作流。您将首先构建一个评测，定义该任务\"更好\"意味着什么，然后度量一个 8B 开源权重模型，测试提示词的上限，生成针对性的合成训练数据，使用监督微调训练 LoRA 适配器，并在任务行为基本到位后，使用直接偏好优化（DPO）来提高响应质量。 </p>",
+     "<p> 课程以 Meridian Response 为基础，这是一个虚拟的人道主义物流组织，需要对传入的防洪响应现场报告进行分类并将其分配到正确的团队。Meridian 是贯穿本课程的案例研究，您在学习如何制定工作流决策。最终的综合项目将相同的决策序列转移到 Atlas Support，一个新的客户支持分流领域，以便您可以在原始案例研究之外练习应用工作流。 </p>",
+     "<p>通过参与这个课程，参与者将能够：</p>"
+    ],
+    "objectives": [
+     "<ul><li>设计一个评测，在训练前捕捉任务行为、可度量的成功和重要的失败模式</li><li>使用评测证据来决定提示词优化、合成数据生成、监督微调还是偏好优化是正确的下一步</li><li>使用教师模型和 NVIDIA NeMo Data Designer 为领域任务生成针对性的合成数据</li><li>使用质量检查和 NVIDIA NeMo Curator 检查和整理生成的数据</li><li>使用 NVIDIA NeMo AutoModel 通过监督微调训练任务聚焦的 LoRA 适配器</li><li>使用 vLLM 部署和评测模型阶段，比较基础、提示词、SFT 和 DPO 的行为与任务指标</li><li>使用 NVIDIA NeMo RL 为直接偏好优化构建和评估偏好对</li><li>理解模型定制的权衡，并将基于证据的决策传达给团队成员和编码智能体</li></ul>"
+    ],
+    "topics": [
+     "<p> 为了教授如何向 LLM 系统添加知识和任务行为，本课程将涵盖以下主题和技术： </p>",
+     "<ul><li>评测优先的模型定制</li><li>任务指标、基线度量和上下文学习天花板测试</li><li>使用 NVIDIA NeMo Data Designer 和 Nemotron 教师模型生成合成数据</li><li>使用 NVIDIA NeMo Curator 进行数据检查、整理和去重</li><li>使用 NVIDIA NeMo AutoModel 和 PEFT 通过 LoRA 适配器进行监督微调（SFT）</li><li>使用 NVIDIA NeMo RL 进行直接偏好优化（DPO）</li><li>使用 vLLM 进行模型服务和评测</li><li>选择最小可行技术以提供缺失信号的决策框架</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "1. 定向",
+      "time": "",
+      "items": [
+       "理解课程目标、实验环境和 JupyterLab 工作流",
+       "认识 Meridian Response，用于支撑工作流决策的贯穿本课程的案例研究",
+       "回顾本课程中使用的核心工具：NVIDIA NeMo AutoModel、NeMo Data Designer、NeMo Curator、NeMo RL、vLLM、LoRA/PEFT 和 Jupyter notebook"
+      ]
+     },
+     {
+      "part": "2. 评测优先",
+      "time": "",
+      "items": [
+       "在生成数据或训练前设计一个评测工具",
+       "在 Meridian 的分类任务上度量基础 8B 模型",
+       "运行上下文学习天花板测试，查看提示词优化能改进模型多少",
+       "将本地模型行为与较大的 API 模型进行比较，并决定什么证据应该指导训练"
+      ]
+     },
+     {
+      "part": "3. 合成数据生成和整理",
+      "time": "",
+      "items": [
+       "使用评测来识别模型缺失的训练信号",
+       "选择并使用教师模型进行合成数据生成",
+       "使用 NVIDIA NeMo Data Designer 构建针对性的记录",
+       "使用 NVIDIA NeMo Curator 检查、过滤、去重和整理记录"
+      ]
+     },
+     {
+      "part": "4. 监督微调",
+      "time": "",
+      "items": [
+       "了解监督训练如何通过示例让模型学会任务行为",
+       "理解为什么 LoRA 对于高效的领域适配很有用",
+       "使用 NVIDIA NeMo AutoModel 配置并运行单轮 SFT 适配器训练任务",
+       "使用 vLLM 部署经训练的适配器，并评测它是否改进了保留的任务评测"
+      ]
+     },
+     {
+      "part": "5. 直接偏好优化",
+      "time": "",
+      "items": [
+       "识别 SFT 之后仍然存在的响应质量差距",
+       "设计一个风格准则并构建选中/拒绝的偏好对",
+       "评测训练前的偏好对质量",
+       "使用 NVIDIA NeMo RL 运行并检查 DPO 工作流，然后评测偏好优化如何改变了模型"
+      ]
+     },
+     {
+      "part": "6. 综合项目",
+      "time": "",
+      "items": [
+       "将相同的定制序列应用于 Atlas Support，一个新的客户支持分流领域",
+       "构建并评测一个基线任务评测",
+       "为新任务生成合成数据并训练 SFT] 适配器",
+       "使用评估门槛来确认每个阶段都是完整的和基于证据的"
+      ]
+     },
+     {
+      "part": "7. 收获",
+      "time": "",
+      "items": [
+       "回顾模型定制的决策手册",
+       "下载参考 notebook、源材料和可带回的资源",
+       "将课程工作流连接到未来的特定领域定制项目"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>熟悉 Python 编程和 Jupyter notebook</li><li>能够舒适地阅读 JSON、YAML、notebook 输出和模型响应</li><li>对 LLM 提示词优化和 API 形的模型调用有基本理解</li><li>不需要具有 NeMo AutoModel、NeMo Data Designer、NeMo Curator 或 NeMo RL 的使用经验</li></ul>",
+     "<p><b>使用的工具、库和服务：</b> Python, <a href=\"https://docs.nvidia.com/nemo/automodel/latest/index.html\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo AutoModel</a>, <a href=\"https://docs.nvidia.com/nemo/microservices/latest/data-designer/index.html\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo Data Designer</a>, <a href=\"https://docs.nvidia.com/nemo/curator/latest/index.html\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo Curator</a>, <a href=\"https://docs.nvidia.com/nemo/rl/latest/index.html\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo RL</a>, <a href=\"https://docs.vllm.ai/\" target=\"_blank\" rel=\"noopener\">vLLM</a>, <a href=\"https://huggingface.co/docs/peft/index\" target=\"_blank\" rel=\"noopener\">PEFT</a>, <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noopener\">Docker</a>, JupyterLab </p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-FX-31",
+   "slug": "c-fx-31",
+   "codes": [
+    "C-FX-31"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "开放模型实战手册：为生产定制 Nemotron",
+   "title_en": "The Open Model Playbook: Customizing Nemotron for Production",
+   "summary": "以 Nemotron 开放权重为起点：继续预训练做领域适配 → 多种后训练技术 → 推理优化 → 生产部署，走完开放模型定制全流程。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "C-FX-31",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "开放模型实战手册：为生产定制 Nemotron",
+     "title_en": "The Open Model Playbook: Customizing Nemotron for Production",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-31%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-31%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>开放权重模型让企业无需从零开始预训练：开发者可以基于开放权重起步，把资源集中投入自有数据，构建专有模型。</p>",
+     "<p>本课程完整走一遍自定义 Nemotron 模型的开发流程——通过继续预训练完成领域适配，使用多种技术进行后训练，再到推理优化。你将亲手实践模型定制的全生命周期，并了解每个阶段背后的 NVIDIA 软件栈。完成后，你能够针对具体问题选择合适的技术、执行并评估结果，并把模型部署到生产环境。</p>"
+    ],
+    "objectives": [
+     "<ul><li>说明开放模型在 AI 生态中的作用，以及企业定制开放模型所能获得的价值</li><li>通过生成合成预训练数据并配置继续预训练任务，让 Nemotron 模型适配新领域</li><li>使用监督微调、LoRA、可验证奖励强化学习与同策略蒸馏对 Nemotron 进行后训练，构建训练环境并大规模运行强化学习</li><li>针对给定问题、数据集与算力预算，选择合适的定制技术（继续预训练、监督微调、LoRA、可验证奖励强化学习或同策略蒸馏）</li><li>通过量化与蒸馏优化定制模型，将其部署在兼容 OpenAI 的端点之后，并通过多模型路由满足成本与延迟目标</li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-FX-34",
+   "slug": "s-fx-34",
+   "codes": [
+    "S-FX-34"
+   ],
+   "category": "training",
+   "subcategory": null,
+   "title_zh": "大语言模型的评估和轻量定制",
+   "title_en": "Evaluation and Light Customization of Large Language Models",
+   "summary": "通过系统化评估与参数高效微调（PEFT），评估并适配 LLM 以执行企业级任务。 中文版在售；英文版（Evaluation and Light Customization of LLMs）未公开列出。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "3 小时",
+   "duration_official": "03:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "—"
+   ],
+   "certificate": false,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 精选 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "S-FX-34",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "3 小时",
+     "raw_hours": "自主 3h",
+     "price": {
+      "label": "—",
+      "type": "unknown",
+      "amount": null
+     },
+     "certificate": false,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 精选 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "大语言模型的评估和轻量定制",
+     "title_en": "Evaluation and Light Customization of Large Language Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-34%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-34%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> 尽管大语言模型（LLM）具备广泛的能力，但其通用知识往往难以满足企业级应用所需的专门化、领域特定信息。本“大语言模型评估与轻量级定制”课程提供了一套聚焦、实践性强的指南，涵盖评估和适配 LLM 以满足特定用例所需的核心技术。 </p>",
+     "<p> 本课程将带您完成一次从初始评估到微调出具备领域感知能力模型的实践之旅。您将首先学习如何使用多种方法对现有模型进行严格评估，包括行业标准基准测试、LLM 作为评审，以及以人类为中心的 ELO 排名等方法。在扎实掌握评估方法的基础上，您将进一步探索如何利用上下文学习（ICL）实时提升模型性能。最后，您将学习如何通过低秩适配（LoRA）——一种高效的微调技术，并借助 NVIDIA NeMo 框架——构建一个更持久、更专业的定制化模型。 </p>",
+     "<p> 课程最终以一项动手实验收尾：您将运用所学技能评估自己微调后的模型，将其性能与基础模型进行对比，并分析不同定制化方法之间的权衡取舍。 </p>"
+    ],
+    "objectives": [
+     "<p>通过参与本课程，学员将能够：</p>",
+     "<ul><li>使用 NVIDIA 推理微服务（NIM）查询并交互已部署的 LLM。</li><li>借助基准测试（GSM8K）、LLM 作为评审及人类评估原则，对 LLM 性能进行严格评估。</li><li>利用 NeMo Evaluator 微服务开展系统化、可复现、可追踪的评估工作。</li><li>为评估与微调工作流准备自定义数据集。</li><li>定量衡量上下文学习（ICL）对模型性能的影响。</li><li>借助 NeMo Customizer，采用低秩适配（LoRA）对 LLM 进行微调，使其适配特定领域。</li><li>分析训练指标，并对比微调后模型与其基础版本的性能差异。</li><li>基于数据驱动的方式，为特定用例选择最合适的定制化技术。</li></ul>"
+    ],
+    "topics": [
+     "<p> 为讲授并演示如何评估与定制 LLM，本课程将涵盖以下主题与技术： </p>",
+     "<ul><li>LLM 评估基础</li><li>基准测试评估（GSM8K）</li><li>LLM 作为评审与人类评估（ELO）</li><li>结合上下文学习（ICL）的系统化评估</li><li>基于低秩适配（LoRA）的参数高效微调（PEFT）</li><li>数据集准备与管理</li><li>NVIDIA NeMo 框架、NeMo Evaluator 与 NeMo Customizer</li><li>NVIDIA 推理微服务（NIM）</li><li>用于实验追踪的 MLflow</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "1. LLM 评估基础",
+      "time": "",
+      "items": [
+       "学习如何查询已部署的 NVIDIA 推理微服务（NIM）。",
+       "探索从简单“目视检查”到系统化方法等各类基础评估技术。",
+       "使用 GSM8K 基准测试评估模型的推理能力。",
+       "实现 LLM 作为评审，开展细致、自动化的评估。",
+       "理解人类评估原则及 ELO 排名体系。"
+      ]
+     },
+     {
+      "part": "2. 基于 NeMo 的系统化评估",
+      "time": "",
+      "items": [
+       "使用 NeMo Evaluator 微服务构建稳健的评估工作流。",
+       "为法律领域问答任务准备自定义数据集。",
+       "借助 BLEU 和 F1 分数等相似性指标，定量对比零样本（zero-shot）与少样本（上下文学习）性能差异。",
+       "配置并运行多维度 LLM 作为评审评估，综合考察正确性、简洁性与可读性。",
+       "使用 MLflow 追踪并可视化所有评估实验。"
+      ]
+     },
+     {
+      "part": "3. 基于 LoRA 的轻量级定制",
+      "time": "",
+      "items": [
+       "学习基于低秩适配（LoRA）的参数高效微调（PEFT）原理。",
+       "使用 NeMo Customizer 微服务，在法律领域数据集上启动 LoRA 微调任务。",
+       "监控训练进度，并分析损失指标以评估微调过程效果。",
+       "使用新创建的 LoRA 适配器执行推理，并定性对比其与基础模型的性能差异。",
+       "开展最终评估，定量衡量微调模型在领域特定任务上的提升程度，并检验其通用知识是否出现退化。"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>熟悉 Python 编程及 Jupyter notebook</li><li>了解大语言模型及其应用场景</li><li>具备深度学习与神经网络的知识</li></ul>",
+     "<p><b>使用的工具、库与框架：</b> Python、 <a href=\"https://developer.nvidia.com/nemo-framework\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo</a>、 <a href=\"https://developer.nvidia.com/nemo-microservices\" target=\"_blank\" rel=\"noopener\">NVIDIA NeMo 微服务（Evaluator、Customizer）</a>、 <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noopener\">Docker</a>、 <a href=\"https://mlflow.org/\" target=\"_blank\" rel=\"noopener\">MLflow</a></p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-AC-01",
+   "slug": "c-ac-01",
+   "codes": [
+    "C-AC-01",
+    "S-AC-04"
+   ],
+   "category": "cuda",
+   "subcategory": null,
+   "title_zh": "加速计算基础 —— CUDA C++ 前沿技术",
+   "title_en": "Fundamentals of Accelerated Computing with Modern CUDA C++",
+   "summary": "编写、编译、运行 GPU 加速代码，使用 CUDA 核心库发挥大规模并行能力，优化 CPU / GPU 内存迁移。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 精选 新收录 / 在售 新收录",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Accelerated Computing"
+   ],
+   "versions": [
+    {
+     "code": "C-AC-01",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 精选 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "加速计算基础 —— CUDA C++ 前沿技术",
+     "title_en": "Fundamentals of Accelerated Computing with Modern CUDA C++",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-AC-01%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-AC-01%2BV2-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-AC-04",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 CUDA 加速 C++ 应用",
+     "title_en": "Getting Started with Accelerated Computing in Modern CUDA C++",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-04%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-04%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本门课程将为你全面介绍如何使用 CUDA 进行通用 GPU 编程。您将学习如何编写、编译和运行 GPU 加速代码，通过 CUDA 核心库来利用现代 GPU 加速器提供的大规模并行能力，优化 CPU 和 GPU 之间的内存迁移，实现您自己的算法。课程结束时，您将可以访问额外的资源来创建自己的 GPU 加速应用。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将学到如何应用基本工具和技能，利用 CUDA 实现 GPU 加速的 C++ 应用，并能够:</p>",
+     "<ul><li>编写和编译在 GPU 上运行的代码</li><li>优化 CPU 和 GPU 之间的内存迁移</li><li>利用强大的并行算法来简化向代码添加 GPU 加速</li><li>直接使用 CUDA 内核编程 GPU 来实现自己的并行算法</li><li>利用并发 CUDA 流来重叠内存传输和计算</li><li>了解在何处、何时以及如何最好地向现有的仅 CPU 应用程序添加 CUDA 加速</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录课程"
+      ]
+     },
+     {
+      "part": "CUDA 简易入门：使用并行算法加速应用",
+      "time": "120 分钟",
+      "items": [
+       "编写、编译和运行 GPU 代码",
+       "重构标准算法以在 GPU 上执行",
+       "扩展标准算法以适应您的独特场景"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "释放 GPU 的全部潜力：利用 CUDA 流实现异步",
+      "time": "120 分钟",
+      "items": [
+       "使用 CUDA 流来重叠执行和内存传输",
+       "使用 CUDA 事件进行异步依赖管理",
+       "使用 NVIDIA Nsight Systems 对 CUDA 代码进行性能分析"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "使用 CUDA 内核实现新算法",
+      "time": "120 分钟",
+      "items": [
+       "编写和启动自定义 CUDA 内核",
+       "控制线程层次结构",
+       "利用共享内存",
+       "使用协作算法"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "15 分钟",
+      "items": [
+       "回顾所学关键内容",
+       "完成评估，获取证书",
+       "填写调查表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>&gt; 基本的 C/C++ 编程能力，包括熟悉 lambda 表达式、循环、条件语句、函数、标准算法和容器</p>",
+     "<p>&gt; 无需预先了解 CUDA 编程</p>",
+     "<h2>培训详情</h2>",
+     "<p><strong>课程时长</strong>：8 学时<br></p>",
+     "<p><strong>价格:</strong><br></p>",
+     "<p><strong> 企业专属培训</strong>：联系我们，微信添加 NVIDIALearn</p>",
+     "<p><strong>工具、库和框架：</strong>CUDA, NVIDIA Nsight Systems<br></p>",
+     "<p><strong>课程测评问题类型：</strong>基于技能的编码测试</p>",
+     "<p><strong>培训证书</strong>：成功完成本课程和测试后，您将获得 NVIDIA DLI 证书，以证明您在这一主题领域的能力，助力您的职业发展。<br></p>",
+     "<p><strong>学习此课程的硬件要求</strong>：您需要一台笔记本电脑或台式机，且能够运行最新版 Chrome 或 Firefox 浏览器。我们为您提供在云端完全配置的 GPU 加速工作站的专用访问权限。<br></p>",
+     "<p><strong>课程语言</strong>：中文<br></p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-AC-02",
+   "slug": "c-ac-02",
+   "codes": [
+    "C-AC-02",
+    "S-AC-10"
+   ],
+   "category": "cuda",
+   "subcategory": null,
+   "title_zh": "使用 CUDA Python 构建 GPU 加速工作流",
+   "title_en": "Fundamentals of GPU-Accelerated Workflows with CUDA Python",
+   "summary": "完全在 Python 中设计、优化并部署端到端 GPU 加速工作流。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主",
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价",
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-AC-02",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 CUDA Python 构建 GPU 加速工作流",
+     "title_en": "Fundamentals of GPU-Accelerated Workflows with CUDA Python",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-AC-02%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-AC-02%2BV2-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-AC-10",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 CUDA 加速 Python 应用",
+     "title_en": "Fundamentals of Accelerated Computing with CUDA Python",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-10%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-10%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> 本课程是一门 GPU-加速计算入门的动手实践课程，帮助开发者使用 NVIDIA 的 CUDA 生态系统构建快速、可扩展的应用程序。通过 notebook，参与者将掌握 CuPy 的数组加速功能、cuDF 的 GPU DataFrames 处理能力，以及 cuda-python API，用于在 Python 中编写自定义内核——全程无需离开 Python 环境。在数据科学、机器学习和科学计算中的真实世界练习中，专注提升性能、互操作性以及端到端效率。 学习者将从即插即用的加速逐步过渡到完全集成的 GPU 流水线，掌握数据移动、异步执行以及使用 Nsight 工具进行性能分析。课程结束时，学员将能够把受限于 CPU 的 Python 代码转化为生产级的 GPU 解决方案，打通从原型到部署的全流程，并在现代加速计算中应用性能优化和结果可复现的最佳实践。 </p>"
+    ],
+    "objectives": [
+     "<p> 课程结束后，您将能够： </p>",
+     "<ul><li>使用 CUDA Python 和可互操作的库构建端到端的 GPU-加速应用程序</li><li>在 Python 中直接编写、编译并启动自定义 CUDA 内核</li><li>使用 CuPy 和 cuDF 作为 NumPy 和 Pandas 的即插即用替代品，加速数值与分析工作负载</li><li>将 GPU 操作无缝集成到数据科学、ML 和 HPC 流水线中</li><li>利用 Nsight 性能分析工具和最佳实践设计模式，确保可复现性、性能与可扩展性</li></ul>"
+    ],
+    "topics": [
+     "<p> 本课程涵盖以下主题和技术： </p>",
+     "<ul><li>CUDA 编程通用实践</li><li><a href=\"https://cupy.dev/\" target=\"_blank\" rel=\"noopener\">cuPy</a></li><li><a href=\"https://developer.NVIDIA.com/topics/ai/data-science/cuda-x-data-science-libraries/cudf\" target=\"_blank\" rel=\"noopener\">cuDF</a></li><li>CUDA 内核</li><li><a href=\"https://developer.NVIDIA.com/nsight-systems\" target=\"_blank\" rel=\"noopener\">NVIDIA Nsight<sup>™</sup> Systems</a></li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "",
+      "items": [
+       "认识讲师"
+      ]
+     },
+     {
+      "part": "CUDA Python 基础",
+      "time": "",
+      "items": [
+       "NumPy 入门",
+       "将 NumPy 加速至 CuPy",
+       "内存空间：幂迭代 (Power Iteration)",
+       "异步性：幂迭代"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "CUDA Python 库",
+      "time": "",
+      "items": [
+       "cuDF：GPU-加速的 DataFrames",
+       "cuda-cccl：定制算法"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "CUDA 内核",
+      "time": "",
+      "items": [
+       "在 Python 中编写 CUDA 内核",
+       "使用 Nsight Systems 和 Nsight Compute 分析代码性能"
+      ]
+     },
+     {
+      "part": "复习",
+      "time": "",
+      "items": [
+       "回顾关键知识点并解答问题",
+       "完成评估获得证书",
+       "填写课程反馈表"
+      ]
+     }
+    ],
+    "prerequisites": []
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-AC-03",
+   "slug": "s-ac-03",
+   "codes": [
+    "S-AC-03"
+   ],
+   "category": "cuda",
+   "subcategory": null,
+   "title_zh": "用 Nsight 性能剖析工具优化 CUDA 机器学习代码",
+   "title_en": "Optimizing CUDA Machine Learning Codes With Nsight Profiling Tools",
+   "summary": "掌握 Nsight Systems 与 Nsight Compute 两大性能分析工具，定位 CUDA 机器学习代码瓶颈。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Accelerated Computing"
+   ],
+   "versions": [
+    {
+     "code": "S-AC-03",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "用 Nsight 性能剖析工具优化 CUDA 机器学习代码",
+     "title_en": "Optimizing CUDA Machine Learning Codes With Nsight Profiling Tools",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-03%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-03%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>NVIDIA 开发者工具覆盖桌面与移动平台，帮助开发者构建、调试与剖析前沿软件。本课程讲解两款工具的有效用法：Nsight Systems 与 Nsight Compute。</p>",
+     "<p>Nsight Systems 提供应用性能的系统级可视化，帮助开发者在任意数量与规模的 CPU、GPU 上优化瓶颈；Nsight Compute 是面向 CUDA 应用的交互式 kernel 剖析器，通过图形界面与命令行提供详细性能指标与 API 调试能力。课程遵循最佳实践：先用 Nsight Systems 分析应用整体结构与并行化机会，再用 Nsight Compute 分析并优化单个 CUDA kernel。</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用 Nsight Systems 分析应用整体结构，并发现并行化机会</li><li>使用 Nsight Compute 分析并优化单个 CUDA kernel</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>NVIDIA Nsight Systems</li><li>NVIDIA Nsight Compute</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>熟悉使用 CUDA 的机器学习应用</li><li>相关培训：《Fundamentals of Accelerated Computing with CUDA C/C++》</li></ul>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-AC-13",
+   "slug": "s-ac-13",
+   "codes": [
+    "S-AC-13"
+   ],
+   "category": "cuda",
+   "subcategory": null,
+   "title_zh": "Nsight Analysis System：编写自定义 Python 分析脚本",
+   "title_en": "Nsight Analysis System: Build Custom Python Analysis Scripts",
+   "summary": "用 Nsight Analysis System 编写自定义 Python 脚本，以编程方式定位并汇总应用性能瓶颈。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Accelerated Computing"
+   ],
+   "versions": [
+    {
+     "code": "S-AC-13",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "Nsight Analysis System：编写自定义 Python 分析脚本",
+     "title_en": "Nsight Analysis System: Build Custom Python Analysis Scripts",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-13%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-13%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程是自学式动手工作坊，讲解如何利用 Nsight Analysis System 进行性能分析。Nsight Systems 时间线等可视化剖析器适合观察硬件利用率，但面对产生数百万事件的复杂大型应用时很难使用。本工作坊将带你用 Python 以编程方式分析性能数据、识别瓶颈，并生成符合自身需求的自定义报告。</p>",
+     "<p>课程从 Nsight Analysis System 基础讲到构建自己的分析“recipe”：学习浏览剖析器数据、创建自定义查询、构建报告来回答复杂性能问题。课程以动手为主，通过练习让你创建并扩展分析脚本。</p>"
+    ],
+    "objectives": [
+     "<ul><li>理解 Nsight Analysis System 的基础</li><li>编写自定义 Python 脚本（“recipe”）分析 Nsight Systems 性能数据</li><li>熟悉 Nsight Analysis 数据模式并创建自定义数据查询</li><li>构建自定义报告，识别单节点与多节点应用的性能瓶颈</li><li>自动化性能分析与验证任务</li><li>分析难以通过可视化检查的大型复杂性能数据集</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>Nsight Systems 剖析器</li><li>Nsight Analysis System 与自定义分析的 Recipe 系统</li><li>探索 Nsight Analysis 数据模式</li><li>使用 Data Service 进行自定义查询</li><li>构建 Nsight Analysis 报告</li><li>创建与扩展自定义 recipe</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "1. 概述",
+      "time": "",
+      "items": [
+       "理解剖析器在性能优化中的作用",
+       "了解 Nsight Systems 剖析器与 Nsight Analysis System",
+       "认识编程式分析对大型复杂应用的优势"
+      ]
+     },
+     {
+      "part": "2. Recipe 系统",
+      "time": "",
+      "items": [
+       "了解用于创建自定义分析脚本的“recipe”系统",
+       "探索内置 recipe 的用法"
+      ]
+     },
+     {
+      "part": "3. 探索数据",
+      "time": "",
+      "items": [
+       "理解 Nsight Analysis System 提供的事件数据模式",
+       "了解数据中的跨表引用"
+      ]
+     },
+     {
+      "part": "4. Data Service",
+      "time": "",
+      "items": [
+       "学习从 Data Service 读取数据表",
+       "为分析创建自定义表",
+       "对数据进行过滤与时间调整"
+      ]
+     },
+     {
+      "part": "5. 构建 Nsight Analysis 报告",
+      "time": "",
+      "items": [
+       "学习从零构建自定义分析报告",
+       "计算 GPU 利用率等指标",
+       "了解 recipe 内的多报告支持"
+      ]
+     },
+     {
+      "part": "6. 练习",
+      "time": "",
+      "items": [
+       "在动手编码练习中应用所学",
+       "从零创建自定义 recipe",
+       "为现有 recipe 扩展新功能"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>熟悉 Python 编程与 Jupyter notebook</li><li>了解性能剖析的基本概念</li><li>具备计算机体系结构（CPU、GPU、内存等）的概念性知识</li></ul>",
+     "<p>涉及工具：Python、NVIDIA Nsight Systems。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-AC-14",
+   "slug": "s-ac-14",
+   "codes": [
+    "S-AC-14"
+   ],
+   "category": "cuda",
+   "subcategory": null,
+   "title_zh": "找到瓶颈：用 Nsight Systems 优化 AI 流水线",
+   "title_en": "Find the Bottleneck: Optimize AI Pipelines With Nsight Systems",
+   "summary": "以真实 AI 视频处理（视频分割）流水线为例，用 Nsight Systems 剖析并消除 CPU / GPU 性能瓶颈。",
+   "level": "高级",
+   "level_official": "Technical - Advanced",
+   "hours": "3 小时",
+   "duration_official": "03:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 精选 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "S-AC-14",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "3 小时",
+     "raw_hours": "自主 3h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 精选 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "找到瓶颈：用 Nsight Systems 优化 AI 流水线",
+     "title_en": "Find the Bottleneck: Optimize AI Pipelines With Nsight Systems",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-14%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-AC-14%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程是自学式动手工作坊，讲解如何使用 NVIDIA Nsight Systems 识别并消除 AI 应用中的性能瓶颈。现代 AI 流水线涉及 CPU、GPU 与多种加速器之间的复杂交互，性能优化颇具挑战。课程将带你剖析、分析并优化一个真实的 AI 视频处理应用。</p>",
+     "<p>课程以视频分割流水线（常用于视频会议背景虚化）为例：使用剖析工具识别瓶颈、理解数据传输的低效之处，并应用优化技术获得显著性能提升。课程强调动手，通过 Jupyter notebook 与交互式剖析会话即时应用所学概念。</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用 NVIDIA Nsight Systems 剖析 AI 应用并识别性能瓶颈</li><li>用 NVTX（NVIDIA Tools Extension）标注代码，获得更好的可视化与分析</li><li>分析并优化主机 CPU 与 GPU 内存之间的数据传输</li><li>利用 GPU 加速库消除不必要的数据移动</li><li>使用 Nsight Systems 插件与多报告分析获得更深入的性能洞察</li><li>把优化策略应用到真实 AI 流水线，获得显著加速</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>NVIDIA Nsight Systems 剖析器</li><li>用于代码标注的 NVTX（NVIDIA Tools Extension）</li><li>使用 PyNvVideoCodec 进行 GPU 加速视频处理</li><li>使用 CV-CUDA 执行计算机视觉操作</li><li>面向推理流水线的 PyTorch 优化</li><li>内存传输优化技术</li><li>多节点与多 GPU 性能分析</li><li>Nsight Systems 插件与自定义采集器</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "1. 简介",
+      "time": "",
+      "items": [
+       "理解用于背景虚化的视频分割流水线",
+       "了解组件：ffmpeg、OpenCV 与 PyTorch",
+       "回顾使用 Nsight Systems 的优化流程"
+      ]
+     },
+     {
+      "part": "2. 第一轮优化",
+      "time": "",
+      "items": [
+       "用 NVTX 标注应用，提升剖析可见性",
+       "使用 Nsight Systems 生成基线剖析",
+       "浏览 Nsight Systems GUI 与时间线视图",
+       "识别初始性能瓶颈"
+      ]
+     },
+     {
+      "part": "3. 优化数据传输",
+      "time": "",
+      "items": [
+       "分析 CPU-GPU 数据传输模式与瓶颈",
+       "使用 PyNvVideoCodec 实现 GPU 加速的视频解码/编码",
+       "消除不必要的主机-设备内存拷贝",
+       "通过剖析验证优化效果"
+      ]
+     },
+     {
+      "part": "4. Nsight Systems 插件",
+      "time": "",
+      "items": [
+       "探索 Nsight Systems 插件架构",
+       "使用内置采集插件获取扩展指标",
+       "了解如何创建自定义数据采集器"
+      ]
+     },
+     {
+      "part": "5. 高级分析",
+      "time": "",
+      "items": [
+       "了解面向并行应用的多报告分析",
+       "使用 recipe 脚本对多份报告做统计分析",
+       "识别负载均衡问题与通信模式",
+       "生成自动化性能报告"
+      ]
+     },
+     {
+      "part": "6. 多节点性能",
+      "time": "",
+      "items": [
+       "在分布式计算环境中剖析应用",
+       "结合 Slurm 等集群调度器使用 Nsight Systems",
+       "为大规模应用应用数据采集策略",
+       "分析跨多个节点与 rank 的性能"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>具备 Python 编程经验并熟悉 Jupyter notebook</li><li>理解 GPU 计算概念（了解 CUDA 有帮助但非必需）</li><li>熟悉深度学习框架，尤其是 PyTorch</li><li>了解视频处理的基本概念</li></ul>",
+     "<p>涉及工具：Python、NVIDIA Nsight Systems、NVTX、PyTorch、PyNvVideoCodec、CV-CUDA、OpenCV、ffmpeg。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-35",
+   "slug": "s-ov-35",
+   "codes": [
+    "S-OV-35"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "自主机器人入门",
+   "title_en": "A Beginner's Guide to Autonomous Robots",
+   "summary": "概览自主机器人系统：机器人架构、自主软件栈的高层结构，从传统方法到 AI 驱动方法。 目录可见性受限，课程页可直接访问。",
+   "level": "科普",
+   "level_official": "General Interest",
+   "hours": "1 小时",
+   "duration_official": "01:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "hidden",
+   "status_label": "非公开目录",
+   "status_note": "非公开目录 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Robotics"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-35",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "1 小时",
+     "raw_hours": "自主 1h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "hidden",
+      "label": "非公开目录",
+      "note": "非公开目录 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "自主机器人入门",
+     "title_en": "A Beginner's Guide to Autonomous Robots",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-35%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-35%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<h2>课程简介</h2>",
+     "<p>这是一门入门课程，将带您了解自主机器人和机器人系统。课程将讲解机器人架构的基础知识，并概述自主软件的高层结构。从传统方法入手，学习传感、感知、建图、定位、导航和控制等关键组成部分。</p>",
+     "<p>课程还将探讨机器人技术的当前趋势与未来发展方向，包括基础模型的应用。</p>",
+     "<p>本课程适合软件工程师、机器人爱好者，以及希望了解自主机器人系统基础知识的学习者。</p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<h2>先修知识</h2>",
+     "<p>本课程无需具备机器人学相关知识，但最好对软件框架和编程概念有基本了解。</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-OV-07",
+   "slug": "c-ov-07",
+   "codes": [
+    "C-OV-07"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "使用 NVIDIA Isaac 模拟、训练、验证和部署端到端机器人开发工作流",
+   "title_en": "How to Simulate, Train, Validate, and Deploy an End-to-End Robotics Workflow with NVIDIA Isaac",
+   "summary": "基于 Isaac 平台走完机器人开发全流程：仿真、训练、验证与部署。",
+   "level": "初级",
+   "level_official": "Technical - Advanced",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "简中"
+   ],
+   "topics": [
+    "Robotics"
+   ],
+   "versions": [
+    {
+     "code": "C-OV-07",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "简中"
+     ],
+     "title_zh": "使用 NVIDIA Isaac 模拟、训练、验证和部署端到端机器人开发工作流",
+     "title_en": "How to Simulate, Train, Validate, and Deploy an End-to-End Robotics Workflow with NVIDIA Isaac",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-OV-07%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-OV-07%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>在这个全天课程中，我们将引导您完成从策略训练到实际部署的 sim-to-real 工作流。您将在 NVIDIA Isaac Sim™ 中模拟机器人，为 GR00T N 等模型训练策略，通过软件在环（SIL）和硬件在环（HIL）测试来验证机器人策略及相关技术栈，并将它们部署到物理 SO-101 机器人上。通过实践练习，您将获得弥合 sim-to-real 差距的技术的端到端体验：合成数据生成、策略训练和优化，以及真实机器人部署。 </p>"
+    ],
+    "objectives": [
+     "<ul><li>使用基于仿真的工作流训练机器人策略和行为</li><li>通过软件在环（SIL）和硬件在环（HIL）测试方法验证训练后的策略</li><li>应用 sim-to-real 技术来弥合仿真验证与物理机器人性能之间的差距</li><li>将训练好的模型部署到物理机器人并执行真实世界任务</li><li>在真实世界机器人上调试和优化策略</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "欢迎",
+      "time": "15分钟",
+      "items": [
+       "认识讲师",
+       "设置环境"
+      ]
+     },
+     {
+      "part": "Sim-to-Real 简介",
+      "time": "1小时30分钟",
+      "items": [
+       "什么是 Sim-to-Real？",
+       "Isaac GR00T：视觉-语言-动作模型"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "30-60分钟",
+      "items": []
+     },
+     {
+      "part": "Sim-to-Real 策略",
+      "time": "2小时30分钟",
+      "items": [
+       "使用遥操作进行域随机化",
+       "使用真实数据进行联合训练",
+       "使用 Cosmos 扩充数据集",
+       "度量并弥合差距"
+      ]
+     },
+     {
+      "part": "探索与调试时间",
+      "time": "1小时30分钟",
+      "items": [
+       "探索与调试"
+      ]
+     },
+     {
+      "part": "最终回顾",
+      "time": "30分钟",
+      "items": [
+       "问答、自由实践与总结",
+       "完成评估以获得证书",
+       "参与课程调查"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>使用的工具、库、框架：Python, Isaac Sim, Isaac Lab, GR00T。</li><li>具备 Python 经验，包括使用包、虚拟环境和基础脚本编写。</li><li>熟悉 3D 内容概念，如来自 Blender、Maya 或类似 DCC 应用程序工具中的网格、材质、变换和场景层次结构。</li><li>理解命令行使用，用于运行脚本和管理项目文件。理解世界基础模型的基础知识。</li><li>熟悉机器人或仿真工作流（例如，使用仿真工具或处理支持物理的资产）。</li></ul>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-OV-05",
+   "slug": "c-ov-05",
+   "codes": [
+    "C-OV-05"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "使用 NVIDIA Isaac 加速机器人开发",
+   "title_en": "NVIDIA Isaac for Accelerated Robotics",
+   "summary": "仿真优先的机器人开发：AI 驱动感知、合成数据生成与 Isaac 平台实战。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [
+    "Robotics"
+   ],
+   "versions": [
+    {
+     "code": "C-OV-05",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "使用 NVIDIA Isaac 加速机器人开发",
+     "title_en": "NVIDIA Isaac for Accelerated Robotics",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-OV-05%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-OV-05%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>使用 NVIDIA Isaac 释放仿真机器人开发的巨大潜力。本课程专为机器人工程师、应用研究人员及专注于构建、训练和仿真机器人软件的研发团队设计。</p>",
+     "<p>课程结束后，学员将具备亲手搭建机器人仿真环境的能力，并能将合成数据工作流集成到其中，构建可扩展的仿真优先开发流程。</p>"
+    ],
+    "objectives": [],
+    "topics": [
+     "<ul><li>URDF 导入器与 OpenUSD 资产结构</li><li>搭建机器人训练场景</li><li>Isaac Sim 与 ROS 集成</li><li>ROS 工作空间设置</li><li>使用 Nav2 实现自主导航</li><li>使用 Isaac Manipulator 实现抓取与放置工作流</li><li>Cosmos、物理 AI 与合成数据生成简介</li><li>生成用于训练智能机器人系统的合成数据</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "欢迎",
+      "time": "15 分钟",
+      "items": [
+       "课程介绍",
+       "熟悉实验环境"
+      ]
+     },
+     {
+      "part": "用于机器人开发的 OpenUSD",
+      "time": "1 小时 45 分钟",
+      "items": [
+       "OpenUSD 中机器人的构建模块",
+       "将机器人导入 OpenUSD",
+       "组装机器人与环境"
+      ]
+     },
+     {
+      "part": "机器人软件在环（SIL）测试",
+      "time": "2 小时",
+      "items": [
+       "将 ROS 与 Isaac Sim 集成",
+       "为机器人配置 ROS 图",
+       "创建占用图",
+       "使用 Nav2 实现自主导航",
+       "使用 MoveIt2 进行操作控制"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "30–60 分钟",
+      "items": []
+     },
+     {
+      "part": "加速 ROS 2 工作负载",
+      "time": "1 小时 15 分钟",
+      "items": [
+       "Isaac ROS 概览",
+       "抓取动作创建",
+       "拣放模拟"
+      ]
+     },
+     {
+      "part": "合成数据生成",
+      "time": "1 小时 45 分钟",
+      "items": [
+       "Physical AI 与仿真概览",
+       "使用 GR00T-Teleop 采集数据",
+       "使用 GR00T-Mimic 增强数据",
+       "使用 Isaac Lab 训练机器人",
+       "Cosmos World Foundation Models（WFMs）概览"
+      ]
+     },
+     {
+      "part": "最终回顾",
+      "time": "30 分钟",
+      "items": [
+       "回顾关键内容并解答问题",
+       "完成测评以获得证书",
+       "填写课程调查问卷"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<h2>先修要求</h2>",
+     "<p>具备 Python 编程和 ROS 2（机器人操作系统）经验</p>",
+     "<p>熟悉机器人领域常用的 3D 工作流或 CAD 工具</p>",
+     "<p>接触过仿真与机器人工作流程</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-37",
+   "slug": "s-ov-37",
+   "codes": [
+    "S-OV-37"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "使用 MobilityGen 生成高质量机器人运动数据",
+   "title_en": "Generating High-Quality Motion Data for Robotics with MobilityGen",
+   "summary": "用 MobilityGen 为轮式、四足与人形机器人生成多样化高质量运动数据集。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "1.5 小时",
+   "duration_official": "01:30",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Robotics"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-37",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "1.5 小时",
+     "raw_hours": "自主 1.5h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 MobilityGen 生成高质量机器人运动数据",
+     "title_en": "Generating High-Quality Motion Data for Robotics with MobilityGen",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-37%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-37%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本教程将介绍 MobilityGen，这是一套基于 NVIDIA Isaac Sim 构建的新工具集，可用于生成高保真运动数据，以训练和评测移动机器人。您将了解 MobilityGen 如何支持多种机器人类型和数据采集方法，包括遥操作和程序化生成，以及如何利用丰富的真值数据记录和回放机器人轨迹。 在本教程中，您将学习如何使用键盘遥操作人形机器人来记录运动数据、回放轨迹以渲染传感器数据，以及使用 Gradio 将这些数据可视化。 完成本课程后，您将了解 MobilityGen 如何以可扩展且灵活的方式推动机器人移动能力的研发。 </p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<h2>要求</h2>",
+     "<p>基本了解机器人技术和仿真。</p>",
+     "<p>Isaac Sim 4.5 及相应的技术规格。</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-39",
+   "slug": "s-ov-39",
+   "codes": [
+    "S-OV-39"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "结合 OpenUSD、Isaac Sim 与 ROS 进行机器人软件在环 (SIL) 测试",
+   "title_en": "Software-in-the-Loop Testing for Robots With OpenUSD, Isaac Sim, and ROS",
+   "summary": "搭建含机器人的虚拟环境，用 ROS 命令仿真并验证机器人基本运动，实现软件在环测试。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Robotics"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-39",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "结合 OpenUSD、Isaac Sim 与 ROS 进行机器人软件在环 (SIL) 测试",
+     "title_en": "Software-in-the-Loop Testing for Robots With OpenUSD, Isaac Sim, and ROS",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-39%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-39%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本实验重点介绍如何在数字孪生环境中通过软件在环测试和验证由 AI 驱动的机器人。参与者将学习如何使用 OpenUSD 和 NVIDIA Isaac Sim 搭建虚拟环境。您将向场景中添加虚拟机器人，并使用 ROS（机器人操作系统）命令仿真和验证机器人的基本运动。本实验将重点讲解数据聚合、环境创建和初步机器人仿真。</p>",
+     "<p>完成本实验后，您将能够创建和利用数字孪生环境，并使用 ROS 在其中仿真机器人的基本运动。本实验面向对工业场景中的数字孪生技术和机器人仿真感兴趣的开发者。 </p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<h2>先修知识</h2>",
+     "<p>具备使用 OpenUSD、NVIDIA Omniverse 和 3D CAD 软件的经验。<br> 具备 Python 使用经验。<br> 具备 NVIDIA Isaac Sim 和 Isaac ROS 的基础知识。 </p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-41",
+   "slug": "s-ov-41",
+   "codes": [
+    "S-OV-41"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "用 NVIDIA GPU 加速库与 AI 模型加速 ROS 2 工作负载",
+   "title_en": "Accelerating ROS 2 Workloads With NVIDIA GPU-Powered Libraries and AI Models",
+   "summary": "使用 NVIDIA 最新 GPU 加速库与 AI 模型加速 ROS 2 机器人工作负载。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "3 小时",
+   "duration_official": "03:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Robotics"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-41",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "3 小时",
+     "raw_hours": "自主 3h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "用 NVIDIA GPU 加速库与 AI 模型加速 ROS 2 工作负载",
+     "title_en": "Accelerating ROS 2 Workloads With NVIDIA GPU-Powered Libraries and AI Models",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-41%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-41%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程最初在 GTC 2025 上讲授。实验围绕 NVIDIA GPU 加速库与 AI 模型，带你加速 ROS 2 机器人工作负载，重点覆盖 AI 感知与导航场景，并探索 Isaac 的 AI 与仿真工具如何与 ROS 2 集成。</p>"
+    ],
+    "objectives": [
+     "<ul><li>学会使用 NVIDIA GPU 加速库加速 ROS 2 工作负载，提升实时应用中的 AI 与机器人性能</li><li>利用 AI 与 GPU 加速的 ROS 2 软件包优化机器人工作负载，重点覆盖 AI 感知与导航</li><li>理解通过 GPU 加速提升 ROS 2 软件包性能、降低延迟的技术</li><li>探索 NVIDIA Isaac 的 AI 与仿真工具同 ROS 2 的集成，无缝增强机器人应用</li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-57",
+   "slug": "s-ov-57",
+   "codes": [
+    "S-OV-57"
+   ],
+   "category": "robotics",
+   "subcategory": null,
+   "title_zh": "从感知到预测：使用 Cosmos 3 开发物理 AI",
+   "title_en": "From Perception to Prediction - Developing Physical AI with Cosmos 3",
+   "summary": "动手体验 Cosmos 3 世界模型：世界推理、合成感知数据生成与动作生成，面向物理 AI 应用。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$30"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "S-OV-57",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "US$30",
+      "type": "paid",
+      "amount": 30
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "从感知到预测：使用 Cosmos 3 开发物理 AI",
+     "title_en": "From Perception to Prediction - Developing Physical AI with Cosmos 3",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-57%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-57%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> 在本实验中，将使用 NVIDIA Cosmos 3 全模态模型的三项核心能力：世界推理、世界生成和动作生成。 将使用 Cosmos 3 Nano Reasoner 为真实机器人视频生成描述和 数据增强提示词，并通过思维链推理评测合成视频。 随后，将使用 Cosmos 3 根据这些提示词合成并转换逼真的 视频，无需额外录制即可扩充训练数据。 </p>",
+     "<p> 探索三种动作模式：正向动力学、逆动力学 和策略。理解 Cosmos 3 如何从场景理解迈向 具身控制，形成感知 → 推理 → 行动的闭环。 </p>"
+    ],
+    "objectives": [
+     "<ul><li> 说明 Cosmos 3 是什么、它的三项核心能力、这些能力支持的端到端 物理 AI 数据工作流，及模型打包 和访问方式 </li><li> 使用 Cosmos 3 Nano Reasoner 根据真实机器人 视频生成数据增强提示词，通过视频评审器评测生成的视频是否遵循 物理定律 </li><li> 使用 Cosmos 3 作为世界基础模型，根据提示词和 条件输入，生成并增强真实且符合物理规律的视频，无需额外 录制即可扩充合成训练数据 </li><li> 探索 Cosmos 3 的各种动作模式如何将场景观察、动作 序列和以语言为条件的目标转换为预测结果或 动作序列，形成感知→推理→行动闭环 </li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>具备基本的 Python 编程经验</li><li>熟悉大语言模型相关概念</li><li>基本了解机器人技术和自主系统</li></ul>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-15",
+   "slug": "s-ov-15",
+   "codes": [
+    "S-OV-15"
+   ],
+   "category": "omniverse",
+   "subcategory": null,
+   "title_zh": "OpenUSD 新手入门（免费课程）",
+   "title_en": "Fundamentals of Working With OpenUSD",
+   "summary": "OpenUSD 基础：非破坏性工作流、分层场景合成与数据分离协作。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Graphics and Simulation"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-15",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "OpenUSD 新手入门（免费课程）",
+     "title_en": "Fundamentals of Working With OpenUSD",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-15%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-15%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>在这个入门级的培训中，我们将介绍 Universal Scene Description（OpenUSD）的基础知识——这是一个开放且可扩展的生态系统，用于描述、组成、模拟和在 3D 世界中协作。学习如何使用 USD 进行非破坏性工作流，了解图层如何帮助简化和加速场景构建，并学习如何利用 USD 进行数据分离和重用，以加速工业应用中的 3D 工作流。</p>"
+    ],
+    "objectives": [
+     "<p>通过学习本课程，您将能够：</p>",
+     "<ul><li>了解 USD 中的图层和组合基础知识。</li><li>理解模型层次结构以便于场景组织。</li><li>利用场景图实例化提高场景性能和组织结构。</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>构建一个 USD 组件。</li><li>在 Stage 中使用 Variants。</li><li>聚合一个完整的 USD 场景。</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<p>有 Python 编程经验，了解面向对象编程和基础库。建议阅读The Python Tutorial</p>",
+     "<p>对 3D 应用程序有基本了解是有帮助的，但不是必需的。建议学习：通过 Omniverse 轻松开发高级 3D 设计工具（免费课程）</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-55",
+   "slug": "s-ov-55",
+   "codes": [
+    "S-OV-55"
+   ],
+   "category": "omniverse",
+   "subcategory": null,
+   "title_zh": "OpenUSD 系统课：从基础到应用概念",
+   "title_en": "Learn OpenUSD: Foundations to Applied Concepts",
+   "summary": "系统性 OpenUSD 自学课程（托管于 docs.nvidia.com/learn-openusd），从基础到应用概念，8 学时。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "OpenUSD",
+    "Robotics",
+    "Simulation and Physical AI"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-55",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "OpenUSD 系统课：从基础到应用概念",
+     "title_en": "Learn OpenUSD: Foundations to Applied Concepts",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-55%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-55%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>OpenUSD 系统课是 NVIDIA 官方 OpenUSD 自学路径（托管于 docs.nvidia.com/learn-openusd），从基础概念到应用实践，共 8 学时。课程正文与章节以该官方学习站为准。</p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "placeholder",
+   "source_note": "官方课程页当前为占位内容；课程简介依据本站课程清单与官方学习站入口整理。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-13",
+   "slug": "s-ov-13",
+   "codes": [
+    "S-OV-13"
+   ],
+   "category": "omniverse",
+   "subcategory": null,
+   "title_zh": "扩展 Omniverse Kit 应用构建数字孪生",
+   "title_en": "Extend Omniverse Kit Applications for Building Digital Twins",
+   "summary": "基于 Omniverse SDK / API / 微服务扩展 Kit 应用，构建工业级 3D 数字孪生工作流。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Simulation and Physical AI"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-13",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "扩展 Omniverse Kit 应用构建数字孪生",
+     "title_en": "Extend Omniverse Kit Applications for Building Digital Twins",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-13%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-13%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程讲解如何基于 Omniverse SDK、API 与微服务扩展 Kit 应用，构建工业级 3D 数字孪生工作流。课程从准备数字孪生开始，依次覆盖数字孪生场景搭建、交互功能探索，以及为数字孪生物体添加物理属性。</p>"
+    ],
+    "objectives": [],
+    "topics": [
+     "<ul><li>Omniverse、Extensions、应用开发、Kit SDK、Physics</li><li>课程模块：入门、准备数字孪生、搭建数字孪生场景、探索数字孪生的交互功能、为数字孪生添加物理</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>先完成《Developing an Omniverse Kit-Based Application》与《Learn OpenUSD》学习路径</li></ul>",
+     "<p>涉及工具：Git、VS Code、Omniverse Kit SDK 与 Kit App Template 仓库；硬件最低要求请参考 Omniverse 技术规格。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-16",
+   "slug": "s-ov-16",
+   "codes": [
+    "S-OV-16"
+   ],
+   "category": "omniverse",
+   "subcategory": null,
+   "title_zh": "用 Python 创建 Omniverse 扩展",
+   "title_en": "Creating an Omniverse Extension With Python",
+   "summary": "动手编写 Python 版 Omniverse Extension，扩展数字孪生应用功能。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Graphics and Simulation"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-16",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "用 Python 创建 Omniverse 扩展",
+     "title_en": "Creating an Omniverse Extension With Python",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-16%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-16%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程通过动手实验讲解如何用 Python 创建 Omniverse Extension，为数字孪生应用扩展功能。课程分为多个模块：模块一创建并启用扩展；模块二扩展功能以生成 USD 资产。</p>"
+    ],
+    "objectives": [],
+    "topics": [
+     "<ul><li>Omniverse、Omniverse Extensions、OpenUSD Variants、应用开发</li><li>模块一：创建并启用扩展——使用 Kit App Template 生成新扩展</li><li>模块二：扩展功能以生成 USD 资产——使用 Omniverse 命令为扩展添加功能</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>具备基础编程能力；熟悉 Python、终端命令、GitHub 与计算机图形学会更有帮助（并非必需）</li><li>建议使用 Windows/Linux 机器完成课程内容</li></ul>",
+     "<p>涉及工具：Git、VS Code、Omniverse Kit SDK 与 Kit App Template 仓库；硬件最低要求请参考 Omniverse 技术规格。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-53",
+   "slug": "s-ov-53",
+   "codes": [
+    "S-OV-53"
+   ],
+   "category": "omniverse",
+   "subcategory": null,
+   "title_zh": "基于 DGX Cloud 为 Omniverse 构建 AI 材质生成",
+   "title_en": "Building AI-Powered Material Generation for Omniverse With DGX Cloud",
+   "summary": "构建 AI 驱动的 Omniverse 扩展：把自然语言描述转换为逼真的 3D 材质，替代耗时的人工材质制作。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Graphics and Simulation",
+    "Generative AI/LLM"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-53",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "基于 DGX Cloud 为 Omniverse 构建 AI 材质生成",
+     "title_en": "Building AI-Powered Material Generation for Omniverse With DGX Cloud",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-53%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-53%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程讲解如何创建一个 Omniverse 扩展，用 AI 把自然语言描述转换为逼真的 3D 材质。传统材质制作耗时、依赖专业技术、迭代受限且质量不稳定，本课程用 AI 服务解决这些挑战。</p>",
+     "<p>你将构建一个 AI 驱动的 Omniverse 扩展，把“亮红色金属漆”这类文本描述在数秒内转换为照片级 3D 材质；学习把 AI 服务集成到内容创作流程，掌握 Omniverse 的 UI 创建、生命周期管理与资源管理等框架模式，并用异步操作保持界面响应。课程还会讲解如何与 NVIDIA Cloud Functions（NVCF）及 FLUX.1 模型通信、解析响应与处理错误，用计算机视觉从生成图像中提取材质属性，并在 3D 场景中创建与应用 USD 材质。</p>"
+    ],
+    "objectives": [
+     "<ul><li>为 Omniverse 扩展实现响应式用户界面，并用异步编程保持 UI 流畅</li><li>集成 NVIDIA Cloud Functions（NVCF），利用 FLUX.1 模型生成 AI 材质，并处理 API 响应与错误</li><li>应用计算机视觉技术分析生成图像并提取材质属性</li><li>为 3D 物体创建并应用 OpenUSD 材质</li><li>采用错误处理、限流、完整日志与资源管理等专业开发实践</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>Omniverse 平台、NVIDIA Cloud Functions（NVCF）、OpenUSD、自定义扩展开发、3D 应用工作流、NVIDIA NIM 微服务</li><li>课程模块：扩展框架基础、NVCF 集成与 FLUX.1 通信、计算机视觉分析与材质属性提取、USD 材质创建与应用</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>操作系统：Windows 10、Windows 11 或 Ubuntu 22.04；最低硬件规格请参考 Omniverse 技术需求</li><li>DGX Cloud 访问：基础应用测试可使用演示模式；生产测试需要访问 NVCF（DGX Cloud Serverless Inference）</li></ul>",
+     "<p>涉及工具：Python、VS Code、Git/GitHub、Omniverse Kit SDK、Kit App Template 仓库、OpenUSD、NVIDIA NIM 微服务、PyTorch。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-OV-11",
+   "slug": "s-ov-11",
+   "codes": [
+    "S-OV-11"
+   ],
+   "category": "omniverse",
+   "subcategory": null,
+   "title_zh": "Omniverse 开发入门",
+   "title_en": "An Introduction to Developing With NVIDIA Omniverse",
+   "summary": "使用 Omniverse Kit SDK 与免费模板从零构建可定制、可扩展的 starter 应用。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "2 小时",
+   "duration_official": "02:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Graphics and Simulation",
+    "Simulation and Physical AI"
+   ],
+   "versions": [
+    {
+     "code": "S-OV-11",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "Omniverse 开发入门",
+     "title_en": "An Introduction to Developing With NVIDIA Omniverse",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-11%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-OV-11%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>NVIDIA Omniverse 是用于构建复杂 3D 与工业数字化工作流应用的平台。NVIDIA 提供 Omniverse Kit SDK 与免费模板，帮助开发者从零构建可轻松定制和扩展的 starter 应用。</p>",
+     "<p>本课程讲解使用 Kit SDK 开发此类应用的基础：如何访问 kit-app-template GitHub 仓库、使用 Kit SDK 模板创建应用，以及用简单方法通过扩展定制应用。</p>"
+    ],
+    "objectives": [],
+    "topics": [
+     "<ul><li>Omniverse、Kit SDK、Extensions、应用开发</li><li>模块一：克隆 Kit 仓库——把 kit-app-template 仓库从 GitHub 复制到本地</li><li>模块二：用模板创建应用——使用内置 kit 命令创建、构建并启动一个基础应用</li><li>模块三：添加扩展——通过添加扩展来扩展应用功能</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>具备基础编程能力；熟悉 Python、终端命令、GitHub 与计算机图形学会更有帮助（并非必需）</li><li>建议使用 Windows/Linux 机器完成课程内容</li></ul>",
+     "<p>涉及工具：Git、VS Code、Omniverse Kit App Template 仓库；硬件最低要求请参考 Omniverse 技术规格。</p>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-MF-01",
+   "slug": "c-mf-01",
+   "codes": [
+    "C-MF-01"
+   ],
+   "category": "industry",
+   "subcategory": null,
+   "title_zh": "构建基于深度学习的工业检测应用",
+   "title_en": "Computer Vision for Industrial Inspection",
+   "summary": "通过机器学习工作流构建端到端工业质检流水线，实现缺陷检测与分类。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-MF-01",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中"
+     ],
+     "title_zh": "构建基于深度学习的工业检测应用",
+     "title_en": "Computer Vision for Industrial Inspection",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MF-01%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MF-01%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>了解如何创建由硬件加速的端到端工业检测流水线，使制造缺陷检测实现自动化。可以应用该工作流来降低成本、提高效率，并显著提高各种工业检测用例的有效性。</p>"
+    ],
+    "objectives": [
+     "<p>通过学习本课程，您将了解如何完成以下工作：</p>",
+     "<ul><li>实现工业检测解决方案的机器学习工作流</li><li>调优深度学习模型并设置评估指标</li><li>应用迁移学习，以便经济高效地构建深度学习分类模型</li><li>试验各种推理配置，以便优化模型性能</li></ul>",
+     "<h3><b><u>培训证书</u></b></h3>",
+     "<p>成功完成本课程和测试后，您将获得 NVIDIA DLI 证书，以证明您在这一主题领域的技能，助力您的职业发展</p>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<p>熟悉 Python 3 编程语言基本了解机器学习和深度学习概念（尤其是 CNNs）和流水线基本了解数据处理，并且熟悉 Pandas 数据结构</p>",
+     "<p>使用的工具、库、框架：NVIDIA DALI、NVIDIA TAO 工具套件、NVIDIA TensorRT 和 NVIDIA Triton 推理服务器</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-MF-02",
+   "slug": "c-mf-02",
+   "codes": [
+    "C-MF-02"
+   ],
+   "category": "industry",
+   "subcategory": null,
+   "title_zh": "AI 在预测性维护中的应用",
+   "title_en": "Applications of AI for Predictive Maintenance",
+   "summary": "识别时序数据中的异常与故障，估计部件剩余使用寿命（RUL），将异常映射到故障模式，避免非计划停机。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-MF-02",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "AI 在预测性维护中的应用",
+     "title_en": "Applications of AI for Predictive Maintenance",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MF-02%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-MF-02%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程讲解如何用 AI 预测性维护避免设备故障与非计划停机。你将使用时序数据与 XGBoost、LSTM、时序自编码器来预测设备故障，并在故障样本有限时用异常检测补充，最终把异常映射到故障模式、估计部件剩余使用寿命（RUL）。</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用基于 AI 的预测性维护预防故障与非计划停机</li><li>识别可能导致高昂故障的异常检测关键挑战</li><li>使用时序数据与基于 XGBoost 的机器学习分类模型预测结果</li><li>使用基于 LSTM 的模型预测设备故障</li><li>在故障样本数据有限时，使用时序自编码器进行异常检测来预测故障</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>技术栈：Python、TensorFlow、Keras、XGBoost、NVIDIA RAPIDS、cuDF、LSTM、自编码器</li><li>先修：具备 Python 经验；了解数据处理与深度学习基础</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "",
+      "items": [
+       "与讲师见面",
+       "在 courses.nvidia.com/join 创建账户"
+      ]
+     },
+     {
+      "part": "使用 RAPIDS 训练时序 XGBoost 模型",
+      "time": "",
+      "items": [
+       "使用 RAPIDS cuDF 为高效 GPU 数据摄取准备真实数据",
+       "分别训练 GPU 加速与仅 CPU 的 XGBoost 分类模型",
+       "比较并讨论 CPU、GPU 以及 GPU+cuDF 下 XGBoost 的性能与准确率"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "使用 Keras 与 TensorFlow 训练时序 LSTM 模型",
+      "time": "",
+      "items": [
+       "为时序模型训练准备序列数据",
+       "使用 Keras 构建并训练含 LSTM 层的深度学习模型",
+       "评估模型准确率"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "训练用于异常检测的自编码器",
+      "time": "",
+      "items": [
+       "构建并训练 LSTM 自编码器",
+       "开发并训练一维卷积自编码器",
+       "尝试不同超参数并比较模型结果"
+      ]
+     },
+     {
+      "part": "测评与答疑",
+      "time": "15 分钟",
+      "items": []
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>具备 Python 经验</li><li>了解数据处理与深度学习基础</li></ul>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-TC-01",
+   "slug": "c-tc-01",
+   "codes": [
+    "C-TC-01"
+   ],
+   "category": "industry",
+   "subcategory": null,
+   "title_zh": "AI 在异常检测中的应用",
+   "title_en": "Applications of AI for Anomaly Detection",
+   "summary": "训练并部署 AI 模型自动定义“正常行为”、快速识别异常，覆盖网络安全、金融欺诈、产品缺陷与设备健康等场景。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "C-TC-01",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "AI 在异常检测中的应用",
+     "title_en": "Applications of AI for Anomaly Detection",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-TC-01%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-TC-01%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程面向网络安全、金融欺诈、产品缺陷与设备健康等场景，讲解如何训练并部署 AI 模型来自动定义“正常行为”、快速识别异常。你将使用 GPU 加速的 XGBoost、自编码器与 GAN，在有标签和无标签数据上构建、训练并评估异常检测模型。</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用 XGBoost、自编码器与 GAN 准备数据，并构建、训练和评估模型</li><li>在有标签与无标签数据集中检测异常</li><li>无论原始数据是否有标签，都能把异常分类到多个类别</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>技术栈：NVIDIA RAPIDS、XGBoost、TensorFlow、Keras、pandas、自编码器、GAN</li><li>先修：具备使用 Python 的专业数据科学经验；有训练深度神经网络的经验</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "",
+      "items": [
+       "与讲师见面",
+       "在 courses.nvidia.com/join 创建账户"
+      ]
+     },
+     {
+      "part": "使用 GPU 加速 XGBoost 检测网络数据异常",
+      "time": "",
+      "items": [
+       "使用提供的数据集为 GPU 加速准备数据",
+       "使用 XGBoost 训练二分类与多分类器",
+       "在部署前评估并改进模型性能"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "使用 GPU 加速自编码器检测网络数据异常",
+      "time": "",
+      "items": [
+       "构建并训练基于深度学习的自编码器，以处理无标签数据",
+       "应用技术把异常分离到多个类别",
+       "探索 GPU 加速自编码器的其他应用"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "项目：使用 GAN 检测网络数据异常",
+      "time": "",
+      "items": [
+       "训练无监督学习模型来生成新数据",
+       "用新数据把问题转化为监督学习问题",
+       "将该新方法与更成熟的方法比较性能"
+      ]
+     },
+     {
+      "part": "测评与答疑",
+      "time": "15 分钟",
+      "items": []
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>具备使用 Python 的专业数据科学经验</li><li>有训练深度神经网络的经验</li></ul>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-RX-02",
+   "slug": "c-rx-02",
+   "codes": [
+    "C-RX-02"
+   ],
+   "category": "industry",
+   "subcategory": null,
+   "title_zh": "使用 Jetson Nano 开发 AI 应用",
+   "title_en": "Getting Started with AI on Jetson Nano",
+   "summary": "在 Jetson Nano 开发者套件上构建并训练图像分类模型，体验边缘端 AI 开发全流程。",
+   "level": "入门",
+   "level_official": "Introductory",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "简中",
+    "繁中",
+    "日"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-RX-02",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中",
+      "繁中",
+      "日"
+     ],
+     "title_zh": "使用 Jetson Nano 开发 AI 应用",
+     "title_en": "Getting Started with AI on Jetson Nano",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-RX-02%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-RX-02%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>如今，世界各地使用 NVIDIA Jetson 开发者套件的创客、自学开发者和嵌入式技术爱好者均已掌握 AI 的强大力量。借助这款简单易用而又功能强大的计算机，您将可在图像分类、物体检测、分割和语音处理等应用中并行运行多个神经网络。在本课程中，您将在自己的 Jetson 上使用 Jupyter iPython notebook 构建基于计算机视觉模型的深度学习分类项目。</p>",
+     "<p>您将学习如何：</p>",
+     "<ul><li>安装 Jetson 和相机</li><li>为分类模型采集图像数据</li><li>为回归模型注释图像数据</li><li>基于您的数据训练神经网络，以创建模型</li><li>使用您创建的模型在 Jetson 上运行推理</li></ul>",
+     "<p>完成课程学习后，您将能使用 Jetson 创建深度学习分类和回归模型。</p>",
+     "<h3><b><u>培训证书</u></b></h3>",
+     "<p>成功完成本课程和测试后，您将获得 NVIDIA DLI 证书，以证明您在这一主题领域的技能，助力您的职业发展。</p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<p>了解 Python 的基础知识（会有帮助，但非必需）</p>",
+     "<p>工具、库和框架：PyTorch、Jetson</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-IV-01",
+   "slug": "s-iv-01",
+   "codes": [
+    "S-IV-01"
+   ],
+   "category": "industry",
+   "subcategory": null,
+   "title_zh": "构建实时视频 AI 应用",
+   "title_en": "Building Real-Time Video AI Applications",
+   "summary": "借助深度学习技术从摄像头原始视频流中实时提取洞察，构建实时视频 AI 应用（DeepStream 技术栈）。",
+   "level": "初级",
+   "level_official": "Technical - Beginner",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$90"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 10月已有",
+   "languages": [
+    "EN",
+    "简中"
+   ],
+   "topics": [
+    "Deep Learning"
+   ],
+   "versions": [
+    {
+     "code": "S-IV-01",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$90",
+      "type": "paid",
+      "amount": 90
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 10月已有"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "构建实时视频 AI 应用",
+     "title_en": "Building Real-Time Video AI Applications",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-IV-01%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-IV-01%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>基于 AI 的视频分析可以为诸多行业提升洞察力，例如智慧城市、零售空间管理、医疗健康、安全监控以及制造业产品缺陷检测等。</p>",
+     "<p>在本课程中，您将学习如何借助深度学习技术，实时地从摄像头传感器原始视频数据中获得洞察。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程，您将可以：</p>",
+     "<ul><li>将视频 AI 分析的应用、剖析以及面临的挑战概念化</li><li>使用硬件加速组件构建视频流的分析工作流</li><li>使用 NVIDIA 的预训练推理模型部署交钥匙型的视频 AI 应用程序</li><li>应用迁移学习来开发自定义视频 AI 模型，并配置以实现最佳性能</li><li>衡量和提升视频 AI 应用性能</li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<ul><li>熟练使用 <a href=\"https://wiki.python.org/moin/BeginnersGuide\" target=\"_blank\" rel=\"noopener\">Python 3</a> 编程</li><li>具有使用 <a href=\"https://pandas.pydata.org/\" target=\"_blank\" rel=\"noopener\">pandas</a> DataFrames 操作数据的经验</li><li>熟悉深度神经网络（特别是 <a href=\"https://developer.nvidia.com/discover/convolutional-neural-network\" target=\"_blank\" rel=\"noopener\">CNNs</a> 变体)</li></ul>",
+     "<p><b>工具、库、框架：</b> NVIDIA DeepStream、NVIDIA TAO 工具包、NVIDIA TensorRT</p>",
+     "<p><b>课程时长：</b> 8 学时（课件有效期 6 个月）</p>",
+     "<p><b>课程语言：</b> 中文</p>",
+     "<p><b>课程价格：</b> 90 美元（可使用支付宝购买，以人民币结算）</p>",
+     "<p><b>课程模式：</b>个人在线自主学习，课程包含视频和代码示例，并能够使用云端完全配置的 GPU 加速工作站进行实验练习。</p>",
+     "<p><b>培训证书：</b>成功完成本课程和测试后，您将获得 NVIDIA DLI 证书，以证明您在这一主题领域的技能，助力您的职业发展。</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "T-DS-02",
+   "slug": "t-ds-02",
+   "codes": [
+    "T-DS-02"
+   ],
+   "category": "industry",
+   "subcategory": null,
+   "title_zh": "使用 Morpheus 检测敏感信息",
+   "title_en": "T-DS-02",
+   "summary": "基于 NVIDIA Morpheus AI 网络安全平台，构建敏感信息检测（SID）流水线。仅中文版。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "2 小时",
+   "duration_official": "",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 10月已有",
+   "languages": [
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "T-DS-02",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "2 小时",
+     "raw_hours": "自主 2h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 10月已有"
+     },
+     "languages": [
+      "简中"
+     ],
+     "title_zh": "使用 Morpheus 检测敏感信息",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BT-DS-02%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BT-DS-02%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p> 网络安全相关开发人员以及负责人，现在能够通过使用 NVIDIA Morpheus AI 框架，充分利用 GPU 计算的强悍性能，来实现前所未有的大规模的网络安全解决方案。 在这个免费课程中，您将进行多级敏感信息检测。包含使用 Morpheus 接入和预处理数据，并进行 AI 模型推理，最后实时地流式传输结果以进行分析和采取下一步行动。 </p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": [
+     "<p>熟悉防御性网络安全主题和 Linux 命令行会有助于学习此课程，但不是必须。</p>",
+     "<p>工具、库、框架：</p>",
+     "<p>NVIDIA Morpheus™ AI FrameworkNVIDIA Triton™ Inference Server</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": false
+  },
+  {
+   "code": "C-DS-02",
+   "slug": "c-ds-02",
+   "codes": [
+    "C-DS-02"
+   ],
+   "category": "data",
+   "subcategory": null,
+   "title_zh": "加速数据科学基础",
+   "title_en": "Fundamentals of Accelerated Data Science",
+   "summary": "用 RAPIDS 等 GPU 加速工具完成端到端数据科学流程，更快处理更大规模数据。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 新收录",
+   "languages": [
+    "EN",
+    "日"
+   ],
+   "topics": [
+    "Data Science"
+   ],
+   "versions": [
+    {
+     "code": "C-DS-02",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 新收录"
+     },
+     "languages": [
+      "EN",
+      "日"
+     ],
+     "title_zh": "加速数据科学基础",
+     "title_en": "Fundamentals of Accelerated Data Science",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-DS-02%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-DS-02%2BV2-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>数据科学是指使用科学方法、流程、算法和系统来分析数据并从中提取洞察。它使组织能够将数据转化为有价值的资源，从而实现更明智的决策、更高效的运营以及更好的客户体验。在本 课程 中，您将学习如何使用 GPU 加速工具更快地开展数据科学工作，从而获得更具可扩展性、更可靠且更具成本效益的结果。</p>"
+    ],
+    "objectives": [
+     "<ul><li>使用 cuDF 加速 pandas 、 Polars 和 Dask ，高效分析各种规模的数据集</li><li>使用多种机器学习算法（包括 XGBoost ）解决不同的数据科学问题</li><li>在 Triton Inference Server 上部署机器学习模型，以实现最佳性能</li><li>学习并应用强大的图算法，使用 NetworkX 和 cuGraph 分析复杂网络</li><li>在超大规模数据集上执行多种分析任务，以遏制影响英国的模拟疫情爆发</li></ul>",
+     "<p>完成本课程后，您将能够更高效地完成各类数据科学任务，从而支持更多迭代周期，并显著提升整体生产力。</p>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "30 分钟",
+      "items": [
+       "认识讲师",
+       "课程总览"
+      ]
+     },
+     {
+      "part": "GPU 加速的数据处理",
+      "time": "2 小时",
+      "items": [
+       "使用 pandas 、 Polars 、 cuDF 和 Dask 将数据直接读取到单 GPU 或多 GPU 上。",
+       "使用 cuDF 在 GPU 上为机器学习任务准备人口、道路网络和诊所相关数据。"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "1 小时",
+      "items": []
+     },
+     {
+      "part": "GPU 加速的机器学习",
+      "time": "2 小时",
+      "items": [
+       "使用 cuML 提供的有监督与无监督 GPU 加速算法。"
+      ]
+     },
+     {
+      "part": "图分析",
+      "time": "1.5 小时",
+      "items": [
+       "使用 cuGraph 在 GPU 上创建并分析图数据。"
+      ]
+     },
+     {
+      "part": "项目：用数据分析守护英国",
+      "time": "1 小时",
+      "items": [
+       "使用 RAPIDS 集成多个超大规模数据集，并开展真实世界的数据分析。",
+       "随着模拟疫情在每个模拟日产生新数据，不断调整和迭代分析方案。"
+      ]
+     }
+    ],
+    "prerequisites": []
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": true
+  },
+  {
+   "code": "C-DS-04",
+   "slug": "c-ds-04",
+   "codes": [
+    "C-DS-04"
+   ],
+   "category": "data",
+   "subcategory": null,
+   "title_zh": "用高效工作流提升数据科学成果",
+   "title_en": "Enhancing Data Science Outcomes With Efficient Workflow",
+   "summary": "构建并部署加速的端到端表格数据处理流水线，最大化硬件利用率，提升数据科学产出。",
+   "level": "中级",
+   "level_official": "Technical - Intermediate",
+   "hours": "8 小时",
+   "duration_official": "08:00",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "leaving",
+   "status_label": "即将下架",
+   "status_note": "即将下架 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-DS-04",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "leaving",
+      "label": "即将下架",
+      "note": "即将下架 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "用高效工作流提升数据科学成果",
+     "title_en": "Enhancing Data Science Outcomes With Efficient Workflow",
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-DS-04%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-DS-04%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>本课程讲解如何构建并部署加速的端到端表格数据处理流水线：从大规模 ETL、分布式计算与 DataFrame 转换，到特征工程、多 GPU 训练与 Triton 推理服务器部署，帮助你最大化硬件利用率并提升数据科学产出。</p>"
+    ],
+    "objectives": [
+     "<ul><li>为大型数据集开发并部署加速的端到端数据处理流水线</li><li>使用分布式计算扩展数据科学工作流</li><li>执行利用硬件加速、避免隐藏减速的 DataFrame 转换</li><li>通过特征工程与快速实验改进机器学习方案</li><li>通过优化内存管理与硬件利用率提升数据处理流水线性能</li></ul>"
+    ],
+    "topics": [
+     "<ul><li>技术栈：Python、cuDF、Dask、Plotly、NVTabular、cuML、Forest Inference Library、PyTorch、NVIDIA Triton 推理服务器</li><li>先修：了解表格数据的标准数据科学工作流；了解使用 Dask 的分布式计算；完成 DLI《加速数据科学基础》，或能使用 cuDF 操作数据并具备 cuML 建模经验</li></ul>"
+    ],
+    "outline": [
+     {
+      "part": "课程介绍",
+      "time": "",
+      "items": [
+       "与讲师见面",
+       "在 courses.nvidia.com/join 创建账户"
+      ]
+     },
+     {
+      "part": "高级抽取、转换与加载（ETL）",
+      "time": "",
+      "items": [
+       "讨论数据规模增长带来的当前挑战",
+       "在大型数据集上高效执行 ETL",
+       "讨论隐藏的性能减速，并正确执行 DataFrame 转换",
+       "讨论用于监控和优化硬件利用率的诊断工具",
+       "以有利于下游分析的方式持久化数据"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "使用 PyTorch 分布式数据并行（DDP）进行多 GPU 训练",
+      "time": "",
+      "items": [
+       "构建并比较分类模型",
+       "基于新旧特征的预测能力进行特征选择",
+       "执行超参数调优",
+       "使用深度学习创建嵌入，并对嵌入做聚类"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "部署",
+      "time": "",
+      "items": [
+       "使用 Triton 推理服务器部署数据处理流水线",
+       "讨论各类调优参数以优化性能"
+      ]
+     },
+     {
+      "part": "测评与答疑",
+      "time": "",
+      "items": []
+     }
+    ],
+    "prerequisites": [
+     "<ul><li>了解表格数据的标准数据科学工作流</li><li>了解使用 Dask 的分布式计算</li><li>完成 DLI《加速数据科学基础》，或能使用 cuDF 操作数据并具备 cuML 建模经验</li></ul>"
+    ]
+   },
+   "content_source": "zh_translation",
+   "source_note": "官方课程页为英文；以下中文内容由本站根据官方课程页摘译，技术名词保留英文。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  },
+  {
+   "code": "S-NP-04",
+   "slug": "s-np-04",
+   "codes": [
+    "S-NP-04"
+   ],
+   "category": "infra",
+   "subcategory": null,
+   "title_zh": "AI 基础架构与运维基础",
+   "title_en": "S-NP-04",
+   "summary": "深入了解数据中心、云架构与 AI 运维，面向 AI Factory 基础设施。仅中文版。",
+   "level": "初级",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "US$50"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "S-NP-04",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "US$50",
+      "type": "paid",
+      "amount": 50
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "简中"
+     ],
+     "title_zh": "AI 基础架构与运维基础",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-NP-04%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-NP-04%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>从 AI 的基本概念和原则出发，深入了解数据中心、云架构和 AI 运维。 </p>"
+    ],
+    "objectives": [
+     "<p>完成课程后，您将能够： </p>",
+     "<ul><li>说明 AI 如何改变社会</li><li>解释与 AI 相关的术语和概念</li><li>描述 GPU 计算的发展历程及其对 AI 革命的贡献</li><li>评估用于 AI 的 NVIDIA 硬件和软件解决方案</li><li>识别数据中心架构构建模块及其在构建 AI 数据中心中的作用</li><li>回顾数据中心运维任务中的 AI</li></ul>"
+    ],
+    "topics": [
+     "<h4> AI 简介： </h4>",
+     "<ul><li>AI 在不同行业中的用例</li><li>AI 如何演进为机器学习、深度学习和生成式 AI，每个阶段都解锁了新能力</li></ul>",
+     "<h4> AI 架构： </h4>",
+     "<ul><li>用于 AI 的计算平台、网络和存储</li><li>节能计算实践如何帮助数据中心降低碳足迹和能源使用</li></ul>"
+    ],
+    "outline": [],
+    "prerequisites": [
+     "<p>无</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": false
+  },
+  {
+   "code": "S-NP-03",
+   "slug": "s-np-03",
+   "codes": [
+    "S-NP-03"
+   ],
+   "category": "infra",
+   "subcategory": null,
+   "title_zh": "拥塞控制入门",
+   "title_en": "S-NP-03",
+   "summary": "学习网络拥塞控制的基本原理。仅中文版。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "1 小时",
+   "duration_official": "",
+   "formats": [
+    "在线自主"
+   ],
+   "prices": [
+    "免费"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "S-NP-03",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "1 小时",
+     "raw_hours": "自主 1h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "简中"
+     ],
+     "title_zh": "拥塞控制入门",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-NP-03%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-NP-03%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>RDMA 在高性能计算和人工智能应用程序等场景中 ，可以加快数据处理以及低延迟。RDMA 还可以提高数据中心存储系统的性能。作为提高数据中心网络性能的关键技术， 要想发挥出 RDMA 真正的性能，势必要为 RDMA 搭建一套不丢包的无损网络环境，而不丢包的关键就是解决网络拥塞。 </p>",
+     "<p>在本课程中，您将学习网络基础知识，RDMA 技术的实现以及流量和拥塞控制原理。本课程还涵盖 NVIDIA DOCA 框架的介绍，适合希望深入学习拥塞控制的人士。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将了解：</p>",
+     "<ul><li>RDMA 基本实现</li><li>流量控制和拥塞控制的原理</li><li>DCQCN 算法实现</li><li>NVIDIA DOCA 平台</li></ul>"
+    ],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": false
+  },
+  {
+   "code": "C-NP-01",
+   "slug": "c-np-01",
+   "codes": [
+    "C-NP-01"
+   ],
+   "category": "infra",
+   "subcategory": null,
+   "title_zh": "构建基于 DOCA 的拥塞控制算法优化 AI 工作负载",
+   "title_en": "C-NP-01",
+   "summary": "在 BlueField-3 DPU 上实现自定义拥塞控制算法，优化多 LLM 训练性能并隔离任务间干扰。仅中文版。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "8 小时",
+   "duration_official": "",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "询价"
+   ],
+   "certificate": true,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "在售 新收录",
+   "languages": [
+    "简中"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "C-NP-01",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "8 小时",
+     "raw_hours": "讲师 8h",
+     "price": {
+      "label": "询价",
+      "type": "quote",
+      "amount": null
+     },
+     "certificate": true,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售 新收录"
+     },
+     "languages": [
+      "简中"
+     ],
+     "title_zh": "构建基于 DOCA 的拥塞控制算法优化 AI 工作负载",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-NP-01%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-NP-01%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>NVIDIA Spectrum-X 平台专为加速生成式 AI 云而设计，旨在实现最佳性能和可扩展性。本课程将指导学员在 NVIDIA Spectrum-X 平台上利用 NVIDIA BlueField-3 DPU 实现自定义拥塞控制算法，优化多个大型语言模型训练的性能，并有效隔离各个任务之间的干扰。</p>",
+     "<p>结合理论讲解与实际操作，学员将深入理解 RDMA 技术和拥塞控制的基本原理，并通过使用 DOCA PCC SDK，开发和优化拥塞控制算法。课程还将提供相关的调试工具和技巧，帮助学员提升数据中心的运行效率。</p>"
+    ],
+    "objectives": [
+     "<p>完成本课程后，您将能够了解：</p>",
+     "<ul><li>RDMA 基本实现</li><li>流量控制和拥塞控制的基础知识</li><li>掌握 NVIDIA DOCA PCC SDK 开发平台，能够快速开发自己的拥塞算法</li><li>掌握拥塞算法调试和 debug 方法</li></ul>"
+    ],
+    "topics": [],
+    "outline": [
+     {
+      "part": "议题",
+      "time": "",
+      "items": [
+       "说明"
+      ]
+     },
+     {
+      "part": "课程介绍",
+      "time": "15 分钟",
+      "items": [
+       "讲师介绍",
+       "登录 DLI 学习平台"
+      ]
+     },
+     {
+      "part": "拥塞算法原理及实现",
+      "time": "60 分钟",
+      "items": [
+       "了解流量控制和拥塞控制的理论基础",
+       "学习基于 ECN 的 DCQCN 实现原理",
+       "学习基于 RTT 的 Timely 实现原理"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "10 分钟",
+      "items": []
+     },
+     {
+      "part": "BlueField-3 和 DOCA 介绍",
+      "time": "60 分钟",
+      "items": [
+       "介绍 NVIDIA BlueField-3 DPU 产品特点",
+       "介绍 DOCA 的软件框架和组件"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "60 分钟",
+      "items": []
+     },
+     {
+      "part": "DOCA PCC 介绍",
+      "time": "80 分钟",
+      "items": [
+       "介绍 DOC PCC SDK 的组件以及实现",
+       "了解 DOCA PCC 的 APIs 及其特性",
+       "了解如何安装 DOCA PCC",
+       "学习如何编译和运行 DOCA PCC"
+      ]
+     },
+     {
+      "part": "PCC 实现原理和算法实现",
+      "time": "120 分钟",
+      "items": [
+       "探讨 PCC 实现原理",
+       "学习 DOCA PCC CC event APIs，以及关键数据结构",
+       "学习算法初始化和事件处理函数",
+       "学员实现部分算法逻辑，在 DPU 环境上打流并调试"
+      ]
+     },
+     {
+      "part": "休息",
+      "time": "15 分钟",
+      "items": []
+     },
+     {
+      "part": "Debug 技术介绍，算法可调参数介绍",
+      "time": "30 分钟",
+      "items": [
+       "介绍 Debug tracer 的使用方法",
+       "介绍 core-dump 的使用步骤",
+       "介绍硬件相关的 counter 查询",
+       "学习如何获取和更改算法可调参数",
+       "学习如何获取算法的 debug counter"
+      ]
+     },
+     {
+      "part": "总结",
+      "time": "25 分钟",
+      "items": [
+       "回顾所学关键内容",
+       "完成测试并获得证书",
+       "填写调查表"
+      ]
+     }
+    ],
+    "prerequisites": [
+     "<p>熟悉 C 语言学习《拥塞控制入门》视频课程（免费课程），熟悉 DPU 和 DOCA，包括：DOCA，DOCA PCC，DOCA PCC Application Guide</p>",
+     "<p>使用的工具、库和框架：C, DOCA</p>",
+     "<p>学员评测方式：正确回答课后测试题目</p>"
+    ]
+   },
+   "content_source": "zh",
+   "source_note": "课程介绍、学习目标、课程大纲与先修要求整理自 NVIDIA DLI 官方课程页（简体中文）。",
+   "official_overview_zh": true,
+   "official_overview_en": false
+  },
+  {
+   "code": "EDU-F-NT-00",
+   "slug": "edu-f-nt-00",
+   "codes": [
+    "EDU-F-NT-00"
+   ],
+   "category": "infra",
+   "subcategory": null,
+   "title_zh": "网络入门",
+   "title_en": "Introduction to Networking",
+   "summary": "NVIDIA Academy 网络入门课程：目录已建条目，内容尚未开放（预计 2029 年，占位日期）。",
+   "level": "未标注",
+   "level_official": "",
+   "hours": "—",
+   "duration_official": "",
+   "formats": [
+    "讲师工作坊"
+   ],
+   "prices": [
+    "—"
+   ],
+   "certificate": false,
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "未上线 新收录",
+   "languages": [
+    "EN"
+   ],
+   "topics": [],
+   "versions": [
+    {
+     "code": "EDU-F-NT-00",
+     "fmt": "IL",
+     "delivery": "讲师工作坊",
+     "hours": "—",
+     "raw_hours": "讲师 —",
+     "price": {
+      "label": "—",
+      "type": "unknown",
+      "amount": null
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "未上线 新收录"
+     },
+     "languages": [
+      "EN"
+     ],
+     "title_zh": "网络入门",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3AEDU%2BEDU-F-NT-00%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3AEDU%2BEDU-F-NT-00%2BV1-ZH",
+      "tw": null
+     }
+    }
+   ],
+   "content": {
+    "about": [
+     "<p>NVIDIA Academy 目录中的《网络入门》课程条目，目前内容尚未开放，清单中的日期为占位（预计 2029 年）。该课程定位为网络基础入门，具体大纲与先修要求待官方发布。</p>"
+    ],
+    "objectives": [],
+    "topics": [],
+    "outline": [],
+    "prerequisites": []
+   },
+   "content_source": "placeholder",
+   "source_note": "官方课程页当前为占位模板，暂无正式课程内容；简介依据本站课程清单整理。",
+   "official_overview_zh": false,
+   "official_overview_en": true
+  }
+ ]
+}

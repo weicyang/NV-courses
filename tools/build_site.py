@@ -1,0 +1,500 @@
+"""Generate the static site (index.html + courses/<slug>.html) from data/courses.json."""
+import json, os, re, html
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'data', 'courses.json')
+ASSETS = 'assets'
+
+SOURCE_LABEL = {
+    'zh': ('官方中文', 'zh'),
+    'zh_translation': ('英文摘译', 'paid'),
+    'placeholder': ('页面待完善', 'hidden'),
+    'retired': ('已下架', 'retired'),
+}
+STATUS_CLASS = {'ok': '', 'leaving': 'leaving', 'hidden': 'hidden', 'retired': 'retired'}
+
+EARLY_THEME = """<script id="lec-theme-early">(function(){try{var s=localStorage.getItem("lec-theme");if(s==="dark"||(!s&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}})();</script>"""
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
+           "%3Crect width='32' height='32' rx='9' fill='%2376b900'/%3E%3Cpath d='M7 22V10h3.2l6 8.1V10H19v12h-3.2l-6-8.1V22z' fill='%2312110f'/%3E%3C/svg%3E")
+
+
+def esc(s):
+    return html.escape(s or '', quote=True)
+
+
+def load():
+    with open(DATA, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def build_order(data):
+    cats = {c['id']: c for c in data['categories']}
+    order, by_code = [], {}
+    for cat, sub, codes in data['layout']:
+        for code in codes:
+            by_code[code] = (cat, sub, len(order))
+            order.append(code)
+    return cats, order, by_code
+
+
+def course_url(c):
+    return 'courses/%s.html' % c['slug']
+
+
+def fmt_cert(v):
+    return '是' if v else '否'
+
+
+def price_badge(c):
+    ps = c['prices']
+    if not ps or ps == ['—']:
+        return '<span class="badge">价格 —</span>'
+    if all(p == '免费' for p in ps):
+        return '<span class="badge free">免费</span>'
+    if any(p.startswith('US$') for p in ps):
+        return '<span class="badge paid">%s</span>' % esc(' / '.join(ps))
+    return '<span class="badge paid">%s</span>' % esc(' / '.join(ps))
+
+
+def lang_badge(c):
+    if '简中' in c['languages']:
+        return '<span class="badge zh">中文</span>'
+    return '<span class="badge">EN</span>'
+
+
+def status_badge(c):
+    if c['status'] == 'ok':
+        return ''
+    cls = STATUS_CLASS.get(c['status'], '')
+    return '<span class="card-status %s">%s</span>' % (cls, esc(c['status_label']))
+
+
+def meta_badges(c):
+    out = ['<span class="badge level">%s</span>' % esc(c['level'])]
+    if c['hours'] and c['hours'] != '—':
+        out.append('<span class="badge">%s</span>' % esc(c['hours']))
+    out.append(price_badge(c))
+    out.append(lang_badge(c))
+    return ''.join(out)
+
+
+def card_html(c, cats):
+    cat = cats[c['category']]
+    sub = cat.get('subs') or []
+    sub_name = next((s['name'] for s in sub if s['id'] == c['subcategory']), '')
+    hay = ' '.join([c['code'], ' '.join(c['codes']), c['title_zh'] or '', c['title_en'] or '',
+                    c['summary'] or '', ' '.join(c['topics']), cat['name'], sub_name]).lower()
+    return (
+        '<a class="course-card" href="%s" data-cat="%s" data-search="%s">'
+        '<div class="card-top"><span class="card-code">%s</span>%s</div>'
+        '<div class="card-title">%s</div>'
+        '<div class="card-en">%s</div>'
+        '<p class="card-summary">%s</p>'
+        '<div class="card-meta">%s</div>'
+        '</a>'
+    ) % (course_url(c), esc(c['category']), esc(hay), esc(c['code']), status_badge(c),
+         esc(c['title_zh'] or c['title_en'] or c['code']), esc(c['title_en'] or ''),
+         esc(c['summary'] or ''), meta_badges(c))
+
+
+def topbar(root=''):
+    prefix = '' if root == '' else root
+    return (
+        '<header class="top">'
+        '<a class="brand" href="%sindex.html"><b></b>NVIDIA DLI <span>课程地图</span></a>'
+        '<nav><a href="%sindex.html#catalog">全部课程</a><a href="%sindex.html#paths">学习路径</a>'
+        '<a href="%sindex.html#notes">数据说明</a></nav>'
+        '<div class="top-actions"><span class="search-chip">/ 搜索</span>'
+        '<button class="icon-btn" data-theme-toggle type="button">☾ 深色</button></div>'
+        '</header>'
+    ) % (prefix, prefix, prefix, prefix)
+
+
+def footer():
+    return (
+        '<footer class="foot">'
+        '<p>本站为非官方的课程导览，课程名称、简介与大纲整理自 NVIDIA 深度学习培训中心（DLI）官方课程页，版权归 NVIDIA 所有。</p>'
+        '<p>内容整理日期 2026-12-02 · 官方入口 <a href="https://www.nvidia.cn/training/" target="_blank" rel="noopener">nvidia.cn/training</a>'
+        ' · <a href="https://learn.nvidia.com/courses" target="_blank" rel="noopener">learn.nvidia.com/courses</a></p>'
+        '</footer>'
+    )
+
+
+def page_shell(title, desc, body, root, body_style=''):
+    return (
+        '<!DOCTYPE html>\n<html lang="zh-CN">\n<head>\n<meta charset="UTF-8">\n'
+        + EARLY_THEME +
+        '\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+        '<title>%s</title>\n<meta name="description" content="%s">\n'
+        '<link rel="icon" href="%s">\n<link rel="stylesheet" href="%s%s/site.css">\n</head>\n'
+        '<body%s>\n%s\n<script src="%s%s/site.js"></script>\n</body>\n</html>\n'
+    ) % (esc(title), esc(desc), FAVICON, root, ASSETS, (' style="%s"' % body_style) if body_style else '',
+         body, root, ASSETS)
+
+
+def section_head(id_, title, desc='', mono=''):
+    d = '<p>%s</p>' % desc if desc else ''
+    m = '<span class="mono">%s</span>' % mono if mono else ''
+    return ('<div class="section-head" id="%s"><div><h2>%s</h2>%s</div>%s</div>'
+            % (id_, title, d, m))
+
+
+def build_index(data, cats, order, by_code):
+    courses = {c['code']: c for c in data['courses']}
+    stats = data['stats']
+
+    stat_items = [
+        (stats['courses'], '门课程'),
+        (stats['categories'], '个学习方向'),
+        (stats['with_official_zh'], '门使用官方中文内容'),
+        (stats['merged_pairs'], '组双版本合并'),
+    ]
+    stats_html = ''.join('<div class="stat"><b>%s</b><span>%s</span></div>' % (n, t) for n, t in stat_items)
+
+    directions = []
+    for cat in data['categories']:
+        n = sum(1 for c in data['courses'] if c['category'] == cat['id'])
+        directions.append(
+            '<a class="direction" href="#cat-%s" style="--cat:%s"><span class="dot"></span>'
+            '<div><h3>%s</h3><p>%s</p></div><span class="n">%d 门</span></a>'
+            % (cat['id'], cat['color'], esc(cat['name']), esc(cat['desc']), n))
+    directions_html = ''.join(directions)
+
+    chips = ['<button class="chip on" data-cat="all" type="button">全部</button>']
+    for cat in data['categories']:
+        chips.append('<button class="chip" data-cat="%s" type="button" style="--cat:%s">%s</button>'
+                     % (cat['id'], cat['color'], esc(cat['name'])))
+    chips_html = ''.join(chips)
+
+    blocks = []
+    for cat in data['categories']:
+        codes = [code for code in order if by_code.get(code, (None,))[0] == cat['id']]
+        if not codes:
+            continue
+        subs = cat.get('subs') or []
+        inner = []
+        if subs:
+            for sub in subs:
+                scodes = [code for code in codes if by_code[code][1] == sub['id']]
+                if not scodes:
+                    continue
+                cards = ''.join(card_html(courses[code], cats) for code in scodes)
+                inner.append('<div class="subgroup"><h3 class="sub-head">%s</h3>'
+                             '<div class="card-grid">%s</div></div>' % (esc(sub['name']), cards))
+            leftover = [code for code in codes if by_code[code][1] not in {s['id'] for s in subs}]
+            if leftover:
+                inner.append('<div class="subgroup"><div class="card-grid">%s</div></div>'
+                             % ''.join(card_html(courses[code], cats) for code in leftover))
+        else:
+            inner.append('<div class="subgroup"><div class="card-grid">%s</div></div>'
+                         % ''.join(card_html(courses[code], cats) for code in codes))
+        blocks.append(
+            '<section class="cat-block" id="cat-%s" data-cat="%s" style="--cat:%s">'
+            '<div class="cat-head"><h2>%s</h2><span class="code">%s</span>'
+            '<span class="count-inline">%d 门</span></div><p class="cat-desc">%s</p>%s</section>'
+            % (cat['id'], cat['id'], cat['color'], esc(cat['name']), esc(cat['id'].upper()),
+               len(codes), esc(cat['desc']), ''.join(inner)))
+    catalog_html = ''.join(blocks)
+
+    path_rows = []
+    for cat, sub, codes in data['layout']:
+        cat_info = cats.get(cat)
+        if not cat_info:
+            continue
+        sub_name = ''
+        if sub:
+            sub_name = next((s['name'] for s in (cat_info.get('subs') or []) if s['id'] == sub), '')
+        steps = []
+        for i, code in enumerate(codes):
+            c = courses.get(code)
+            if not c:
+                continue
+            if i:
+                steps.append('<span class="path-arrow">→</span>')
+            steps.append('<a class="path-step" href="%s">%s <code>%s</code></a>'
+                         % (course_url(c), esc(c['title_zh']), esc(code)))
+        if not steps:
+            continue
+        label = '<div class="path-label"><span class="dot"></span><div>%s%s</div></div>' % (
+            esc(cat_info['name']), ('<small>%s</small>' % esc(sub_name)) if sub_name else '')
+        path_rows.append('<div class="path-row" style="--cat:%s">%s<div class="path-steps">%s</div></div>'
+                         % (cat_info['color'], label, ''.join(steps)))
+    paths_html = ''.join(path_rows)
+
+    notes = (
+        '<div class="notes">'
+        '<div class="note-card"><h3>内容来源</h3><p>课程名称、简介、学习目标、大纲与先修要求整理自 NVIDIA DLI 官方课程目录与课程详情页'
+        '（learn.nvidia.com）。官方目录数据抓取于 2026-12-02，价格、时长与开课状态可能随官方调整。</p></div>'
+        '<div class="note-card"><h3>内容标注</h3><ul>'
+        '<li><b>官方中文</b>：官方课程页提供简体中文内容，直接整理。</li>'
+        '<li><b>英文摘译</b>：仅提供英文官方页的课程，由本站摘译并保留技术名词。</li>'
+        '<li><b>页面待完善</b>：官方页面仍为占位模板，简介依据课程目录整理。</li>'
+        '<li><b>已下架</b>：课程已从官方目录移除，保留存档页供参考。</li></ul></div>'
+        '<div class="note-card"><h3>状态与版本</h3><ul>'
+        '<li>状态分为在售、即将下架、非公开目录、已下架，取自官方目录清单。</li>'
+        '<li>讲师工作坊（C-）与在线自主（S-）内容一致的课程合并为一页，页内用版本表对比价格、时长与证书。</li>'
+        '<li>多语言课程不拆页：语言以徽标展示，正文统一为简体中文。</li></ul></div>'
+        '<div class="note-card"><h3>免责声明</h3><p>本站为个人整理的非官方导览，与 NVIDIA 无隶属关系。'
+        '课程内容的版权归 NVIDIA 所有；报名、价格、证书等信息请以 '
+        '<a href="https://www.nvidia.cn/training/" target="_blank" rel="noopener">NVIDIA DLI 官网</a> 为准。</p></div>'
+        '</div>'
+    )
+
+    body = (
+        topbar() +
+        '<aside class="page-nav"><a href="#overview" class="active">概览</a><a href="#directions">学习方向</a>'
+        '<a href="#catalog">全部课程</a><a href="#paths">学习路径</a><a href="#notes">数据说明</a></aside>'
+        '<main class="wrap">'
+        '<section class="hero" id="overview">'
+        '<div class="eyebrow">NVIDIA DLI · COURSE ATLAS · 2026-12</div>'
+        '<h1>NVIDIA DLI 课程地图</h1>'
+        '<p class="lead">把 NVIDIA 深度学习培训中心（DLI）的课程整理成一张可检索的地图：'
+        '按 AI 应用、推理、训练、算子加速、机器人、仿真、行业落地等方向归类，'
+        '每门课程都有独立详情页，内容整理自 DLI 官方课程页，并标注官方中文、英文摘译或已下架状态。</p>'
+        '<div class="stats">%s</div>'
+        '<div class="quick-links"><a href="#catalog">浏览 %d 门课程</a><a href="#paths">按学习路径选课</a>'
+        '<a href="#notes">查看数据说明</a></div>'
+        '</section>'
+        '%s<div class="direction-grid">%s</div>'
+        '%s'
+        '<div class="catalog"><div class="toolbar">'
+        '<div class="search-box"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'
+        '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+        '<input id="q" type="search" placeholder="搜索课程名、编号或关键词…" autocomplete="off"><kbd>/</kbd></div>'
+        '<div class="chips">%s</div><span class="count" id="count">显示 %d / %d 门</span></div>'
+        '<div id="empty" class="note" hidden>没有匹配的课程，换个关键词或方向试试。</div>'
+        '%s</div>'
+        '%s<div class="path-list">%s</div>'
+        '%s%s'
+        '</main>%s'
+    ) % (stats_html, data['stats']['courses'], section_head('directions', '学习方向', '九个方向覆盖从应用开发到底层加速的完整链条。', 'DIRECTIONS'),
+         directions_html, section_head('catalog', '全部课程', '支持按方向筛选与关键词搜索；卡片上的「英文摘译」「已下架」等标记表示内容来源与当前状态。', 'CATALOG'),
+         chips_html, data['stats']['courses'], data['stats']['courses'], catalog_html,
+         section_head('paths', '学习路径', '按主题与难度递进排列的选课顺序，供参考，并非官方认证路径。', 'PATHS'), paths_html,
+         section_head('notes', '数据说明', '', 'SOURCES'), notes, footer())
+
+    return page_shell('NVIDIA DLI 课程地图 · 56 门课程中文导览',
+                      'NVIDIA 深度学习培训中心（DLI）课程整理：9 个方向、56 门课程，含官方中文内容、英文摘译与版本对比。',
+                      body, '')
+
+
+def content_blocks(blocks):
+    return ''.join(blocks) if blocks else ''
+
+
+def outline_html(rows):
+    out = []
+    for row in rows:
+        part = esc(row.get('part') or '')
+        time = esc(row.get('time') or '')
+        items = ''.join('<li>%s</li>' % it for it in row.get('items') or [])
+        out.append('<div class="outline-row"><div class="outline-part">%s%s</div>'
+                   '<ul class="outline-items">%s</ul></div>'
+                   % (part, ('<span class="time">%s</span>' % time) if time else '', items))
+    return '<div class="outline">%s</div>' % ''.join(out)
+
+
+def version_html(c):
+    rows = []
+    for v in c['versions']:
+        links = []
+        for key, label in (('zh', '简中'), ('en', 'EN'), ('tw', '繁中')):
+            url = (v.get('links') or {}).get(key)
+            if url:
+                links.append('<a class="v-link" href="%s" target="_blank" rel="noopener">%s ↗</a>'
+                             % (esc(url), label))
+        if not links:
+            links.append('<span class="v-none">官方页面已下架</span>')
+        status = v['status']['label']
+        if v['status'].get('note') and v['status']['note'] != status:
+            status += '<br><span class="v-none">%s</span>' % esc(v['status']['note'])
+        rows.append(
+            '<tr><td class="v-code">%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
+            '<td>%s</td><td>%s</td><td><div class="v-links">%s</div></td></tr>'
+            % (esc(v['code']), esc(v['delivery']), esc(v['hours']),
+               esc(v['price']['label']), fmt_cert(v['certificate']), esc(v['title_zh']),
+               esc(v['status']['label']), ''.join(links)))
+    return ('<div class="table-scroll"><table class="version-table"><thead><tr><th>编号</th><th>形式</th><th>时长</th>'
+            '<th>价格</th><th>证书</th><th>版本标题</th><th>状态</th><th>官方页面</th></tr></thead>'
+            '<tbody>%s</tbody></table></div>' % ''.join(rows))
+
+
+def build_detail(c, data, cats, prev_c, next_c):
+    cat = cats[c['category']]
+    sub_name = next((s['name'] for s in (cat.get('subs') or []) if s['id'] == c['subcategory']), '')
+    label, label_cls = SOURCE_LABEL.get(c['content_source'], ('官方内容', 'zh'))
+
+    meta = [
+        ('课程编号', c['code'], ' / '.join(c['codes']) if len(c['codes']) > 1 else ''),
+        ('形式', ' / '.join(c['formats']), ''),
+        ('时长', c['hours'], c.get('duration_official') or ''),
+        ('价格', ' / '.join(c['prices']), ''),
+        ('证书', '有证书' if c['certificate'] else '无证书', ''),
+        ('语言', ' / '.join(c['languages']), ''),
+        ('状态', c['status_label'], c['status_note'] if c['status_note'] != c['status_label'] else ''),
+        ('级别', c['level'], c['level_official'] or ''),
+    ]
+    meta_html = ''.join(
+        '<div class="meta-item"><dt>%s</dt><dd>%s%s</dd></div>'
+        % (esc(k), esc(str(v)), ('<span class="sub">%s</span>' % esc(sub)) if sub else '')
+        for k, v, sub in meta)
+
+    sections = []
+    toc = []
+    if c['content']['about']:
+        toc.append(('about', '课程介绍'))
+        sections.append('<section class="section" id="about"><h2>课程介绍</h2>%s</section>'
+                        % content_blocks(c['content']['about']))
+    if c['content']['objectives']:
+        toc.append(('objectives', '学习目标'))
+        sections.append('<section class="section" id="objectives"><h2>学习目标</h2>%s</section>'
+                        % content_blocks(c['content']['objectives']))
+    if c['content']['topics']:
+        toc.append(('topics', '课程主题'))
+        sections.append('<section class="section" id="topics"><h2>课程主题</h2>%s</section>'
+                        % content_blocks(c['content']['topics']))
+    if c['content']['outline']:
+        toc.append(('outline', '课程大纲'))
+        sections.append('<section class="section" id="outline"><h2>课程大纲</h2>%s</section>'
+                        % outline_html(c['content']['outline']))
+    if c['content']['prerequisites']:
+        toc.append(('prerequisites', '先修要求'))
+        sections.append('<section class="section" id="prerequisites"><h2>先修要求</h2>%s</section>'
+                        % content_blocks(c['content']['prerequisites']))
+    toc.append(('versions', '版本与官方页面'))
+    sections.append('<section class="section" id="versions"><h2>版本与官方页面</h2>%s'
+                    '<p class="placeholder">讲师工作坊（C-）与在线自主（S-）按官方目录合并展示；'
+                    '价格为官方标价，报名与开课信息以官方页面为准。</p></section>' % version_html(c))
+    toc.append(('source', '来源说明'))
+    sections.append(
+        '<section class="section" id="source"><h2>来源说明</h2>'
+        '<div class="note source"><b>内容标注：%s。</b>%s<br>'
+        '整理日期 2026-12-02；官方课程页可能随时更新，费用、时长与证书信息请以官方链接为准。</div></section>'
+        % (esc(label), esc(c['source_note'])))
+
+    toc_html = ''.join('<a href="#%s">%s</a>' % (i, t) for i, t in toc)
+    pager = ['<nav class="pager">']
+    if prev_c:
+        pager.append('<a href="%s"><span class="dir">← 上一门</span><div class="t">%s</div></a>'
+                     % (course_url(prev_c), esc(prev_c['title_zh'])))
+    else:
+        pager.append('<span></span>')
+    if next_c:
+        pager.append('<a class="next" href="%s"><span class="dir">下一门 →</span><div class="t">%s</div></a>'
+                     % (course_url(next_c), esc(next_c['title_zh'])))
+    pager.append('</nav>')
+
+    kicker_meta = ' · '.join(x for x in [c['code'], ' / '.join(c['formats']), c['level']] if x)
+    badges = [meta_badges(c)]
+    if c['status'] != 'ok':
+        badges.append('<span class="badge %s">%s</span>' % (STATUS_CLASS.get(c['status'], ''), esc(c['status_label'])))
+    badges.append('<span class="badge %s">%s</span>' % (label_cls, esc(label)))
+    if c['certificate']:
+        badges.append('<span class="badge free">有证书</span>')
+
+    body = (
+        '<header class="detail-top"><a class="brand" href="../index.html"><b></b>NVIDIA DLI <span>课程地图</span></a>'
+        '<a class="back" href="../index.html#cat-%s">← 返回方向</a>'
+        '<button class="icon-btn" data-theme-toggle type="button">☾ 深色</button></header>'
+        '<aside class="toc">%s</aside>'
+        '<main class="detail">'
+        '<div class="detail-hero">'
+        '<div class="crumbs"><a href="../index.html">课程地图</a><span class="sep">/</span>'
+        '<a href="../index.html#cat-%s">%s</a><span class="sep">/</span><span>%s</span></div>'
+        '<div class="kicker"><span class="cat">%s%s</span><span>·</span><span>%s</span></div>'
+        '<h1>%s</h1><p class="en">%s</p>'
+        '<p class="lead">%s</p>'
+        '<div class="badges">%s</div>'
+        '<dl class="meta-grid">%s</dl>'
+        '</div>'
+        '%s%s'
+        '</main>%s'
+    ) % (c['category'], toc_html, c['category'], esc(cat['name']), esc(c['code']),
+         esc(cat['name']), (' · ' + esc(sub_name)) if sub_name else '', esc(kicker_meta),
+         esc(c['title_zh'] or c['title_en']), esc(c['title_en'] or ''),
+         esc(c['summary'] or ''), ''.join(badges), meta_html,
+         ''.join(sections), ''.join(pager), footer())
+
+    title = '%s（%s）· NVIDIA DLI 课程地图' % (c['title_zh'] or c['title_en'], c['code'])
+    desc = c['summary'] or '%s %s' % (c['title_zh'], c['title_en'])
+    return page_shell(title, desc, body, '../', '--cat:%s' % cat['color'])
+
+
+def build_readme(data):
+    stats = data['stats']
+    return """# NVIDIA DLI 课程地图
+
+把 NVIDIA 深度学习培训中心（DLI）的课程整理成静态站点：%d 门课程、%d 个方向，每门课程一个独立详情页。
+
+## 结构
+
+- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明
+- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）
+- `data/courses.json` — 课程数据（由 `tools/build_data.py` 从官方数据构建）
+- `tools/` — 数据抓取、解析与站点生成脚本
+- `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮）
+
+## 本地预览
+
+```bash
+python -m http.server 8000
+# 打开 http://localhost:8000/
+```
+
+## 重新构建
+
+```bash
+python tools/build_data.py   # 需要 tools/cache/ 中的官方 API 缓存
+python tools/build_site.py
+```
+
+## 部署
+
+GitHub Pages：Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`。
+
+## 内容说明
+
+- 官方中文：%d 门课程直接整理官方简体中文内容
+- 英文摘译：%d 门仅有英文官方页的课程由本站摘译并标注
+- 页面待完善：2 门官方页面仍为占位内容
+- 已下架：1 门课程保留存档页
+- 版本合并：%d 组讲师工作坊（C-）与在线自主（S-）合并为一页对比
+
+本站为非官方课程导览，课程版权归 NVIDIA 所有；价格、时长与证书以官方页面为准。
+""" % (stats['courses'], stats['categories'], stats['with_official_zh'], stats['translated'],
+       stats['merged_pairs'])
+
+
+def main():
+    data = load()
+    data['layout'] = data.get('layout') or []
+    cats, order, by_code = build_order(data)
+    courses = {c['code']: c for c in data['courses']}
+
+    index_html = build_index(data, cats, order, by_code)
+    with open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(index_html)
+
+    out_dir = os.path.join(ROOT, 'courses')
+    os.makedirs(out_dir, exist_ok=True)
+    ordered = [courses[code] for code in order if code in courses]
+    seen = {c['code'] for c in ordered}
+    ordered += [c for c in data['courses'] if c['code'] not in seen]
+
+    for i, c in enumerate(ordered):
+        prev_c = ordered[i - 1] if i > 0 else None
+        next_c = ordered[i + 1] if i + 1 < len(ordered) else None
+        html_text = build_detail(c, data, cats, prev_c, next_c)
+        with open(os.path.join(out_dir, c['slug'] + '.html'), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(html_text)
+
+    with open(os.path.join(ROOT, '.nojekyll'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write('')
+    with open(os.path.join(ROOT, 'README.md'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(build_readme(data))
+
+    print('index.html + %d course pages generated' % len(ordered))
+
+
+if __name__ == '__main__':
+    main()
