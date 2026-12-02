@@ -1,10 +1,10 @@
 # NVIDIA DLI 课程地图
 
-把 NVIDIA 深度学习培训中心（DLI）的课程整理成静态站点：56 门课程、9 个方向，每门课程一个独立详情页。
+把 NVIDIA 深度学习培训中心（DLI）的课程整理成静态站点：56 门课程、9 条学习路径，每门课程一个独立详情页。
 
 ## 结构
 
-- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明，并可导出课程清单 Excel
+- `index.html` — 首页：学习路径导航、搜索筛选、全部课程、选课路线、数据说明，并可导出课程清单 Excel
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 课程数据（由 `tools/build_data.py` 从官方数据构建）

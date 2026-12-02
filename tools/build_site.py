@@ -102,12 +102,12 @@ def topbar(root=''):
     return (
         '<header class="top">'
         '<a class="brand" href="%sindex.html"><b></b>NVIDIA DLI <span>课程地图</span></a>'
-        '<nav><a href="%sindex.html#catalog">全部课程</a><a href="%sindex.html#paths">学习路径</a>'
-        '<a href="%sindex.html#notes">数据说明</a></nav>'
+        '<nav><a href="%sindex.html#catalog">全部课程</a><a href="%sindex.html#directions">学习路径</a>'
+        '<a href="%sindex.html#paths">选课路线</a><a href="%sindex.html#notes">数据说明</a></nav>'
         '<div class="top-actions"><span class="search-chip">/ 搜索</span>'
         '<button class="icon-btn" data-theme-toggle type="button">☾ 深色</button></div>'
         '</header>'
-    ) % (prefix, prefix, prefix, prefix)
+    ) % (prefix, prefix, prefix, prefix, prefix)
 
 
 def footer():
@@ -145,7 +145,7 @@ def build_index(data, cats, order, by_code):
 
     stat_items = [
         (stats['courses'], '门课程'),
-        (stats['categories'], '个学习方向'),
+        (stats['categories'], '条学习路径'),
         (stats['with_official_zh'], '门使用官方中文内容'),
         (stats['merged_pairs'], '组双版本合并'),
     ]
@@ -244,17 +244,17 @@ def build_index(data, cats, order, by_code):
 
     body = (
         topbar() +
-        '<aside class="page-nav"><a href="#overview" class="active">概览</a><a href="#directions">学习方向</a>'
-        '<a href="#catalog">全部课程</a><a href="#paths">学习路径</a><a href="#notes">数据说明</a></aside>'
+        '<aside class="page-nav"><a href="#overview" class="active">概览</a><a href="#directions">学习路径</a>'
+        '<a href="#catalog">全部课程</a><a href="#paths">选课路线</a><a href="#notes">数据说明</a></aside>'
         '<main class="wrap">'
         '<section class="hero" id="overview">'
         '<div class="eyebrow">NVIDIA DLI · COURSE ATLAS · 2026-12</div>'
         '<h1>NVIDIA DLI 课程地图</h1>'
         '<p class="lead">把 NVIDIA 深度学习培训中心（DLI）的课程整理成一张可检索的地图：'
-        '按 AI 应用、推理、训练、算子加速、机器人、仿真、行业落地等方向归类，'
+        '按 AI 应用、推理、训练、算子加速、机器人、仿真、行业落地等学习路径归类，'
         '每门课程都有独立详情页，内容整理自 DLI 官方课程页，并标注官方中文、英文摘译或已下架状态。</p>'
         '<div class="stats">%s</div>'
-        '<div class="quick-links"><a href="#catalog">浏览 %d 门课程</a><a href="#paths">按学习路径选课</a>'
+        '<div class="quick-links"><a href="#catalog">浏览 %d 门课程</a><a href="#paths">查看选课路线</a>'
         '<a class="export-link" href="downloads/nv-dli-courses.xlsx" download>导出课程清单 Excel</a>'
         '<a href="#notes">查看数据说明</a></div>'
         '</section>'
@@ -265,19 +265,19 @@ def build_index(data, cats, order, by_code):
         '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
         '<input id="q" type="search" placeholder="搜索课程名、编号或关键词…" autocomplete="off"><kbd>/</kbd></div>'
         '<div class="chips">%s</div><span class="count" id="count">显示 %d / %d 门</span></div>'
-        '<div id="empty" class="note" hidden>没有匹配的课程，换个关键词或方向试试。</div>'
+        '<div id="empty" class="note" hidden>没有匹配的课程，换个关键词或学习路径试试。</div>'
         '%s</div>'
         '%s<div class="path-list">%s</div>'
         '%s%s'
         '</main>%s'
-    ) % (stats_html, data['stats']['courses'], section_head('directions', '学习方向', '九个方向覆盖从应用开发到底层加速的完整链条。', 'DIRECTIONS'),
-         directions_html, section_head('catalog', '全部课程', '支持按方向筛选与关键词搜索；卡片上的「英文摘译」「已下架」等标记表示内容来源与当前状态。', 'CATALOG'),
+    ) % (stats_html, data['stats']['courses'], section_head('directions', '学习路径', '九条学习路径覆盖从应用开发到底层加速的完整链条。', 'LEARNING PATHS'),
+         directions_html, section_head('catalog', '全部课程', '支持按学习路径筛选与关键词搜索；卡片上的「英文摘译」「已下架」等标记表示内容来源与当前状态。', 'CATALOG'),
          chips_html, data['stats']['courses'], data['stats']['courses'], catalog_html,
-         section_head('paths', '学习路径', '按主题与难度递进排列的选课顺序，供参考，并非官方认证路径。', 'PATHS'), paths_html,
+         section_head('paths', '选课路线', '按主题与难度递进排列的选课顺序，供参考，并非官方认证路径。', 'ROUTES'), paths_html,
          section_head('notes', '数据说明', '', 'SOURCES'), notes, footer())
 
     return page_shell('NVIDIA DLI 课程地图 · 56 门课程中文导览',
-                      'NVIDIA 深度学习培训中心（DLI）课程整理：9 个方向、56 门课程，含官方中文内容、英文摘译与版本对比。',
+                      'NVIDIA 深度学习培训中心（DLI）课程整理：9 条学习路径、56 门课程，含官方中文内容、英文摘译与版本对比。',
                       body, '')
 
 
@@ -447,11 +447,11 @@ def build_readme(data):
     stats = data['stats']
     return """# NVIDIA DLI 课程地图
 
-把 NVIDIA 深度学习培训中心（DLI）的课程整理成静态站点：%d 门课程、%d 个方向，每门课程一个独立详情页。
+把 NVIDIA 深度学习培训中心（DLI）的课程整理成静态站点：%d 门课程、%d 条学习路径，每门课程一个独立详情页。
 
 ## 结构
 
-- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明，并可导出课程清单 Excel
+- `index.html` — 首页：学习路径导航、搜索筛选、全部课程、选课路线、数据说明，并可导出课程清单 Excel
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 课程数据（由 `tools/build_data.py` 从官方数据构建）
