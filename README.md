@@ -4,8 +4,9 @@
 
 ## 结构
 
-- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明
-- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）
+- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明，并可导出课程清单 Excel
+- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
+- `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `tools/` — 数据抓取、解析与站点生成脚本
 - `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮）
@@ -22,6 +23,7 @@ python -m http.server 8000
 ```bash
 python tools/build_data.py   # 需要 tools/cache/ 中的官方 API 缓存
 python tools/build_site.py
+python tools/build_excel.py  # 重新生成 downloads/nv-dli-courses.xlsx
 ```
 
 ## 部署

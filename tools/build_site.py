@@ -224,7 +224,9 @@ def build_index(data, cats, order, by_code):
     notes = (
         '<div class="notes">'
         '<div class="note-card"><h3>内容来源</h3><p>课程名称、简介、学习目标、大纲与先修要求整理自 NVIDIA DLI 官方课程目录与课程详情页'
-        '（learn.nvidia.com）。官方目录数据抓取于 2026-12-02，价格、时长与开课状态可能随官方调整。</p></div>'
+        '（learn.nvidia.com）。官方目录数据抓取于 2026-12-02，价格、时长与开课状态可能随官方调整。</p>'
+        '<p><a href="downloads/nv-dli-courses.xlsx" download>下载课程清单 Excel</a>：含分类、简介、'
+        '本站 GitHub 详情页与 NVIDIA 官方页双链接。</p></div>'
         '<div class="note-card"><h3>内容标注</h3><ul>'
         '<li><b>官方中文</b>：官方课程页提供简体中文内容，直接整理。</li>'
         '<li><b>英文摘译</b>：仅提供英文官方页的课程，由本站摘译并保留技术名词。</li>'
@@ -253,6 +255,7 @@ def build_index(data, cats, order, by_code):
         '每门课程都有独立详情页，内容整理自 DLI 官方课程页，并标注官方中文、英文摘译或已下架状态。</p>'
         '<div class="stats">%s</div>'
         '<div class="quick-links"><a href="#catalog">浏览 %d 门课程</a><a href="#paths">按学习路径选课</a>'
+        '<a class="export-link" href="downloads/nv-dli-courses.xlsx" download>导出课程清单 Excel</a>'
         '<a href="#notes">查看数据说明</a></div>'
         '</section>'
         '%s<div class="direction-grid">%s</div>'
@@ -276,6 +279,25 @@ def build_index(data, cats, order, by_code):
     return page_shell('NVIDIA DLI 课程地图 · 56 门课程中文导览',
                       'NVIDIA 深度学习培训中心（DLI）课程整理：9 个方向、56 门课程，含官方中文内容、英文摘译与版本对比。',
                       body, '')
+
+
+def official_links_html(c):
+    multi = sum(1 for v in c['versions'] if any((v.get('links') or {}).values())) > 1
+    seen, parts = set(), []
+    for v in c['versions']:
+        for key, label in (('zh', '简中'), ('en', 'EN'), ('tw', '繁中')):
+            url = (v.get('links') or {}).get(key)
+            if not url or url in seen:
+                continue
+            seen.add(url)
+            name = '官方页 · ' + label + ((' · ' + v['code']) if multi else '')
+            parts.append('<a class="official-btn" href="%s" target="_blank" rel="noopener">%s ↗</a>'
+                         % (esc(url), esc(name)))
+    if not parts:
+        return ('<div class="official-row"><span class="official-label">NVIDIA 官方课程页</span>'
+                '<span class="official-none">官方页面已下架，无可用链接</span></div>')
+    return ('<div class="official-row"><span class="official-label">NVIDIA 官方课程页</span>%s</div>'
+            % ''.join(parts))
 
 
 def content_blocks(blocks):
@@ -405,6 +427,7 @@ def build_detail(c, data, cats, prev_c, next_c):
         '<h1>%s</h1><p class="en">%s</p>'
         '<p class="lead">%s</p>'
         '<div class="badges">%s</div>'
+        '%s'
         '<dl class="meta-grid">%s</dl>'
         '</div>'
         '%s%s'
@@ -412,7 +435,7 @@ def build_detail(c, data, cats, prev_c, next_c):
     ) % (c['category'], toc_html, c['category'], esc(cat['name']), esc(c['code']),
          esc(cat['name']), (' · ' + esc(sub_name)) if sub_name else '', esc(kicker_meta),
          esc(c['title_zh'] or c['title_en']), esc(c['title_en'] or ''),
-         esc(c['summary'] or ''), ''.join(badges), meta_html,
+         esc(c['summary'] or ''), ''.join(badges), official_links_html(c), meta_html,
          ''.join(sections), ''.join(pager), footer())
 
     title = '%s（%s）· NVIDIA DLI 课程地图' % (c['title_zh'] or c['title_en'], c['code'])
@@ -428,8 +451,9 @@ def build_readme(data):
 
 ## 结构
 
-- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明
-- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）
+- `index.html` — 首页：方向导航、搜索筛选、全部课程、学习路径、数据说明，并可导出课程清单 Excel
+- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
+- `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `tools/` — 数据抓取、解析与站点生成脚本
 - `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮）
@@ -446,6 +470,7 @@ python -m http.server 8000
 ```bash
 python tools/build_data.py   # 需要 tools/cache/ 中的官方 API 缓存
 python tools/build_site.py
+python tools/build_excel.py  # 重新生成 downloads/nv-dli-courses.xlsx
 ```
 
 ## 部署
