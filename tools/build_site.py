@@ -82,19 +82,28 @@ def card_html(c, cats):
     cat = cats[c['category']]
     sub = cat.get('subs') or []
     sub_name = next((s['name'] for s in sub if s['id'] == c['subcategory']), '')
+    alias = [(v.get('title_zh') or '', v['code'], v.get('delivery') or '')
+             for v in c['versions'][1:]
+             if (v.get('title_zh') or '') and v['title_zh'] != c['title_zh']]
     hay = ' '.join([c['code'], ' '.join(c['codes']), c['title_zh'] or '', c['title_en'] or '',
+                    ' '.join((v.get('title_zh') or '') for v in c['versions']),
+                    ' '.join((v.get('title_en') or '') for v in c['versions']),
                     c['summary'] or '', ' '.join(c['topics']), cat['name'], sub_name]).lower()
+    alias_html = ''.join(
+        '<div class="card-alias">含%s版：%s（%s）</div>' % (esc(delivery), esc(title), esc(code))
+        for title, code, delivery in alias)
     return (
         '<a class="course-card" href="%s" data-cat="%s" data-search="%s">'
         '<div class="card-top"><span class="card-code">%s</span>%s</div>'
         '<div class="card-title">%s</div>'
         '<div class="card-en">%s</div>'
+        '%s'
         '<p class="card-summary">%s</p>'
         '<div class="card-meta">%s</div>'
         '</a>'
     ) % (course_url(c), esc(c['category']), esc(hay), esc(c['code']), status_badge(c),
          esc(c['title_zh'] or c['title_en'] or c['code']), esc(c['title_en'] or ''),
-         esc(c['summary'] or ''), meta_badges(c))
+         alias_html, esc(c['summary'] or ''), meta_badges(c))
 
 
 def topbar(root=''):
@@ -234,7 +243,7 @@ def build_index(data, cats, order, by_code):
         '<li><b>已下架</b>：课程已从官方目录移除，保留存档页供参考。</li></ul></div>'
         '<div class="note-card"><h3>状态与版本</h3><ul>'
         '<li>状态分为在售、即将下架、非公开目录、已下架，取自官方目录清单。</li>'
-        '<li>讲师工作坊（C-）与在线自主（S-）内容一致的课程合并为一页，页内用版本表对比价格、时长与证书。</li>'
+        '<li>讲师工作坊（C-）与在线自主（S-）内容一致的课程合并为一页；合并版本保留各自官方课程名，卡片上会标注另一版本名称，页内用版本表对比价格、时长与证书。</li>'
         '<li>多语言课程不拆页：语言以徽标展示，正文统一为简体中文。</li></ul></div>'
         '<div class="note-card"><h3>免责声明</h3><p>本站为个人整理的非官方导览，与 NVIDIA 无隶属关系。'
         '课程内容的版权归 NVIDIA 所有；报名、价格、证书等信息请以 '
@@ -384,9 +393,10 @@ def build_detail(c, data, cats, prev_c, next_c):
         sections.append('<section class="section" id="prerequisites"><h2>先修要求</h2>%s</section>'
                         % content_blocks(c['content']['prerequisites']))
     toc.append(('versions', '版本与官方页面'))
+    merge_note = ('合并版本保留各自的官方课程名，见下表「版本标题」列。' if len(c['versions']) > 1 else '')
     sections.append('<section class="section" id="versions"><h2>版本与官方页面</h2>%s'
-                    '<p class="placeholder">讲师工作坊（C-）与在线自主（S-）按官方目录合并展示；'
-                    '价格为官方标价，报名与开课信息以官方页面为准。</p></section>' % version_html(c))
+                    '<p class="placeholder">讲师工作坊（C-）与在线自主（S-）按官方目录合并展示；%s'
+                    '价格为官方标价，报名与开课信息以官方页面为准。</p></section>' % (version_html(c), merge_note))
     toc.append(('source', '来源说明'))
     sections.append(
         '<section class="section" id="source"><h2>来源说明</h2>'

@@ -90,7 +90,10 @@ def main():
         cat = cats.get(c['category'], {})
         sub = next((s['name'] for s in (cat.get('subs') or []) if s['id'] == c['subcategory']), '')
         off = official_links(c)
-        versions = ' / '.join('%s（%s）' % (v['code'], v['delivery']) for v in c['versions'])
+        versions = ' / '.join(
+            '%s（%s%s）' % (v['code'], v['delivery'],
+                           (' · ' + v['title_zh']) if v.get('title_zh') and v['title_zh'] != c['title_zh'] else '')
+            for v in c['versions'])
         row = n
         odd = n % 2 == 0
         fmt = lambda f: f
