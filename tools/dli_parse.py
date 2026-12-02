@@ -181,8 +181,25 @@ def _all_course_links(block):
     return all(COURSE_LINK.match(h) for h in hrefs) and len(strip_tags(block)) < 600
 
 
+SECTION_TITLES = ['课程介绍', '本课程简介', '课程简介', '课程概述', '学习目标', '您将能够',
+                  '课程主题', '涵盖主题', '课程大纲', '课程安排', '先修知识', '先修要求', '预备知识',
+                  '培训详情', '课程详情', '课程模式', 'about this course', 'overview',
+                  'learning objectives', 'objectives', 'course outline', 'agenda',
+                  'prerequisites', 'requirements']
+SECTION_TITLES_NORM = {re.sub(r'[\s:：、，,。.]+', '', t.lower()) for t in SECTION_TITLES}
+
+
+def _is_section_heading(block):
+    m = re.match(r'<(h2|h3|h4)[^>]*>(.*?)</\1>$', block.strip(), re.S)
+    if not m:
+        return False
+    return _norm_head(m.group(2)) in SECTION_TITLES_NORM
+
+
 def _drop_marketing(block):
     text = strip_tags(block)
+    if _is_section_heading(block):
+        return False
     if any(k in text for k in MARKETING):
         return False
     if _all_course_links(block):
