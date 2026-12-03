@@ -212,10 +212,16 @@ def _parse_outline(html):
     rows = re.findall(r'<tr>(.*?)</tr>', sanitized, re.S | re.I)
     out = []
     for row in rows:
+        th = re.search(r'<th[^>]*>(.*?)</th>', row, re.S | re.I)
         cells = re.findall(r'<td>(.*?)</td>', row, re.S | re.I)
-        if not cells:
+        if th and cells:
+            left = th.group(1)
+            item_cells = cells
+        elif cells:
+            left = cells[0]
+            item_cells = cells[1:]
+        else:
             continue
-        left = cells[0]
         left_text = strip_tags(left)
         if not left_text:
             continue
@@ -230,14 +236,15 @@ def _parse_outline(html):
         else:
             part = left_text
         items = []
-        if len(cells) > 1:
-            right = cells[1]
-            items = [strip_tags(li) for li in re.findall(r'<li>(.*?)</li>', right, re.S | re.I)]
-            items = [x for x in items if x]
-            if not items:
-                p_text = strip_tags(right)
+        for cell in item_cells:
+            lis = [strip_tags(li) for li in re.findall(r'<li>(.*?)</li>', cell, re.S | re.I)]
+            lis = [x for x in lis if x]
+            if lis:
+                items.extend(lis)
+            else:
+                p_text = strip_tags(cell)
                 if p_text:
-                    items = [p_text]
+                    items.append(p_text)
         if part:
             out.append({'part': part, 'time': time, 'items': items})
     return out
