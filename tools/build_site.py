@@ -408,13 +408,13 @@ def build_detail(c, data, cats, prev_c, next_c):
     toc_html = ''.join('<a href="#%s">%s</a>' % (i, t) for i, t in toc)
     pager = ['<nav class="pager">']
     if prev_c:
-        pager.append('<a href="%s"><span class="dir">← 上一门</span><div class="t">%s</div></a>'
-                     % (course_url(prev_c), esc(prev_c['title_zh'])))
+        pager.append('<a href="%s.html"><span class="dir">← 上一门</span><div class="t">%s</div></a>'
+                     % (prev_c['slug'], esc(prev_c['title_zh'])))
     else:
         pager.append('<span></span>')
     if next_c:
-        pager.append('<a class="next" href="%s"><span class="dir">下一门 →</span><div class="t">%s</div></a>'
-                     % (course_url(next_c), esc(next_c['title_zh'])))
+        pager.append('<a class="next" href="%s.html"><span class="dir">下一门 →</span><div class="t">%s</div></a>'
+                     % (next_c['slug'], esc(next_c['title_zh'])))
     pager.append('</nav>')
 
     kicker_meta = ' · '.join(x for x in [c['code'], ' / '.join(c['formats']), c['level']] if x)
