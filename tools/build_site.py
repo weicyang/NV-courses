@@ -319,9 +319,10 @@ def outline_html(rows):
         part = esc(row.get('part') or '')
         time = esc(row.get('time') or '')
         items = ''.join('<li>%s</li>' % it for it in row.get('items') or [])
-        out.append('<div class="outline-row"><div class="outline-part">%s%s</div>'
+        cls = 'outline-row' if (part or time) else 'outline-row no-part'
+        out.append('<div class="%s"><div class="outline-part">%s%s</div>'
                    '<ul class="outline-items">%s</ul></div>'
-                   % (part, ('<span class="time">%s</span>' % time) if time else '', items))
+                   % (cls, part, ('<span class="time">%s</span>' % time) if time else '', items))
     return '<div class="outline">%s</div>' % ''.join(out)
 
 

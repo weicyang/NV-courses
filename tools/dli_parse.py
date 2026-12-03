@@ -207,6 +207,26 @@ def _drop_marketing(block):
     return True
 
 
+def _outline_from_blocks(body):
+    """Outline sections that are plain lists instead of agenda tables."""
+    out = []
+    part = ''
+    for b in _blocks(body):
+        if not _drop_marketing(b):
+            continue
+        if b.startswith(('<ul', '<ol')):
+            items = [strip_tags(li) for li in re.findall(r'<li>(.*?)</li>', b, re.S | re.I)]
+            items = [x for x in items if x]
+            if items:
+                out.append({'part': part, 'time': '', 'items': items})
+                part = ''
+        else:
+            text = strip_tags(b)
+            if text:
+                part = text.rstrip('：: ').strip()
+    return out
+
+
 def _parse_outline(html):
     sanitized = sanitize(html)
     rows = re.findall(r'<tr>(.*?)</tr>', sanitized, re.S | re.I)
@@ -307,7 +327,7 @@ def parse_overview(html):
     if sections:
         for key, body in sections:
             if key == 'outline':
-                rows = _parse_outline(body)
+                rows = _parse_outline(body) or _outline_from_blocks(body)
                 if rows:
                     result['outline'].extend(rows)
                 else:
@@ -335,7 +355,7 @@ def parse_overview(html):
         for idx, (start, end, key) in enumerate(heads):
             body = html[end:heads[idx + 1][0] if idx + 1 < len(heads) else len(html)]
             if key == 'outline':
-                rows = _parse_outline(body)
+                rows = _parse_outline(body) or _outline_from_blocks(body)
                 if rows:
                     result['outline'].extend(rows)
                 else:

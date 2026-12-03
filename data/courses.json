@@ -1052,10 +1052,20 @@
      "<p>通过学习本课程，您将能够：</p>",
      "<ul><li>使用 Helm 和 NVIDIA RAG Operator 将 RAG 应用部署到 Kubernetes 集群上</li><li>利用 NVIDIA NIM 实现可扩展的容器化 LLM 和嵌入模型</li><li>连接、更新、添加和自动扩展应用组件</li><li>使用 Prometheus 和 Grafana 监控应用性能</li></ul>"
     ],
-    "topics": [
-     "<ul><li><b>课程设置概述：</b>熟悉课程的交互式环境、Kubernetes 设置，并了解课程所需的 Kubernetes 概念和命令</li><li><b>基于 Kubernetes 的 RAG 应用部署：</b>如何使用 Kubernetes 和 Helm 部署 RAG 工作流，以及如何在工作流中使用单个 NIM 服务</li><li><b>监控：</b>如何使用 DCGM 监控应用程序，以及如何配置和查看 Grafana 和 Prometheus</li><li><b>自动扩展：</b>基于自定义指标使用 HPA 自动扩展应用程序，并对应用程序进行负载测试</li><li><b>自定义 RAG 工作流组件：</b>替换应用组件，例如 LLM</li></ul>"
+    "topics": [],
+    "outline": [
+     {
+      "part": "",
+      "time": "",
+      "items": [
+       "课程设置概述：熟悉课程的交互式环境、Kubernetes 设置，并了解课程所需的 Kubernetes 概念和命令",
+       "基于 Kubernetes 的 RAG 应用部署：如何使用 Kubernetes 和 Helm 部署 RAG 工作流，以及如何在工作流中使用单个 NIM 服务",
+       "监控：如何使用 DCGM 监控应用程序，以及如何配置和查看 Grafana 和 Prometheus",
+       "自动扩展：基于自定义指标使用 HPA 自动扩展应用程序，并对应用程序进行负载测试",
+       "自定义 RAG 工作流组件：替换应用组件，例如 LLM"
+      ]
+     }
     ],
-    "outline": [],
     "prerequisites": [
      "<ul><li>了解 <u><a href=\"https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-12+V1\" target=\"_blank\" rel=\"noopener\">基于 LLM 的应用</a></u>、<u><a href=\"https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-16+V1\" target=\"_blank\" rel=\"noopener\">RAG 工作流</a></u></li><li>熟悉 <u><a href=\"https://www.classcentral.com/course/youtube-kubernetes-tutorial-for-beginners-full-course-in-4-hours-108866\" target=\"_blank\" rel=\"noopener\">Kubernetes</a></u>、<u><a href=\"https://www.infracloud.io/kubernetes-school/basics-of-helm/\" target=\"_blank\" rel=\"noopener\">Helm</a></u></li></ul>",
      "<p><b>工具、库、框架：</b><u><a href=\"https://www.nvidia.com/en-us/ai/\" target=\"_blank\" rel=\"noopener\">NVIDIA NIMs</a></u>，<u><a href=\"https://kubernetes.io/\" target=\"_blank\" rel=\"noopener\">Kubernetes</a></u>，<u><a href=\"https://helm.sh/\" target=\"_blank\" rel=\"noopener\">Helm</a></u>，<u><a href=\"https://grafana.com/\" target=\"_blank\" rel=\"noopener\">Grafana</a></u>，<u><a href=\"https://prometheus.io/\" target=\"_blank\" rel=\"noopener\">Prometheus</a></u></p>",
@@ -1439,11 +1449,28 @@
      "<ul><li> 阐明使 AI 具备“自主性”的关键特征 </li><li> 识别自主系统的基本构成要素：感知、推理、行动与反馈 </li><li> 探索真实世界的应用案例 </li><li> 学习如何开始构建一个简单的智能体 </li></ul>"
     ],
     "topics": [
-     "<ul><li>具有自主性的 AI</li></ul>",
-     "<p>本课程包含 13 个课程与视频模块：</p>",
-     "<ul><li>导论</li><li>什么是具有自主性的 AI？</li><li>具有自主性的 AI 与生成式 AI 协同工作</li><li>智能体的核心特性</li><li>智能体架构</li><li>工程设计原则</li><li>智能体设计模式</li><li>智能体角色与协作</li><li>真实世界的应用场景</li><li>构建与扩展</li><li>框架与工具</li><li>具有自主性的 AI 当前趋势与总结</li></ul>"
+     "<ul><li>具有自主性的 AI</li></ul>"
     ],
-    "outline": [],
+    "outline": [
+     {
+      "part": "本课程包含 13 个课程与视频模块",
+      "time": "",
+      "items": [
+       "导论",
+       "什么是具有自主性的 AI？",
+       "具有自主性的 AI 与生成式 AI 协同工作",
+       "智能体的核心特性",
+       "智能体架构",
+       "工程设计原则",
+       "智能体设计模式",
+       "智能体角色与协作",
+       "真实世界的应用场景",
+       "构建与扩展",
+       "框架与工具",
+       "具有自主性的 AI 当前趋势与总结"
+      ]
+     }
+    ],
     "prerequisites": []
    },
    "content_source": "zh",
@@ -5354,10 +5381,18 @@
      "<p>通过学习本课程，您将能够：</p>",
      "<ul><li>了解 USD 中的图层和组合基础知识。</li><li>理解模型层次结构以便于场景组织。</li><li>利用场景图实例化提高场景性能和组织结构。</li></ul>"
     ],
-    "topics": [
-     "<ul><li>构建一个 USD 组件。</li><li>在 Stage 中使用 Variants。</li><li>聚合一个完整的 USD 场景。</li></ul>"
+    "topics": [],
+    "outline": [
+     {
+      "part": "",
+      "time": "",
+      "items": [
+       "构建一个 USD 组件。",
+       "在 Stage 中使用 Variants。",
+       "聚合一个完整的 USD 场景。"
+      ]
+     }
     ],
-    "outline": [],
     "prerequisites": [
      "<p>有 Python 编程经验，了解面向对象编程和基础库。建议阅读The Python Tutorial</p>",
      "<p>对 3D 应用程序有基本了解是有帮助的，但不是必需的。建议学习：通过 Omniverse 轻松开发高级 3D 设计工具（免费课程）</p>"
