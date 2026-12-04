@@ -1,0 +1,1793 @@
+{
+ "S-FX-16": {
+  "source": "zh",
+  "about": [
+   "检索增强生成（Retrieval Augmented Generation，RAG）由 Facebook AI Research 在 2020 年提出，是一种无需重新训练模型，使用动态、领域特定数据来优化 LLM 输出的架构。RAG 是一个将信息检索组件与响应生成器结合在一起的端到端架构。在本课程中，我们用 NVIDIA 内部使用的组件提供了一个起点。这个工作流程将帮助您快速入门 LLM 和 RAG。"
+  ],
+  "objectives": [
+   "理解检索增强生成的基本概念",
+   "学习 RAG 检索的过程",
+   "学习 NVIDIA AI Foundations 以及构成 RAG 模型的组件"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-FX-07": {
+  "source": "zh",
+  "about": [
+   "生成式 AI 是一种根据各类输入生成新内容的技术。最近，生成式 AI 使用神经网络来识别现有数据的模式和结构用以生成新的内容。在本课程中，您将学习生成式人工智能的概念、应用以及这个令人兴奋的领域的挑战和机遇。"
+  ],
+  "objectives": [
+   "定义生成式 AI 并能解释生成式 AI 的工作方式",
+   "描述多种生成式 AI 应用",
+   "解释生成式 AI 的机遇和挑战"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "对机器学习和深度学习基本概念有所了解。"
+  ]
+ },
+ "S-FX-05": {
+  "source": "zh",
+  "about": [
+   "图神经网络（GNN）是一类人工神经网络，旨在处理以图表示的数据。GNN 在各行各业都有用武之地，例如分子分析、药物研发和再利用、社交网络分析、股市走势预测、热力学分析，甚至是人脑连接组建模。",
+   "在本课程中，您将学习图神经网络的基本概念、实现和应用。本课程涵盖基础知识和交互式实验，适合希望开始使用 GNN 作为图分析工具的人士。"
+  ],
+  "objectives": [
+   "图的重要概念",
+   "如何将神经网络应用于图",
+   "图神经网络的各种应用",
+   "如何构建和高效训练基于 GNN 的模型"
+  ],
+  "topics": [
+   "使用的工具、库和框架：DGL 和 PyTorch"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python 3 编程能力。",
+   "具备深度神经网络相关经验（尤其是 CNN 变体方面的经验）。"
+  ]
+ },
+ "S-FX-08": {
+  "source": "zh",
+  "about": [
+   "大型语言模型（LLM）或 Transformer，已经彻底革新了自然语言处理（NLP）领域。受近期技术进步的推动，NLP 和生成式 AI 的应用在过去十年中爆发式增长。随着聊天机器人和智能虚拟助手等应用的普及，各组织正在让其业务拥有更加互动的人机体验。理解基于 Transformer 的大型语言模型（LLM）如何用于处理、分析和生成文本数据至关重要。现代的预训练 LLM 能够像人类一样捕捉语言的细微差别、语境和复杂性。在正确微调和部署后，开发者可以使用这些 LLM 构建功能强大的 NLP 应用，使聊天机器人、AI 语音智能体等系统实现自然流畅的人机交互。在本课程中，您将学习 Transformer 如何作为现代大型语言模型（LLM）的构建基础。随后，您将使用这些模型完成多种 NLP 任务，包括文本分类、命名实体识别（NER）、作者归属分析和问答任务。"
+  ],
+  "objectives": [
+   "描述 Transformer 如何作为现代 LLM 在 NLP 应用中的基本构建模块。",
+   "理解基于 Transformer 的 LLM 如何用于处理、分析和生成文本数据。",
+   "利用预训练的现代 LLM 解决多种 NLP 任务，如标记分类、文本分类、摘要生成和问答。"
+  ],
+  "topics": [
+   "Transformer 如何作为现代大型语言模型（LLM）的构建基础。",
+   "使用基于 Transformer 的模型完成文本分类、命名实体识别（NER）、作者归属分析和问答等 NLP 任务。"
+  ],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "描述 Transformer 如何作为现代 LLM 在 NLP 应用中的基本构建模块。",
+     "理解基于 Transformer 的 LLM 如何用于处理、分析和生成文本数据。",
+     "利用预训练的现代 LLM 解决多种 NLP 任务，如标记分类、文本分类、摘要生成和问答。"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "对深度学习概念的基本理解。",
+   "对语言建模和 Transformer 的基本理解。"
+  ]
+ },
+ "S-FX-09": {
+  "source": "en",
+  "about": [
+   "合成数据生成（SDG）是一种数据增强技术，通过补充训练数据来提升模型的稳健性。随着预训练 Transformer 的进步，各行业的数据科学家都在学习使用它们为下游预测任务生成合成训练数据。在本课程中，你将探索使用 Transformer 生成合成表格数据。课程将使用信用卡交易数据和 Megatron 框架，但该技术广泛适用于一般的表格数据。",
+   "你将学习为下游预测任务生成合成表格数据。",
+   "完成课程后，你将对如何为下游预测任务生成合成表格数据有基本了解。"
+  ],
+  "objectives": [
+   "了解合成数据如何提升模型性能。",
+   "学会使用 Transformer 进行合成数据生成。",
+   "掌握使用 Transformer 生成合成数据的端到端开发流程，包括数据预处理、模型预训练、微调、推理和评估。"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "熟练掌握 Python 3 编程语言",
+   "对机器学习和深度学习的概念及流水线有基本了解",
+   "具备使用表格数据构建机器学习模型的经验",
+   "对语言建模和 Transformer 有基本了解"
+  ]
+ },
+ "S-FX-23": {
+  "source": "zh",
+  "about": [
+   "NVIDIA NIM™ 是一套易于使用的微服务，旨在实现高性能 AI 模型推理，在云端、数据中心和工作站之间的安全可靠部署。它的设计目的是加速企业中的 AI 部署，支持各种经过优化的社区 AI 模型。这门深度学习培训中心（DLI）课程涵盖了重要概念，旨在帮助开发人员理解 NIM 如何实现 AI 应用的构建、部署和扩展。"
+  ],
+  "objectives": [
+   "描述 NVIDIA NIM 的关键特性",
+   "执行 NVIDIA NIM 的自托管部署",
+   "使用 NVIDIA NIM 构建具有检索增强生成（RAG）功能的 AI 聊天机器人",
+   "发现并探索使用 NVIDIA NIM 构建的创新 AI 应用"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "了解基础的深度学习知识，熟悉 PyTorch 并有一定迁移学习经验更佳。",
+   "有 Python 编程经验，了解面向对象编程和基础库。"
+  ]
+ },
+ "S-FX-27": {
+  "source": "en",
+  "about": [
+   "生成式 AI 模型对语言和世界的理解源自其训练所用的大量数据。因此，数据质量至关重要，它确保模型学习准确、泛化良好，从而产生更可靠的输出。",
+   "NeMo Curator 是一款 GPU 加速的数据整理工具，可大规模处理文本、图像和视频数据，用于训练和定制，从而提升生成式 AI 模型的准确度。它还提供预置流水线，用于生成合成数据，以定制和评估生成式 AI 系统。",
+   "本课程包含八个模块的讲座和视频。"
+  ],
+  "objectives": [],
+  "topics": [
+   "面向 LLM 的数据整理（Data Curation for LLMs）"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-FX-18": {
+  "source": "zh",
+  "about": [
+   "在不断发展的人工智能领域中，高效地优化和部署模型对于充分利用大语言模型（LLM）至关重要。本课程提供了使用 NVIDIA NIM 提升模型性能的方式。通过动手实验，学生将探索流式处理、预填充和解码技术，在吞吐量和延迟之间进行权衡，并理解张量并行和实时批处理。参与者还将学习如何对模型进行基准测试并选择适当的推理超参数，确保能够高效扩展并为实际场景提供足够的容量。本课程专为希望深入了解模型部署和优化，以实现规模化部署和资源策略的人工智能从业者而设计。"
+  ],
+  "objectives": [
+   "理解使用 NVIDIA NIM 优化和部署模型的技术",
+   "获得领域基础知识的实践经验，包括流式处理、预填充和解码",
+   "权衡 LLM 推理过程中的吞吐量和延迟",
+   "检查输入/输出长度、张量并行和批处理大小对性能的影响",
+   "深入了解 TensorRT-LLM 中实时批处理、KV 缓存和分块预填充的实现原理",
+   "了解如何在多 GPU、多节点环境中有效扩展模型并评估效率",
+   "学习如何从现有基准测试中评估和推断部署的方式",
+   "培养使用 GenAI-Perf 可靠地对模型进行基准测试的技能",
+   "为特定用例选择最合适的推理超参数",
+   "对提供 LLM 资源的本地部署与外部云解决方案进行成本效益分析"
+  ],
+  "topics": [],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "NVIDIA NIM 微服务和模型部署简介",
+     "分析大语言模型（LLM）推理中的吞吐量与延迟权衡",
+     "理解张量并行和实时批处理技术",
+     "基准测试模型并为分布式部署选择推理超参数",
+     "根据工作负载和约束条件规划 LLM 基础设施规模"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "了解基础的深度学习知识，熟悉 PyTorch 并有一定迁移学习经验更佳。",
+   "有 Python 编程经验，了解面向对象编程和基础库。"
+  ]
+ },
+ "S-FX-20": {
+  "source": "zh",
+  "about": [
+   "检索增强生成（RAG）系统在商业应用中展现出巨大潜力，但简单地将向量数据库检索器与通用大语言模型（LLM）配对的朴素方法很少能产生高质量的结果。我们将涵盖混合检索器（用多个较小的微调专家模型而非单一大型通用模型）以及一个能决策为 RAG 添加哪些组件的认知框架。我们将向您展示如何在每次迭代设计变更时评估 RAG 的性能，用 human-as-a-judge 和 LLM-as-a-judge 来衡量这些技术相对于朴素 RAG 的影响。",
+   "使用本课程学到的经验，您将能够构建出满足严肃场景需求的基于 LLM 的 RAG 应用。"
+  ],
+  "objectives": [
+   "构建一个真实的、生产级别的搜索和总结 RAG 应用",
+   "创建并部署几个协作的微服务，管理 RAG 应用的各类需求",
+   "采用多种分块技术，以最佳方式为 RAG 应用准备数据",
+   "使用 human-as-a-judge 和 LLM-as-a-judge 评估您的 RAG 工作流性能"
+  ],
+  "topics": [
+   "工具、库与框架：NVIDIA NIMs、LangChain、Redis、NextJS、FastAPI、Docker Compose"
+  ],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "课程介绍：了解课程中使用的关键应用组件和课程结构",
+     "探索和准备您的检索数据集：准备我们将在 RAG 应用中使用的数据，采用数据分块的策略以便于检索，并借助 LLM 满足多种使用场景",
+     "加载向量/文档数据库：创建用于检索数据的索引，尤其是依赖于将文本表示为向量（嵌入）的向量索引",
+     "评估检索：实现一个界面来收集应用性能数据，这是许多语言场景都面临的一个难题",
+     "更好的生成：将前面的元素组合到最终的 Web 应用中，包括一个初步分类步骤，来评估用户的意图并智能地选择搜索和 LLM 提示的正确设置"
+    ]
+   }
+  ],
+  "prerequisites": []
+ },
+ "S-FX-33": {
+  "source": "en",
+  "about": [
+   "尽管大语言模型（LLM）能力广泛，但其通用知识往往无法满足企业应用所需的专业化、领域特定信息。本动手实验提供聚焦的端到端方法，用于构建领域特定的大语言模型。你将学习如何整理领域特定数据集、设计和训练自定义分词器，并执行预训练流程，使 LLM 适配专用场景。你将获得将 LLM 适配到自身独特领域需求和真实用例所需的实用技能与知识。本课程带你走完从初始数据准备到领域自适应、微调模型的实践之旅。"
+  ],
+  "objectives": [
+   "高效地为领域自适应预训练（DAPT）整理数据，构建高质量的训练语料库。",
+   "使用 NeMo Curator 实现可扩展的数据处理流水线，完成文本抽取、过滤、去重和数据混合。",
+   "提升领域特定数据上的分词效率，同时保持在通用数据上的性能。",
+   "预处理数据并对 LLM 执行优化的预训练。",
+   "设置评估，对比基础 LLM 与领域自适应后的 LLM。",
+   "为监督微调（SFT）创建自定义数据集。",
+   "微调 LLM 以提升其任务完成能力。",
+   "对微调后的模型进行推理和评估。"
+  ],
+  "topics": [
+   "领域自适应预训练（DAPT）",
+   "数据整理与预处理",
+   "自定义分词器训练",
+   "监督微调（SFT）",
+   "LLM 评估",
+   "NVIDIA NeMo Framework 与 NeMo Curator",
+   "Python 与 Jupyter Notebooks"
+  ],
+  "outline": [
+   {
+    "part": "1. 面向领域自适应预训练的数据整理",
+    "time": "",
+    "items": [
+     "了解面向 DAPT 的数据整理最佳实践。",
+     "使用开源数据集构建高质量的训练语料库。",
+     "使用 NeMo Curator 实施系统化的文本抽取、过滤、去重和数据混合方法。"
+    ]
+   },
+   {
+    "part": "2. 自定义分词器训练",
+    "time": "",
+    "items": [
+     "学习如何提升领域特定数据上的分词效率。",
+     "尽量减少重新训练原始分词器的工作量。",
+     "在通用数据上保持效率与性能。"
+    ]
+   },
+   {
+    "part": "3. 领域自适应预训练",
+    "time": "",
+    "items": [
+     "为预训练预处理数据。",
+     "对 LLM 执行优化的预训练。",
+     "设置评估，对比基础 LLM 与领域自适应后的 LLM。"
+    ]
+   },
+   {
+    "part": "4. 监督微调",
+    "time": "",
+    "items": [
+     "为监督微调（SFT）创建自定义数据集。",
+     "微调 LLM 以提升其任务完成能力。",
+     "对 SFT 模型生成的数据进行推理和评估。"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "熟悉 Python 编程和 Jupyter notebook。",
+   "对大语言模型及其应用有基本了解。",
+   "具备深度学习与神经网络的概念性知识。",
+   "使用的工具、库与框架：Python、NVIDIA NeMo、NVIDIA NeMo Curator"
+  ]
+ },
+ "S-FX-47": {
+  "source": "en",
+  "about": [],
+  "objectives": [
+   "说明微调如何针对特定任务定制开源模型",
+   "使用 NeMo 向 GPU 集群提交分布式微调作业",
+   "通过测量每秒 token 数、GPU 内存和 GPU 间通信速度对训练进行性能分析"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "S-FX-46": {
+  "source": "en",
+  "about": [],
+  "objectives": [
+   "说明数据处理如何同时支持 AI 智能体的模型训练与检索",
+   "构建一个以 Kubernetes Job 形式运行的 GPU 流水线，对文本进行去重、过滤和索引",
+   "通过测量 GPU 利用率和内存占用对流水线进行性能分析，找出瓶颈和 GPU 空闲时间"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "S-FX-48": {
+  "source": "en",
+  "about": [],
+  "objectives": [
+   "说明推理服务如何让模型可供应用和 AI 智能体使用",
+   "在实际运行的推理部署上，为智能体工作负载比较两种服务配置",
+   "通过测量首 token 时间、每秒 token 数和吞吐量，对推理服务工作负载进行性能分析"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "S-FX-49": {
+  "source": "en",
+  "about": [],
+  "objectives": [
+   "说明 Kubernetes 调度如何支持共享 AI 基础设施上的数据处理、模型定制和推理",
+   "构建一个 AI 智能体，使其配备工具和推理端点，并与数据整理和微调作业并行运行",
+   "通过测量计算资源分配、训练内存消耗和推理 token 用量，对资源使用进行性能分析"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "S-FX-28": {
+  "source": "en",
+  "about": [
+   "本课程旨在向科学家、研究人员和开发者介绍 NVIDIA 联邦学习应用运行时环境（FLARE）的基础知识。NVIDIA FLARE 是一个与领域无关、开源且可扩展的联邦学习 Python SDK。它让研究人员和科学家能够将现有的机器学习/深度学习工作流改造为联邦范式，也帮助平台开发者构建安全、保护隐私的方案，支持分布式的多方协作。",
+   "在本课程中，你将首先了解什么是联邦学习、医疗健康、生命科学和金融服务等行业为何采用联邦学习，以及它如何帮助解决与数据隐私、安全和监管合规相关的 AI 开发挑战。接下来，我们将介绍如何使用 NVIDIA FLARE 开发联邦应用。然后，我们将深入讲解如何使用 NVIDIA FLARE，学习如何搭建、编排和监控联邦系统。最后，我们简要介绍 NVIDIA FLARE 面向实际部署的高级主题，并分享进一步学习的资源。"
+  ],
+  "objectives": [
+   "了解什么是联邦学习及其应用。",
+   "从较高层面了解 NVIDIA FLARE 是什么，以及它的高层架构与设计。",
+   "学习如何使用 NVIDIA FLARE 的 API，以最少的代码改动将现有程序转换为联邦程序，从而开发联邦应用。",
+   "学习如何使用 NVIDIA FLARE 的概念验证（proof-of-concept）模式来配置、部署、运行和监控联邦项目。",
+   "通过联邦 numpy 和基于 PyTorch 的联邦 CIFAR10 图像分类等示例，获得 NVIDIA FLARE 的动手实践经验。"
+  ],
+  "topics": [
+   "NVIDIA FLARE",
+   "NumPy",
+   "PyTorch"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "本课程主要面向中级及以上水平的 Python 开发者，需扎实理解 LLM 基础知识。",
+   "硬件要求：能够运行最新版 Chrome 或 Firefox 的台式机或笔记本电脑。每位学员将获得对云端一台配置完整的 GPU 加速服务器的专用访问权限。",
+   "语言：英语"
+  ]
+ },
+ "S-FX-29": {
+  "source": "en",
+  "about": [
+   "本动手实践课程介绍如何使用 NVIDIA FLARE 实现保护隐私的分布式机器学习，旨在帮助研究人员、数据科学家和开发者快速构建联邦学习解决方案的原型并进行实验。课程强调在实践中学习，通过交互式示例和真实场景，让研究人员能够快速迭代自己的想法，同时帮助从业者在组织中落地联邦学习解决方案。",
+   "在本课程中，学员将使用 NVIDIA FLARE 的模拟器开发联邦学习应用，搭建并部署联邦学习系统，并实施必要的隐私与安全措施。学员将获得核心联邦工作流、系统组件和基础部署模式的动手经验。课程结束时，学员将具备使用 NVIDIA FLARE 构建、部署和管理基础联邦学习系统的实用技能，可同时支撑研究实验和基本的生产实现。"
+  ],
+  "objectives": [
+   "使用 NVIDIA FLARE 的模拟器开发联邦学习应用",
+   "部署具有完善安全配置的多站点联邦学习系统",
+   "在联邦学习工作流中实施隐私保护技术",
+   "通过 FLARE 的 Python API 配置和管理联邦学习作业",
+   "通过可视化工具监控和分析联邦训练的进展"
+  ],
+  "topics": [
+   "NVIDIA FLARE",
+   "NumPy",
+   "PyTorch"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "本课程主要面向中级及以上水平的 Python 开发者，需扎实理解 LLM 基础知识。",
+   "硬件要求：能够运行最新版 Chrome 或 Firefox 的台式机或笔记本电脑。每位学员将获得对云端一台配置完整的 GPU 加速服务器的专用访问权限。",
+   "语言：英语"
+  ]
+ },
+ "S-FX-38": {
+  "source": "en",
+  "about": [
+   "NVIDIA FLARE 是一个与领域无关、开源且可扩展的联邦学习（FL）Python SDK。它让研究人员和数据科学家能够将现有的机器学习或深度学习工作流改造为联邦范式。本课程讲解什么是联邦学习、医疗健康、生命科学和金融服务等行业为何采用联邦学习，以及它如何帮助解决与数据隐私、安全和监管合规相关的 AI 开发挑战。",
+   "作为这一综合系列课程的第三部分，本课程在基础概念之上，探索使用 NVIDIA FLARE 的高级技术和实际应用。本课程面向已有联邦学习经验的从业者，深入讲解高级算法（如 FedOpt、FedProx）、专用工作流（循环学习、拆分学习、群体学习）以及复杂实现，例如大语言模型（LLM）的联邦微调和安全 XGBoost。",
+   "通过医疗健康、生命科学和金融服务领域的行业案例研究，学员将学习如何设计、调整和部署联邦学习解决方案，以应对真实世界的挑战。课程侧重实践实现、高级安全机制和生产级系统设计。"
+  ],
+  "objectives": [
+   "掌握高级技术：应用最先进的算法（FedOpt、FedProx 等）和工作流（循环、拆分、群体），实现优化的联邦学习。",
+   "实现复杂用例：配置并运行联邦 LLM 训练和安全 XGBoost 工作流。",
+   "将研究转化为实践：在多样化的企业环境中构建并部署稳健的联邦学习流水线。",
+   "探索真实应用：了解联邦学习如何变革医疗健康、生命科学和金融等行业。"
+  ],
+  "topics": [
+   "NVIDIA FLARE",
+   "NumPy",
+   "PyTorch"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "本课程是联邦学习系列课程的一部分。请先修读之前的课程：",
+   "硬件要求：能够运行最新版 Chrome 或 Firefox 的台式机或笔记本电脑。每位学员将获得对云端一台配置完整的 GPU 加速服务器的专用访问权限。",
+   "语言：英语"
+  ]
+ },
+ "S-FX-04": {
+  "source": "en",
+  "about": [
+   "学习使用 NVIDIA Riva 构建、训练、微调和部署 GPU 加速的自动语音识别（ASR）服务，并加入定制化特性。",
+   "在本实验中，学员将获取并使用免费的 NVIDIA GPU Cloud（NGC）账户和 API 密钥，以访问 Riva 的资产和模型。",
+   "完成课程后，你将在 NVIDIA Riva 上部署一条使用尼日利亚英语数据集定制的 ASR 流水线，并通过 word boosting（词加权）对其进行推理。"
+  ],
+  "objectives": [
+   "理解自动语音识别（ASR）模型的特性和局限",
+   "运行 Riva 开箱即用的 ASR 服务",
+   "使用 NVIDIA NeMo 针对特定领域定制 ASR 模型",
+   "使用 Riva 部署微调后的模型"
+  ],
+  "topics": [
+   "本课程使用的工具、库和框架包括：NVIDIA Riva、NVIDIA NeMo"
+  ],
+  "outline": [
+   {
+    "part": "课程概览",
+    "time": "",
+    "items": [
+     "动手实践部分的整体安排",
+     "每个章节的学习目标",
+     "每个 notebook 的学习成果"
+    ]
+   },
+   {
+    "part": "JupyterLabs",
+    "time": "",
+    "items": [
+     "如何打开 Linux 终端",
+     "如何更改布局",
+     "如何关闭 notebook 内核"
+    ]
+   },
+   {
+    "part": "NGC 设置",
+    "time": "",
+    "items": [
+     "如何创建免费的 NGC 账户",
+     "如何在 NGC 上创建个人 API 密钥",
+     "如何设置登录 NGC 镜像仓库的 Docker 凭据",
+     "如何为 NGC CLI 下载请求设置凭据"
+    ]
+   },
+   {
+    "part": "快速开始：使用 Riva 部署开箱即用的 ASR 流水线",
+    "time": "",
+    "items": [
+     "如何下载 Riva Quick Start 脚本",
+     "如何使用 riva_init.sh 配置并启动开箱即用的 ASR 流水线",
+     "如何使用 riva_start.sh 启动 Riva 服务器",
+     "如何使用 Riva API 对 ASR 模型运行推理",
+     "如何使用 riva-stop.sh 关闭服务器"
+    ]
+   },
+   {
+    "part": "使用 Riva 构建和部署 ASR 流水线",
+    "time": "",
+    "items": [
+     "如何使用 Riva ServiceMaker 从预训练组件构建可部署的 .rmir 流水线",
+     "逆文本归一化（Inverse text normalization）",
+     "如何为标点与大小写模型构建 .rmir 流水线",
+     "如何使用 Riva ServiceMaker 部署流水线",
+     "如何配置并启动 Riva 服务器",
+     "如何从客户端向服务器发送推理请求"
+    ]
+   },
+   {
+    "part": "Word Boosting",
+    "time": "",
+    "items": [
+     "如何在运行时通过 word boosting 改善 ASR 转写结果"
+    ]
+   },
+   {
+    "part": "使用 NVIDIA NeMo 微调 ASR",
+    "time": "",
+    "items": [
+     "如何将数据集的元数据预处理为 manifest.json 文件",
+     "如何使用 NeMo 为 Conformer-CTC ASR 声学模型创建分词器",
+     "如何使用 NeMo 微调 Conformer-CTC ASR 声学模型",
+     "如何将微调后的 NeMo .nemo 模型导出为 Riva 的 .riva 格式"
+    ]
+   },
+   {
+    "part": "部署自定义 ASR",
+    "time": "",
+    "items": [
+     "如何将以上内容整合起来，部署带 word boosting 的自定义模型"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "对深度学习概念和流水线有基本了解",
+   "建议观看视频：GTC 2020: Deep Learning Demystified"
+  ]
+ },
+ "S-FX-30": {
+  "source": "en",
+  "about": [
+   "在对实时洞察和自主决策的需求推动下，业界需要可扩展的边缘解决方案，能够在数据源头处理 AI 传感器数据，并扩展到本地部署或云端。然而，前方存在诸多严峻挑战，包括实时延迟要求、自定义流水线构建的复杂性、硬件异构需求、多模态传感器处理，以及计算高效的可视化。",
+   "NVIDIA Holoscan SDK 是一个与领域无关的实时低延迟框架，用于构建、部署和扩展 AI 传感器处理应用。在本工作坊中，学员将通过 Holoscan Python API 获得动手经验，构建处理来自各种传感器的数据的流式应用。工作坊将演示如何高效地将数据从传感器传输到 GPU、利用 GPU 加速库进行 AI 推理和计算，并实现实时可视化，同时保持可在边缘、本地或云端运行的灵活性。"
+  ],
+  "objectives": [
+   "理解使用 Holoscan 基于算子的架构创建流式应用的基本概念",
+   "构建自定义算子，并将其组合成端到端的传感器数据处理流水线",
+   "将 GPU 加速的 Python 库（CuPy、PyTorch 等）与 Holoscan 集成，实现高性能计算",
+   "使用预置的 Holoscan 算子进行视频流传输、AI 推理和可视化",
+   "创建可跨多个计算节点扩展的分布式应用",
+   "对 Holoscan 应用进行性能分析和优化，以获得最高性能"
+  ],
+  "topics": [
+   "NVIDIA Holoscan SDK",
+   "Holohub",
+   "CuPy",
+   "PyTorch"
+  ],
+  "outline": [
+   {
+    "part": "课程介绍",
+    "time": "",
+    "items": [
+     "了解工作坊的主要主题、日程和先修要求。",
+     "了解构建实时 AI 传感器处理流水线所面临的挑战。",
+     "理解 Holoscan SDK 的架构与优势。",
+     "概述用于流式应用的 Holoscan 算子模型。"
+    ]
+   },
+   {
+    "part": "构建自定义 Holoscan 算子",
+    "time": "",
+    "items": [
+     "使用自定义算子创建你的第一个 Holoscan 应用。",
+     "理解源算子（source）、中间算子（middle）和汇算子（sink）的结构。",
+     "学习如何在算子之间定义数据流。",
+     "通过动手练习构建简单的数据处理流水线。",
+     "配置应用参数并控制算子执行。"
+    ]
+   },
+   {
+    "part": "集成 GPU 加速的 Python 库",
+    "time": "",
+    "items": [
+     "将 GPU 加速的 Python 包（CuPy、RAPIDS、PyTorch 等）与 Holoscan 集成。",
+     "为数值计算工作负载构建流式应用。",
+     "为 FFT 和矩阵运算创建数据处理流水线。",
+     "理解 Python 与 GPU 操作之间的零拷贝数据移动。",
+     "完成动手练习，实现 GPU 加速的数据处理。"
+    ]
+   },
+   {
+    "part": "预置 Holoscan 算子",
+    "time": "",
+    "items": [
+     "探索用于常见 AI 流水线功能的核心 Holoscan 算子。",
+     "使用 VideoStreamReplayer、FormatConverter 和 HoloViz 可视化算子。",
+     "使用 InferenceOp 算子搭建 AI 推理。",
+     "配置内存和流资源以获得最佳性能。",
+     "构建用于超声骨分割的端到端 AI 应用。"
+    ]
+   },
+   {
+    "part": "张量互操作",
+    "time": "",
+    "items": [
+     "理解 Holoscan 张量数据模型与零拷贝互操作。",
+     "在 Holoscan 张量与 GPU 加速 Python 库张量之间进行转换。",
+     "实现可与预置算子配合使用的自定义算子。",
+     "使用 SSD 模型创建目标检测应用。",
+     "探索 AI 模型输出的后处理技术。"
+    ]
+   },
+   {
+    "part": "分布式应用",
+    "time": "",
+    "items": [
+     "构建可跨多个计算节点的多 fragment 应用。",
+     "理解 fragment 之间基于 UCX 的通信。",
+     "为边缘到云端的部署配置分布式流水线。",
+     "动手创建 Holoscan 应用的分布式版本。"
+    ]
+   },
+   {
+    "part": "应用性能分析与优化",
+    "time": "",
+    "items": [
+     "使用 NVIDIA NSight Systems 对 Holoscan 应用进行性能分析。",
+     "分析流式流水线中的 GPU 利用率和瓶颈。",
+     "优化内存传输和算子执行。",
+     "使用 NSight Streamer 可视化性能指标。"
+    ]
+   },
+   {
+    "part": "评估与总结回顾",
+    "time": "",
+    "items": [
+     "回顾关键学习内容并答疑。",
+     "探索 Holohub 中的更多资源和应用。",
+     "获得工作坊的能力证书。",
+     "完成工作坊问卷。",
+     "获取 Holoscan 学习之旅后续步骤的建议。"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "本课程主要面向希望构建实时 AI 传感器处理应用的 Python 开发者。",
+   "评估类型：基于知识的评估题目，用于检验学员对 Holoscan 及其应用的理解。",
+   "硬件要求：能够运行最新版 Chrome 或 Firefox 的台式机或笔记本电脑。每位学员将获得对云端一台配置完整的 GPU 加速服务器的专用访问权限。",
+   "语言：英语"
+  ]
+ },
+ "S-FX-31": {
+  "source": "zh",
+  "about": [
+   "天气预报在公共和私营领域的规划与决策中不可或缺，天气会影响从供应链韧性到能源生产等方方面面。传统的数值天气预报系统操作复杂，对时间和计算资源要求极高。随着 AI 天气建模的最新进展，非专业人员如今也可以运行根据自身需求定制的预测。本课程将探讨先进的 AI 天气预测模型所带来的可能性，并教授如何将其集成进自定义工作流中。",
+   "本课程中，学员将学习 AI 天气模型如何彻底改变天气预报的方式。他们将获得运行 AI 天气预测、验证模型输出的实践经验，并探索超分辨率 AI 模型如何实现精细化预测。课程结束后，学员将能够构建自己的 AI 天气工作流。",
+   "谁适合学习这门课程：金融从业者或散户（关注天气对期货、大宗商品的影响）；能源行业从业者（宏观气候现象预测、能源产出率预测，如风、水电、太阳能等）；农业从业者（未来和极端气候情况的预测）；物流行业从业者（预测极端气候现象，进行风险管控）；对 AI 应用感兴趣的开发者（丰富的可视化，理论与生活实际结合紧密）。"
+  ],
+  "objectives": [
+   "学习 AI 天气模拟的基础知识，了解基于 AI 的预测与数值天气预报的区别",
+   "通过 Earth2Studio 实践运行 AI 天气模拟，用于天气预报、历史分析和降尺度处理",
+   "熟悉天气推理工作流的各个部分：数据来源、扰动处理、预测与诊断模型，以及 IO 处理",
+   "使用常见的指标验证天气预报的准确性和校准情况，适用于确定性和集合天气预报",
+   "构建一个自定义的 AI 天气模型推理工作流，示例为将全球预测模型与区域降尺度模型耦合",
+   "将 AI 生成的天气数据与下游应用结合，示例包括能源需求和产能预测"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-DS-01": {
+  "source": "zh",
+  "about": [],
+  "objectives": [
+   "使用 cuDF 加速 pandas、Polars 和 Dask，高效分析各种规模的数据集",
+   "使用多种机器学习算法（包括 XGBoost）解决不同的数据科学问题",
+   "在 Triton Inference Server 上部署机器学习模型，以实现最佳性能",
+   "学习并应用强大的图算法，使用 NetworkX 和 cuGraph 分析复杂网络",
+   "在超大规模数据集上执行多种分析任务，以遏制影响英国的模拟疫情爆发"
+  ],
+  "topics": [
+   "使用的工具 / 库 / 框架：RAPIDS、cuDF、XGBoost、cuML、cuGraph、Dask、cuPy、pandas、Polars、NumPy 和 Bokeh"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "需要具备 Python 使用经验，最好熟悉 pandas 和 NumPy。",
+   "推荐资源：Kaggle 的 pandas 教程、Kaggle 的机器学习入门、使用 RAPIDS 加速数据科学工作流。"
+  ]
+ },
+ "S-DS-04": {
+  "source": "en",
+  "about": [
+   "聚类是机器学习中的一项基础技术，用于在不依赖标注样本的情况下发掘数据中隐藏的模式与结构。从客户分群、欺诈检测到图像整理和文档分类，聚类支撑着众多真实应用。随着数据规模与复杂度不断增长——尤其是在大语言模型（LLM）训练等现代工作流中——高效且有效的聚类变得至关重要。",
+   "本课程以动手实践的方式介绍 K-Means、DBSCAN 和 HDBSCAN 等常用聚类算法，并探讨它们在实际中的应用，包括在预处理、数据压缩以及 LLM 词元（token）分组中的作用。学员将从理论与实践两方面理解聚类工作流，并学习将其应用于多样化的数据集。",
+   "本课程将使用可扩展的 GPU 加速工具，使大规模数据上的聚类成为可行，帮助学员在各领域构建更快、更稳健的模型。"
+  ],
+  "objectives": [
+   "理解聚类的核心原理，并区分 K-Means、DBSCAN、HDBSCAN 等常用算法",
+   "根据规模、维度和噪声等数据特征，评估不同聚类方法的优势与局限",
+   "将聚类算法应用于客户分群、图像分析、异常检测和自然语言处理等领域的真实数据集",
+   "使用 RAPIDS、cuML 和 UMAP 等工具，为大规模或高维数据集实现可扩展的 GPU 加速聚类工作流"
+  ],
+  "topics": [
+   "使用的工具、库和框架：RAPIDS、cuDF 和 cuML"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python 使用经验，最好熟悉 pandas 和 NumPy",
+   "满足先修要求的建议资源：Kaggle 的 pandas 教程、Kaggle 的 Intro to Machine Learning 课程、Accelerating Data Science Workflows with RAPIDS"
+  ]
+ },
+ "S-DS-05": {
+  "source": "en",
+  "about": [
+   "交互式数据可视化对于探索复杂数据集、发掘洞见以及有效传达结果至关重要。然而，随着数据量增长，传统工具往往在响应速度和可扩展性上难以胜任。",
+   "本课程提供动手实践，帮助学员构建能够实时处理大规模数据的 GPU 加速交互式仪表板。学员将学习使用 cuDF、Datashader、hvPlot、cuXfilter 和 Plotly Dash 等强大的 Python 库，创建支持动态筛选、缩放和交叉联动探索的响应式浏览器可视化。学员将实际理解 GPU 加速如何提升交互性、可扩展性和性能，并将这些技能应用于地理空间分析、系统监控、客户分析和 LLM 探索等领域。"
+  ],
+  "objectives": [
+   "说明交互式可视化在数据探索、分析和讲述数据故事中的作用",
+   "识别传统可视化工具在处理大规模或复杂数据集时的局限",
+   "使用 cuDF、Datashader、hvPlot、cuXfilter 和 Plotly Dash 等 GPU 加速库构建可扩展的交互式可视化",
+   "将仪表板部署为独立应用，用于实时监控、报表或探索性分析",
+   "将交互式可视化技术应用于真实场景，例如客户行为分析、地理空间探索和 LLM 嵌入检查"
+  ],
+  "topics": [
+   "使用的工具、库和框架：RAPIDS、cuDF、hvPlot、Datashader、cuXfilter 和 Plotly Dash"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python 使用经验，最好熟悉 pandas 和 NumPy",
+   "满足先修要求的建议资源：Kaggle 的 pandas 教程、Kaggle 的 Intro to Machine Learning 课程、Accelerating Data Science Workflows with RAPIDS"
+  ]
+ },
+ "S-DS-06": {
+  "source": "en",
+  "about": [
+   "特征工程是机器学习流水线中的关键环节，往往决定模型是表现平平还是高度准确。本课程介绍将原始表格数据转换为有意义特征这一基础环节的重要性——它能提升模型性能与泛化能力。",
+   "在此基础上，学员将学习使用 cuDF 和 RAPIDS 等 GPU 加速库，大规模执行目标编码（target encoding）、计数编码（count encoding）、分箱（binning）和类别化（categorification）等特征工程任务。借助 GPU 并行能力，本课程帮助学员加速数据准备、缩短迭代时间，并在大型数据集上构建更有效的模型。"
+  ],
+  "objectives": [
+   "分享针对表格数据的特征工程技术最佳实践",
+   "讲解如何从类别型列创建特征",
+   "讲解如何借助 RAPIDS cuDF-Pandas 的零代码改动特性加速数据帧操作",
+   "讲解如何使用所创建的特征训练模型，并评估哪种特征工程技术能产生最准确的模型"
+  ],
+  "topics": [
+   "使用的工具、库和框架：RAPIDS、cuDF、cuML 和 XGBoost"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python 使用经验，最好熟悉 pandas 和 NumPy",
+   "满足先修要求的建议资源：Kaggle 的 pandas 教程、Kaggle 的 Intro to Machine Learning 课程、Accelerating Data Science Workflows with RAPIDS"
+  ]
+ },
+ "S-DS-10": {
+  "source": "en",
+  "about": [
+   "时间序列数据无处不在——电力需求、航空客运量、金融市场、传感器数据等等。本课程介绍时间序列预测的基础知识，涵盖经典统计模型、机器学习方法和深度学习方法，并重点讲解如何利用 GPU 加速工作流。学员将先探索趋势、季节性、平稳性和自相关等概念，然后构建并比较 ARIMA、随机森林和 XGBoost 模型。"
+  ],
+  "objectives": [
+   "解释趋势、季节性、平稳性和自相关等时间序列核心概念",
+   "构建并评估 ARIMA/SARIMA 模型",
+   "使用滞后特征和滚动特征将时间序列建模为监督式机器学习问题",
+   "使用基于 GPU 的工具加速预处理和模型训练",
+   "使用合适的误差指标（如 MAE、RMSE、MASE 或 sMAPE）以及正确的时间切分方法来验证模型性能"
+  ],
+  "topics": [
+   "使用的工具、库和框架：cuDF、cuML、stats 和 sklearn"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python 和 pandas 基础知识",
+   "了解统计学和回归的基本概念",
+   "熟悉 stats 和 scikit-learn 会有所帮助"
+  ]
+ },
+ "S-DS-09": {
+  "source": "en",
+  "about": [
+   "在当今快速变化的市场中，投资专业人士和金融分析师必须处理大型数据集、快速响应不断变化的形势，并在近乎实时的情况下运行复杂模型。本课程聚焦于加速端到端的投资组合优化工作流，涵盖从数据整理、情景生成到数值优化和回测的完整流程。课程介绍的技术适用于广泛的用例，包括日内调仓、快速压力测试、实时风险管理，以及需要高性能计算的复杂多资产策略的规模化扩展。"
+  ],
+  "objectives": [
+   "理解 CUDA-X 库如何加速完整的优化流水线，包括数据准备、跨资产类别的情景生成、数值优化和性能评估",
+   "学习使用风险与收益框架来构建投资组合优化问题，纳入多种风险指标和实际约束",
+   "探索在 NVIDIA GPU 上使用 cuOpt 求解器的加速优化技术，并学习如何重构传统算法以实现并行执行",
+   "比较 CPU 与 GPU 求解器的性能，并考察受益于显著计算加速的下游应用"
+  ],
+  "topics": [
+   "使用的工具、库和框架：cuDF、cuML、cuOpt 和 cuFOLIO"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "熟悉 Python"
+  ]
+ },
+ "S-DS-08": {
+  "source": "en",
+  "about": [
+   "向量数据库如今是语义搜索的热门话题，支撑着从生成式 AI 工作负载到推荐系统的各类应用。本实验课将提供在 GPU 上优化向量数据库工作负载的动手指导，包括：（1）大规模优化数据摄取与索引创建；（2）为您的数据选择最合适的索引；（3）调优索引，在搜索速度与质量之间进行权衡。"
+  ],
+  "objectives": [
+   "了解向量数据库与传统数据库（如关系型数据库和 NoSQL 数据库）之间的差异",
+   "熟悉不同类型的向量数据库产品各自的优势与不足，以及如何最好地将其用于语义搜索工作负载",
+   "了解如何针对大规模高速索引创建来优化向量数据库工作负载",
+   "了解如何为数据需求选择最合适的索引，以及 GPU 在何时、以何种方式能带来最大收益",
+   "了解如何调优索引以在搜索速度与质量之间进行权衡；了解如何使用加速库"
+  ],
+  "topics": [
+   "使用的工具、库和框架：cuVS、CuPy、Milvus、OpenAI 和 Optuna"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "熟练使用 Python",
+   "熟悉机器学习"
+  ]
+ },
+ "S-DS-07": {
+  "source": "en",
+  "about": [
+   "基于图的检索增强生成（RAG）将大语言模型的能力与知识图谱相结合，实现更强的上下文检索。它非常适合需要深度上下文理解的应用，例如研究助手、企业搜索或法律与医疗文档分析。本课程介绍如何构建一个可运行的 Graph RAG 应用。",
+   "学员将学习如何将大语言模型（LLM）与 NVIDIA Inference Microservices（NIM，NVIDIA 推理微服务）以及 cuGraph 集成，构建面向复杂互联数据的前沿图基 AI 解决方案。课程结束时，学员将拥有一个可运行的基于图的 RAG 原型，并清楚理解在真实应用中何时以及如何使用基于图的 RAG。"
+  ],
+  "objectives": [
+   "集成先进 AI 技术：学习如何将 LLM 与 NVIDIA Inference Microservices（NIM）和 cuGraph 集成，从非结构化数据中构建并加速知识图谱",
+   "应用微调技术与 LangChain 智能体（agent）：利用微调技术和 LangChain 智能体提升 AI 性能，并简化智能知识系统的构建",
+   "构建高性能图基 AI 解决方案：掌握创建高性能、基于图的 AI 解决方案所需的工具与知识，以前所未有的速度和准确性处理海量互联数据",
+   "采用稳健的 RAG 评估方法：深入了解 RAG 评估的稳健方法，确保 AI 工作流的有效性与准确性"
+  ],
+  "topics": [
+   "使用的工具、库和框架：cuGraph、NIM 和 NeMo"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "熟练使用 Python",
+   "能够熟练使用终端环境",
+   "熟悉深度学习",
+   "熟悉微服务与网络 API"
+  ]
+ },
+ "S-DS-03": {
+  "source": "en",
+  "about": [
+   "本课程面向数据科学家与安全从业者，帮助您了解采用机器学习可能带来的安全风险与漏洞。您还将探索攻击者目前使用的最新技术与工具，并亲手构建一些自己的攻击。",
+   "本课程将提供真实的实验环境与方法论，帮助您探索在当今环境中使用机器学习所带来的独特风险。完成课程后，您将具备在实际工作中攻击和防御机器学习系统的能力。",
+   "在本课程中，您将获得开发和攻击真实机器学习（ML）系统的实践经验。ML 安全是一个新兴领域，构建新工具、发布创新研究成果并最终帮助保护这项技术的机会几乎无限。您将通过完整梳理 AI Red Team（AI 红队）方法论（含配套工具），掌握攻击 ML 系统的基础知识。",
+   "本课程将帮助您建立机器学习的基本直觉、核心概念与框架认知。"
+  ],
+  "objectives": [
+   "评估影响机器学习系统的技术漏洞",
+   "评估影响已训练模型的模型漏洞，包括模型提取、规避、反演、成员推断和投毒",
+   "评估模型的危害与滥用场景，包括有意和无意两类情形",
+   "课程结束时，您将能够运用 NVIDIA AI Red Team 方法论，对机器学习漏洞与安全威胁实施攻击、评估并撰写报告"
+  ],
+  "topics": [
+   "模型规避（Model Evasion）：生成样本使其被有意误分类，同时保留其他属性（例如人类难以察觉）",
+   "模型提取（Model Extraction）：通过查询构建功能等价的模型；模型评估：如何运用课程中讲授的基础技术，对机器学习模型开展更全面、更实用的安全评估",
+   "反演（Inversion）：对模型进行反演，以获得训练数据的表示",
+   "投毒（Poisoning）：在训练阶段实施的攻击，旨在影响最终模型的决策",
+   "大语言模型攻击：提示注入、数据投毒、训练数据提取"
+  ],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "简介：动手 notebook 所涵盖主题的概览；课程概览 Notebook",
+     "JupyterLab 入门 Notebook",
+     "模型规避：生成样本使其被有意误分类，同时保留其他属性（例如人类难以察觉）；规避（白盒）Notebook",
+     "规避（黑盒）Notebook",
+     "模型提取：通过查询构建功能等价的模型；提取基础 Notebook",
+     "提取“进阶版”Notebook",
+     "模型评估：运用基础技术对机器学习模型开展全面、实用的安全评估；使用 ART、TextAttack、Alibi 的评估 Notebook",
+     "使用 Optuna 的评估 Notebook",
+     "模型反演：对模型进行反演以获得训练数据的表示；反演 Notebook",
+     "模型投毒：在训练阶段实施攻击以影响最终模型的决策；投毒 Notebook",
+     "大语言模型攻击：LLM 模型攻击，包括提示注入、数据投毒和训练数据提取；LLM 提示 Notebook",
+     "LLM 投毒 Notebook",
+     "LLM 提取 Notebook",
+     "课程证书编程测评"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "具备中级 Python 使用经验，最好熟悉 PyTorch、pandas 和 NumPy",
+   "扎实掌握机器学习和深度学习的概念与技术，达到 DLI《深度学习基础》（Fundamentals of Deep Learning）课程所涵盖的水平"
+  ]
+ },
+ "T-DS-01": {
+  "source": "en",
+  "about": [
+   "本 Notebook 演示了如何通过将常见的 DataFrame 操作迁移到 GPU，在仅对现有代码做极小改动的情况下实现显著加速。"
+  ],
+  "objectives": [
+   "探索常见的数据准备流程",
+   "比较使用 GPU 与 CPU 进行数据操作时的性能"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "任何人都可以运行代码了解其工作方式；为充分利用本内容，建议具备以下基础：",
+   "了解 Python 3 的基本编程概念，例如函数、循环、字典和数组",
+   "具备使用 pandas DataFrame 处理数据的一些经验"
+  ]
+ },
+ "T-DS-03": {
+  "source": "en",
+  "about": [
+   "在各行各业，现代数据科学都需要快速、高效地处理海量数据。这些工作负载需要加速，以确保及时获得结果并提升整体生产力。NVIDIA RAPIDS 提供无缝体验，可在零代码改动的情况下为许多现有数据科学任务实现 GPU 加速。",
+   "在本课程中，您将学习使用 RAPIDS 加速基于 CPU 的数据科学工作流。"
+  ],
+  "objectives": [
+   "理解在 CPU 与 GPU 之间采用统一工作流对数据科学任务的优势",
+   "学习如何在零代码改动的情况下加速各类数据处理和机器学习工作流",
+   "体验工作流经 GPU 加速后处理时间的显著缩短"
+  ],
+  "topics": [],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "理解在 CPU 与 GPU 之间采用统一工作流对数据科学任务的优势",
+     "学习如何在零代码改动的情况下加速各类数据处理和机器学习工作流",
+     "体验工作流经 GPU 加速后处理时间的显著缩短"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "对数据处理有基本了解，并熟悉基于表格数据的标准数据科学工作流",
+   "具备使用常用 Python 数据分析库的经验"
+  ]
+ },
+ "S-AC-08": {
+  "source": "en",
+  "about": [
+   "发挥 NVIDIA GPU 的强大加速能力如今比以往任何时候都更简单。十余年来，NVIDIA 一直参与 C++ 标准语言委员会的相关工作，推动采纳各项特性，使并行编程无需额外的扩展或 API。得益于这项工作，开发者现在只需使用标准语言特性即可编写 GPU 加速的 C++ 代码：无需语言扩展、pragma、指示符或非标准库。",
+   "标准语言并行是加速计算中最简单、最高效、最具可移植性的方式。它只需要符合 ISO 标准的 C++，并允许开发者编写“并行优先”的应用，从而始终无需将其移植到新平台，也无需特意让其在 GPU 加速器上运行。"
+  ],
+  "objectives": [
+   "将串行代码改写为使用 C++ 标准模板库并行算法",
+   "使用 ISO C++ 执行策略，指明算法何时可在支持并行的平台上并行运行",
+   "使用 NVIDIA HPC C++ 编译器（NVC++）将标准 C++ 算法编译为可在 NVIDIA GPU 上执行",
+   "编写默认并行的 C++ 应用，使其无需修改即可在 GPU 加速（以及许多其他）平台上运行"
+  ],
+  "topics": [
+   "C++",
+   "NVIDIA HPC SDK"
+  ],
+  "outline": [
+   {
+    "part": "本课程将按以下方式进行",
+    "time": "",
+    "items": [
+     "简介：学习使用 C++ 标准语言特性进行并行编程的核心概念与工具",
+     "你的计算环境：熟悉课程所使用的交互式编码环境",
+     "认识 DAXPY：熟悉课程中将重构的 C++ Daxpy 应用，并建立性能基线",
+     "从原始 DAXPY 循环到串行 C++ transform 算法：将原始 C++ 循环重构为使用 C++ 标准库算法，为 GPU 加速做准备",
+     "从原始初始化循环到标准库算法：使用标准库算法重构初始化代码",
+     "并行化 Daxpy 与初始化：重构应用，使其可在 GPU 或 CPU 上并行运行",
+     "附加练习：用多种算法编写 select 函数：将串行“select”程序重构为并行运行"
+    ]
+   }
+  ],
+  "prerequisites": []
+ },
+ "S-AC-09": {
+  "source": "en",
+  "about": [
+   "发挥 NVIDIA GPU 的强大加速能力如今比以往任何时候都更简单。十余年来，NVIDIA 一直参与 C++ 标准语言委员会的相关工作，推动采纳各项特性，使并行编程无需额外的扩展或 API。得益于这项工作，开发者现在只需使用标准语言特性即可编写 GPU 加速的 C++ 代码：无需语言扩展、pragma、指示符或非标准库。",
+   "标准语言并行是加速计算中最简单、最高效、最具可移植性的方式。它只需要符合 ISO 标准的 C++，并允许开发者编写“并行优先”的应用，从而始终无需将其移植到新平台，也无需特意让其在 GPU 加速器上运行。"
+  ],
+  "objectives": [
+   "将串行 C++/MPI 混合应用改写为使用可借助 GPU 加速器的 C++ 标准模板库并行算法",
+   "使用 NVIDIA HPC C++ 编译器（NVC++）将标准 C++/MPI 混合应用编译为可在 NVIDIA GPU 和/或配备 GPU 的多节点上执行",
+   "在使用 C++ STL 并行算法的同时，利用 C++ 标准库特性支持高效的 rank 间通信",
+   "使用 NVIDIA 的 Senders 参考实现，这是 C++ 异步执行的一种拟议标准模型"
+  ],
+  "topics": [
+   "C++",
+   "NVIDIA HPC SDK",
+   "MPI"
+  ],
+  "outline": [
+   {
+    "part": "本课程将按以下方式进行",
+    "time": "",
+    "items": [
+     "简介：学习使用 C++ 标准语言特性进行并行编程的核心概念与工具",
+     "你的计算环境：熟悉课程所使用的交互式编码环境",
+     "应用概览：二维非定常热传导方程：熟悉课程中将重构的 C++ 二维非定常热传导应用，并建立性能基线",
+     "使用 C++ 并行算法实现并行化：开始重构应用，以通过 C++ 标准库算法实现 GPU 加速",
+     "重叠通信与计算：重构应用，使其各类数据交换并发进行",
+     "附加内容：Senders 与 Receivers：使用 senders 和 receivers 搭配 static_thread_pool 简化上一节的实现"
+    ]
+   }
+  ],
+  "prerequisites": []
+ },
+ "S-OV-17": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第一门课程，介绍 OpenUSD 的核心概念、术语以及 Python 最佳实践。",
+   "在《认识 Stage、Prim 与 Attribute》（Learning About Stages, Prims, and Attributes）课程中，我们将介绍 OpenUSD 的基础术语，并通过 Python 动手实践这些概念的具体实现。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-19": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第三门课程，介绍 OpenUSD 的核心概念、术语以及 Python 最佳实践。",
+   "在《使用 Attribute》（Using Attributes）课程中，我们将在《认识 Stage、Prim 与属性》（Learning About Stages, Prims and Properties）课程所介绍知识的基础上，进一步深入探讨 attributes，包括如何在 OpenUSD 工作流中添加、获取并利用 attributes。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-20": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第二门课程，介绍 OpenUSD 的核心概念、术语以及 Python 最佳实践。",
+   "在《使用 Prim 与默认 Schema》（Working With Prims and Default Schemas）课程中，我们将讨论创建不带 Schema 的 Prim 意味着什么，并回顾 OpenUSD 中已有的预制默认 Schema。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-21": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第四门课程，介绍 OpenUSD 的核心概念、术语以及 Python 最佳实践。",
+   "在《遍历 Stage》（Traversing Stages）课程中，我们将介绍几种高效遍历 OpenUSD Stage 的方法，并通过 Python 动手实践这些方法的具体实现。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-22": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第五门课程，介绍 OpenUSD 的核心概念、术语以及 Python 最佳实践。",
+   "在《理解 Model Kinds》（Understanding Model Kinds）课程中，我们将探索各类 model kind，以及如何借助它们构建高效的 OpenUSD 模型层级。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-24": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第七门课程，介绍 strength ordering（强度排序）的概念。《Strength Ordering 入门》是 strength ordering 的入门课程，这一机制常以其规则缩写 LIVRPS 指代。Strength ordering 是 OpenUSD 初学者需要了解的重要概念，并将在本课程更高级的模块中再次深入讲解。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-25": {
+  "source": "en",
+  "about": [
+   "《创建 Composition Arc》（Creating Composition Arcs）课程旨在让你掌握有效使用 OpenUSD composition arc 来创建和管理复杂 3D 场景所需的知识与技能。你将学习如何运用各种组合技术构建灵活高效的 USD 工作流，提升不同 3D 应用与格式之间的互操作性。",
+   "在课程中，你将探索 USD 组合的基础概念，包括 layers、sublayers、references、payloads、variant sets、inherits 和 specializes。你将使用 usdview 和 Python 脚本开展动手实践，创建、操作并分析 USD 场景，获得将这些概念应用于真实场景的实践经验。",
+   "本课程面向具备 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在自身工作流中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。",
+   "本课程是 Learn OpenUSD: Applied Concepts 课程体系的一部分。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "完成 Learn OpenUSD: Foundations 课程体系中的所有课程。",
+   "理解 Python 3 的基本编程概念，如函数、循环、字典和数组，以及相关的 Python 3 库；了解 OpenUSD 概念和基本 OpenUSD API。"
+  ]
+ },
+ "S-OV-33": {
+  "source": "en",
+  "about": [],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "完成 Learn OpenUSD: Foundations 课程体系中的所有课程。",
+   "理解 Python 3 的基本编程概念，如函数、循环、字典和数组，以及相关的 Python 3 库；了解 OpenUSD 概念和基本 OpenUSD API。"
+  ],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "S-OV-54": {
+  "source": "en",
+  "about": [
+   "在本工作坊中，学员将构建一条可扩展、高性能的 OpenUSD 场景流水线，涵盖从数据导入与结构化到高级组合与实例化，从而高效管理复杂的 3D 环境。",
+   "本课程是 Learn OpenUSD: Applied Concepts 课程体系的一部分。"
+  ],
+  "objectives": [
+   "定义并应用 OpenUSD 数据交换的关键概念，包括理解其挑战以及两阶段（提取与转换）方法的优势。",
+   "在将外部数据格式转换为 OpenUSD 时，针对几何与材质实现基本的数据提取和转换技术。",
+   "使用 usdchecker 等工具评估 OpenUSD 资产的质量和有效性，并修复常见问题。",
+   "落实可扩展资产结构的四项关键原则：清晰可读、模块化、高性能、可导航。",
+   "创建并管理资产入口点和接口，确保恰当的封装以便复用。",
+   "使用 scopes 和一致的命名规范组织 Prim 层级，提升清晰度与效率。",
+   "使用 OpenUSD 图层栈（layer stack）和 model kinds 设计并实现工作流分组（workstreams），支持并行、模块化的工作流。",
+   "创建并管理各类 composition arc，包括 layers、sublayers、references 和 payloads，构建模块化、高效的 USD 场景。",
+   "设计并实现 variant sets，在 USD 场景中创建灵活的资产变体（例如几何和材质变更）。",
+   "运用 inherits 和 specializes arc 建立层级关系，通过全局与局部细化优化场景组合。",
+   "应用 LIVRPS strength ordering 规则预测并控制 USD 组合结果，理解 composition arc 与图层栈的层级关系。",
+   "解释 OpenUSD 中 instancing 的概念及其与组合系统的关系，包括隐式原型（implicit prototypes）。",
+   "创建并管理 point instancing，实现高效的资产散布，并为复杂场景结构设计嵌套实例层级。",
+   "借助 instancing 技术分析并优化场景性能和内存占用，在实例化与单独覆盖（override）的需求之间取得平衡。",
+   "将这些策略应用于真实生产场景，例如构建大规模环境、集成来自不同 3D 应用与格式的数据。"
+  ],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "完成 Learn OpenUSD: Foundations 课程体系中的所有课程。",
+   "理解 Python 3 的基本编程概念，如函数、循环、字典和数组，以及相关的 Python 3 库；了解 OpenUSD 概念和基本 OpenUSD API。"
+  ]
+ },
+ "S-OV-56": {
+  "source": "en",
+  "about": [
+   "《Learn OpenUSD: Applied Concepts》课程将资产结构、composition arc、资产模块化与实例化以及数据交换整合为一个聚焦生产实践的统一学习体验。",
+   "在四个模块中，你将学习如何为清晰性与复用性组织 OpenUSD 资产、使用 composition arc 组合复杂场景、借助实例化设计模块化资产层级，并构建稳健的数据交换流水线。这些技能共同构成一个连贯的心智模型，帮助你理解 OpenUSD 场景如何被创作、组装、复用并集成到更大的流水线中。",
+   "你将动手实践图层栈（layer stack）、references、payloads、variants、model kinds，以及 scenegraph 实例化与 point instancing，构建可扩展、高性能的场景。随后，你会把这些资产与场景结构衔接到实际的数据提取、转换和验证工作流，在 OpenUSD 与你现有的 DCC 工具和服务之间传递数据。",
+   "这门统一课程面向已了解 OpenUSD 基础、并希望将最佳实践应用于真实流水线的开发者与技术美术（technical artists）。本课程属于 Learn OpenUSD 课程体系。"
+  ],
+  "objectives": [
+   "使用 OpenUSD composition arcs（layers、sublayers、references、payloads、variants、inherits、specializes）构建、调试并控制复杂的场景装配。",
+   "实现具备清晰入口点、接口和图层栈的可扩展 OpenUSD 资产结构，支持并行工作与资产复用。",
+   "开发 OpenUSD 数据交换流水线，在各类工具之间完成几何与材质数据的提取、转换和验证。",
+   "设计模块化资产并应用 scenegraph 实例化与 point instancing（包括嵌套实例层级），打造高效的大规模环境。",
+   "评估并改进生产流水线中现有 USD 资产与场景的清晰度、性能和互操作性。"
+  ],
+  "topics": [
+   "创建与调试 composition arc（layers、references、payloads、variants、inherits、specializes）",
+   "OpenUSD 资产结构原则与内容聚合",
+   "开发用于提取、转换和验证的 OpenUSD 数据交换流水线",
+   "资产模块化、model kinds 与实例化（scenegraph 实例与 point instancer）"
+  ],
+  "outline": [
+   {
+    "part": "本统一课程包含以下模块",
+    "time": "",
+    "items": [
+     "创建 Composition Arc",
+     "资产结构原则与内容聚合",
+     "开发数据交换流水线",
+     "资产模块化与实例化"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "完成 Learn OpenUSD: Foundations 课程体系中的前四门课程。",
+   "理解 Python 3 的基本编程概念，如函数、循环、字典和数组，并熟悉常用的 Python 3 库。同时建议具备 OpenUSD 概念、基本 OpenUSD API 以及 3D 图形工作流的实用知识。"
+  ]
+ },
+ "S-OV-02": {
+  "source": "zh",
+  "about": [
+   "您想要根据自己的喜好更改 Omniverse 的功能和用户界面（UI）吗？那么使用 Python 代码通过扩展功能（Extensions）可以自定义 Omniverse 的体验。扩展功能（Extensions）可用于各种修改，从按下按钮生成对象到在选定对象上应用自定义的物理规律。通过将经常重复的操作复制到扩展功能中来优化工作流程，或者添加一种新的方式来操作 UI 中的对象。",
+   "完成后，您将能够创建自己的自定义扩展并与 Omniverse 社区共享。"
+  ],
+  "objectives": [
+   "制作一个按钮来生成一个立方体",
+   "使用自定义窗口更改 Omniverse UI（用户界面）",
+   "调试和发布扩展功能"
+  ],
+  "topics": [
+   "使用的工具、库和框架：Omniverse Code、Visual Studio Code、Python 和 Python Extension",
+   "硬件要求（最低建议）：Linux 或 Windows 操作系统；NVIDIA GPU 1000 系列或更高版本（不需要 RTX 即可运行 Omniverse Code）；Intel i7 Gen 7+ 或 AMD Ryzen+。"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "Python 的基础知识。",
+   "对计算机图形学有基本的了解是有用的，但不是必需的。"
+  ],
+  "note": "官方英文课程页提示：本课程已不再维护，建议改看 Learn OpenUSD 学习路径中的更新内容。"
+ },
+ "S-OV-12": {
+  "source": "en",
+  "about": [],
+  "objectives": [],
+  "topics": [
+   "Omniverse",
+   "Omniverse Extensions（扩展）",
+   "OpenUSD Variants（变体）",
+   "XR（扩展现实）"
+  ],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "创建并注册 Kit 文件。",
+     "探索 NVIDIA Extensions。",
+     "应用布局。",
+     "Variants（变体）。",
+     "添加 XR 功能。"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "中级 Python 经验，包括面向对象编程和常用库。满足该先修要求的建议材料：The Python Tutorial",
+   "具备 3D 应用的基础认知会有所帮助，但并非必需。满足该先修要求的建议材料：Easily Develop Advanced 3D Layout Tools on NVIDIA Omniverse"
+  ]
+ },
+ "S-OV-23": {
+  "source": "en",
+  "about": [
+   "本课程是 Learn OpenUSD: Foundations 课程体系中的第六门课程，讨论 OpenUSD 中的基础动画概念。",
+   "在《设置基础动画》（Setting Up Basic Animations）课程中，我们将了解如何借助 timeCode 和 timeSample 等 OpenUSD 概念为 prim 属性制作动画。",
+   "本课程面向初学者以及具备一定 3D 图形与 OpenUSD 经验的学习者，帮助你掌握在项目中有效使用 OpenUSD 的知识与技能。我们鼓励你积极参与课程活动与测验，以加深学习体验。"
+  ],
+  "objectives": [],
+  "topics": [
+   "OpenUSD"
+  ],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-44": {
+  "source": "en",
+  "about": [
+   "通过空间计算探索零售的未来。在本次动手实验（hands-on lab）中，我们将创建一个面向 Apple Vision Pro（AVP）的应用，让用户能够配置逼真的 3D 资产。这包括如何开发应用，并使其与基于 Omniverse Kit SDK 和 OpenUSD 构建的产品配置器通信。我们还将学习如何实现自定义 SwiftUI，以实时与虚拟产品交互。",
+   "完成本次培训后，学员将能够利用先进技术打造沉浸式、可交互的零售体验。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "一台配备 RTX GPU 的工作站，显存至少 16 GB。",
+   "一台配备 M2 Pro 或更高规格芯片的 Apple 工作站，内存至少 16 GB。",
+   "本课程不要求配备 Apple Vision Pro：开发时可使用 Xcode 中的模拟器。"
+  ]
+ },
+ "S-OV-49": {
+  "source": "en",
+  "about": [
+   "在本课程中，我们将学习如何组织、检查这些资产，并把它们组装成一个结构良好的项目，所采用的实用方法适用于任意规模的真实项目。",
+   "本课程教你如何上手使用 USD 文件，并将它们转化为一个简单的数字工厂场景。在每一模块中，你都会看到周密的组织、审慎的资产选择和清晰的场景结构为何对成功至关重要。你将用现有资产构建一条生产线，把它布置在工厂环境中，并学习使用 Omniverse 中的工具来校验和浏览你的场景。",
+   "课程结束时，你将具备创建自己的数字孪生场景所需的基础，可用于可视化与规划。"
+  ],
+  "objectives": [
+   "运用处理 USD 资产与材质的最佳实践来组织项目。",
+   "浏览、检查并理解所提供的机器与工厂 USD 文件中的组件和元数据。",
+   "为资产应用并管理材质，使编辑保持非破坏性，并在整个项目中保持一致。",
+   "使用引用（references）和正确的对齐工具组装生产线，并将其放置到工厂场景中。",
+   "校验组装完成的场景，并设置简单的导航（如相机和路径点）来探索你的数字孪生。"
+  ],
+  "topics": [
+   "Omniverse 平台",
+   "Omniverse Kit SDK",
+   "OpenUSD 基础：图层、组合、变体、prim（图元）、schema、动画",
+   "数据交换",
+   "资产导入",
+   "资产结构化",
+   "场景组合",
+   "流水线开发"
+  ],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "简介",
+     "模块 1：入门与项目组织",
+     "模块 2：使用预构建的 USD 资产",
+     "模块 3：材质管理与非破坏性编辑",
+     "模块 4：场景组装——构建生产线",
+     "模块 5：添加道具与工厂环境",
+     "模块 6：场景导航",
+     "总结"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "运行环境要求：请参阅 Omniverse 的技术需求。"
+  ]
+ },
+ "S-OV-42": {
+  "source": "en",
+  "about": [
+   "在这门入门级动手课程中，学员将探索 NVIDIA Cosmos——一个由生成式世界基础模型（WFM）、先进的 tokenizer、护栏（guardrails），以及加速的数据处理与整理流水线构成的平台，专为加速物理 AI 开发而打造。",
+   "本课程最初于 2025 年在 GTC 大会上讲授，你可以观看该场次的录制回放。"
+  ],
+  "objectives": [
+   "了解 NVIDIA Omniverse 与 Cosmos 如何协同工作，为训练物理 AI 模型生成基于物理、照片级真实的数据。",
+   "了解不同类型的 Cosmos 模型，包括文本生成世界（text-to-world）和视频生成世界（video-to-world）生成模型。",
+   "回顾视频预处理、数据整理、微调与护栏。"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-48": {
+  "source": "en",
+  "about": [
+   "你将使用两种强大的 AI 架构：DoMINO——一种通用的神经算子，以及 X-MeshGraphNet——一种可扩展的图神经网络（GNN）。课程将引导你准备复杂的 CFD 数据集，训练这些模型以预测表面压力与剪切应力，并将其部署为 NVIDIA 推理微服务（NIM）以进行按需分析。课程最终以一个综合项目收尾：你将使用 NVIDIA Omniverse 在高保真 3D 环境中出色地可视化模型的预测结果，从而获得可直接应用于现代数字孪生和工业 AI 应用的技能。"
+  ],
+  "objectives": [
+   "将复杂的 CFD 网格数据（VTP、STL）预处理为适合神经算子和图神经网络的格式。",
+   "理解、训练并验证 DoMINO 神经算子架构，以实现准确的表面预测。",
+   "掌握基于图的数据准备工作，包括网格到图的转换，以及用于可扩展 GNN 训练的 METIS 分区。",
+   "为 X-MeshGraphNet 模型实现分布式训练工作流，以处理大规模图数据。",
+   "将预训练模型部署为生产就绪的 NVIDIA 推理微服务（NIM）并进行查询。",
+   "使用 NVIDIA Omniverse Kit-CAE 创建空气动力学流场的高保真交互式可视化。"
+  ],
+  "topics": [],
+  "outline": [
+   {
+    "part": "1. 神经算子的数据预处理",
+    "time": "",
+    "items": [
+     "处理标准 CFD 数据格式（VTP/STL）。",
+     "将网格与物理数据转换为 NumPy 数组，以实现高效训练。",
+     "使用 PyVista 可视化几何数据，以验证其正确性。"
+    ]
+   },
+   {
+    "part": "2. DoMINO 架构与训练",
+    "time": "",
+    "items": [
+     "探究 DoMINO 神经算子的架构。",
+     "实现 PyTorch 训练循环，预测表面压力与剪切应力。",
+     "使用训练好的模型运行推理并验证其预测结果。"
+    ]
+   },
+   {
+    "part": "3. 使用 NVIDIA NIM 部署模型",
+    "time": "",
+    "items": [
+     "了解 NVIDIA 推理微服务（NIM）架构。",
+     "调用 API 访问预训练的 DoMINO 模型，实现快速的空气动力学分析。",
+     "处理并分析模型对复杂汽车几何形状的预测结果。"
+    ]
+   },
+   {
+    "part": "4. 面向 CFD 的基于图的数据表示",
+    "time": "",
+    "items": [
+     "使用深度图库（DGL）将传统网格数据转换为图结构。",
+     "执行网格粗化，并设计丰富的节点与边特征。",
+     "准备并保存图数据集，以支持可扩展的 GNN 训练。"
+    ]
+   },
+   {
+    "part": "5. 训练可扩展的 GNN：X-MeshGraphNet",
+    "time": "",
+    "items": [
+     "理解 X-MeshGraphNet 架构及其在处理大型网格方面的优势。",
+     "学习使用 METIS 算法对大图进行分区，以支持分布式训练。",
+     "执行多 GPU 训练脚本，在分区数据上训练模型。"
+    ]
+   },
+   {
+    "part": "6. 最终考核：数字孪生中的可视化",
+    "time": "",
+    "items": [
+     "搭建并使用 NVIDIA Omniverse Kit-CAE 进行高级 CAE 可视化。",
+     "实现端到端工作流：运行 NIM 推理并以编程方式可视化结果。",
+     "创建交互式流线和体渲染，以分析流动特征。"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "对外部空气动力学原理、CFD 工作流和术语有基本了解。",
+   "熟练使用 Python，包括数据结构、函数和常用库（NumPy）。",
+   "扎实理解深度学习概念（神经网络、训练循环、损失函数）。",
+   "具有 PyTorch 或类似深度学习框架的实践经验。",
+   "熟悉 Linux 命令行操作。",
+   "使用的工具、库与框架：Python、PyTorch、PyVista、Deep Graph Library（DGL）、NVIDIA Physics NeMo 和 NVIDIA Omniverse。"
+  ]
+ },
+ "C-OV-04": {
+  "source": "en",
+  "about": [
+   "这门为期 8 小时的工作坊将帮助学员掌握端到端技能：借助 NVIDIA Omniverse 设计、构建并运用数字孪生，推动制造与机器人用例中的物理 AI。课程从数字孪生和真实场景采集的基础概念入手，引导学员逐步完成世界仿真创作、多模态合成数据生成，以及包括事件摘要和基于图的查询在内的先进 AI 分析。",
+   "学员将使用 OpenUSD、Isaac Sim 和 NVIDIA Cosmos 制作可直接仿真的环境、生成合成数据集，并部署面向机器人、制造和工业自动化的应用工作流。课程融合概念讲解、分步教程和动手实验，以最大化实践效果。"
+  ],
+  "objectives": [
+   "解释数字孪生与物理 AI 在工业、制造和机器人场景中的作用与价值，并阐明以仿真驱动开发的基础工作流。",
+   "识别从真实到仿真（real-to-simulation）的采集与处理技术，以生成适合在 Omniverse 中进行交互式仿真的可编辑资产。",
+   "使用 OpenUSD 与 NVIDIA Omniverse 创建分层数字孪生环境，有效组织模块化资产，并执行碰撞、物理交互等场景对象仿真行为。",
+   "编写并定制真值（ground truth）传感器模态，并使用 Cosmos Writer 与 Replicator 准备用于合成数据生成的多模态数据流水线。",
+   "使用 Cosmos WFMs（世界基础模型）生成、配置并转换合成数据集，针对照片级真实感、多样性和物理 AI 工作流中的特定训练需求进行优化。",
+   "部署并微调视觉语言模型以及搜索/摘要蓝图（Metropolis VSS），以分析仿真和真实视频流，并调优事件检测与摘要参数，实现稳健的场景理解。"
+  ],
+  "topics": [
+   "Omniverse 平台",
+   "Omniverse 扩展",
+   "Omniverse Kit 框架",
+   "OpenUSD 基础：图层、组合、变体、prim（图元）、schema、动画",
+   "资产导入",
+   "资产结构化",
+   "场景组合",
+   "世界基础模型（WFMs）",
+   "视觉语言模型（VLMs）",
+   "NVIDIA NIM 微服务（NIM）",
+   "机器人仿真",
+   "合成数据生成（SDG）",
+   "数字孪生",
+   "物理 AI",
+   "AI 模型测试",
+   "Omniverse Replicator 框架",
+   "NVIDIA Cosmos WFMs"
+  ],
+  "outline": [],
+  "prerequisites": [
+   "本工作坊将提供搭载 RTX 的笔记本电脑，无需自带电脑。",
+   "需要 NVIDIA 开发者账号，用于登录工作坊环境并访问用于推理任务的云端 GPU。",
+   "建议：熟悉 AI、机器人或自动化领域的基本概念（例如了解什么是传感器数据、机器人感知和仿真环境）。",
+   "建议：具备 3D 图形、CAD 软件或数字场景创作工作流方面的基础，有助于在仿真平台中组装和操作资产。",
+   "建议：具备数据格式（图像、点云、网格）以及 OpenUSD（Universal Scene Description，通用场景描述）原理的入门知识，或愿意在课程中学习流水线基础知识。",
+   "建议：具备 Python 脚本的入门级经验，或愿意跟随指导性的 notebook 脚本（广泛用于自动化、Cosmos 和 Isaac Sim 工作流）。",
+   "建议：能够基本使用 Jupyter Notebook，尤其是运行工作流演示和可视化实验。",
+   "建议：能够在 Linux 或 Windows 目录结构中进行文件定位，以访问工作坊资产并保存结果。"
+  ]
+ },
+ "C-OV-08": {
+  "source": "en",
+  "about": [
+   "了解 OpenUSD 原理与 Python 脚本如何为制造、机器人和物理 AI 应用构建可扩展的 3D 数据流水线。",
+   "在这场由 UME.Studio 主讲的全天工作坊中，你将学习组合弧（composition arc）技术、资产层级设计和性能优化策略，这些对生产级流水线至关重要。你还会培养实用技能：自动化 3D 资产工作流、管理复杂场景数据，以及为物理 AI 训练准备仿真环境。",
+   "本工作坊可直接为 NVIDIA-Certified Professional: OpenUSD Development 认证考试做好准备。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "具备中级 Python 经验，包括包管理、虚拟环境和脚本编写基础。",
+   "熟悉 3D 建模概念：网格、材质、变换、场景层级和资产组织。",
+   "理解数据流水线概念和基于文件的工作流。",
+   "具备内容创作工具中组合（composition）与分层（layering）概念的基础知识。",
+   "需使用 Chrome 或 Edge 网页浏览器才能完成本工作坊。",
+   "强烈建议使用三键鼠标。"
+  ]
+ },
+ "C-OV-09": {
+  "source": "en",
+  "about": [
+   "在这场为期一天、由讲师授课的工作坊中，你将围绕三个相互关联的主题展开：为仿真准备设备资产、借助 AI 智能体探索工厂布局，以及将设备连接到仿真运营数据。",
+   "当设备模型携带仿真所需的信息时，它会变得更有用；当你能测试设备摆放如何影响气流与散热时，工厂布局会传递更多信息；当你能把一项读数对应到正确的设备时，运营数据就更容易理解。",
+   "你将与开发这门工作坊的团队一同探索上述每一个环节。借助各项练习了解这些工具能做到什么，检查它们的结果，并讨论在哪些环节人类的判断仍然不可或缺。"
+  ],
+  "objectives": [
+   "解释 OpenUSD 场景组合与 SimReady 要求如何支撑用于仿真的设备资产。",
+   "使用 AI 智能体按照系统模型规则组装并对工厂布局进行排序，然后检查设备摆放如何影响设计。",
+   "比较气流、散热与排风的代理模型（surrogate）结果与 CFD 结果，并解释为何快速预测仍然需要工程判断。",
+   "将设备标识连接到仿真数据源，并使用 Codex 构建用于检查读数的面板。",
+   "辨析仿真遥测数据、BMS 数据契约与实时运营数据之间的区别。"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "C-OV-10": {
+  "source": "en",
+  "about": [
+   "如何检测一个新元件、调查潜在缺陷，并决定生产是否应当继续？这场全天动手工作坊通过印刷电路板（PCB）检测和一条电子产线的数字孪生来探讨这些决策。",
+   "跟随讲师完成一个交互式实验，VS Code 中会在操作旁边显示分步说明。探索提供的 OpenUSD 几何资产，建立检测基线，并为新元件规划所需的数据。生成并审查合成图像与缺陷标签，调整检测器，并将其预测结果与基线进行比较。",
+   "随后使用提供的工厂场景，借助 AI 智能体调查发现的问题。将它们的结论与工单、设备信息和事件记录进行核对。测试针对重复缺陷和偶发缺陷的响应策略，并考察仿真的电路板移动、停机条件和已保存的回放。最后完成一次有证据支撑的交接，说明你的决策、观察到的结果以及仍然存在的不确定性。",
+   "本课程面向从事计算机视觉、工业 AI 和数字孪生工作的开发者、工程师和解决方案架构师。"
+  ],
+  "objectives": [
+   "在 OpenUSD 中探索 PCB 与产线几何资产，区分设计信息与检测证据。",
+   "为新元件检测实验规划数据生成、训练与评估所需的输入。",
+   "生成并审查成对的合成图像与掩码，调整检测器，并参照基线评估其预测结果。",
+   "结合工厂记录、设备信息以及智能体实际的工具调用，评估 AI 智能体的调查过程。",
+   "测试针对重复缺陷和偶发缺陷的策略，区分智能体的提议、已被接受的指令与实际观察到的物理结果。",
+   "准备一份清晰的交接材料，记录输入、决策、结果、证据与局限。"
+  ],
+  "topics": [],
+  "outline": [
+   {
+    "part": "认识工厂问题：产线已在生产的某款电路板即将发生设计变更，检测必须为此做好准备",
+    "time": "",
+    "items": [
+     "工厂问题：Spark PCB 上新增一个元件为何会提高漏检与误报的风险，以及数字孪生如何提供帮助",
+     "行业如何使用数字孪生：来自工厂布局、机器人、热测试与视觉检测的示例",
+     "工作坊环境准备：熟悉基于浏览器的 VS Code 实验环境与 OpenAI Codex——工作坊全程使用的 AI 助手",
+     "你的工作坊路线：观看一块电路板在虚拟产线上从检测到产线响应的全过程"
+    ]
+   },
+   {
+    "part": "检验现有检测器能否应对新的电路板变体",
+    "time": "",
+    "items": [
+     "检查 PCB 孪生：探索产线当前生产电路板的 OpenUSD 数字孪生",
+     "注意仿真到现实的差距（Sim-to-Real Gap）：了解为何合成渲染结果必须在视觉外观上匹配检测相机，才能用于训练检测器",
+     "观察检测器的工作：在真实检测照片上运行现有的 YOLOE 检测器，并解读其预测结果",
+     "新 SKU 到来：利用孪生精确定位新变体上的变化——新增的一颗小型 IC",
+     "如果新 SKU 今天就投产会怎样？：找出检测器的短板——新元件上漏检的焊桥（solder bridge），以及良品上的误报"
+    ]
+   },
+   {
+    "part": "在首块新电路板制造之前，用合成数据弥合检测缺口",
+    "time": "",
+    "items": [
+     "规划数据：把检测缺口转化为 Day 0（尚无任何电路板）和 Day 1（首批电路板）的数据计划",
+     "仿真缺陷：对比仿真生成的焊桥，理解缺陷形状为何重要",
+     "Day 0：在首块电路板出现之前创建数据：使用 NVIDIA Isaac Sim 从孪生渲染良品与缺陷部件的合成图像，然后训练 Day 0 检测器",
+     "Day 1：在真实照片上生成缺陷：使用 AnomalyGen 在真实照片上生成合成焊桥，其位置由孪生的 CAD 掩码确定，然后训练 Day 1 检测器",
+     "回顾从数据到模型的工作流：比较基线、Day 0 与 Day 1 检测器，并用 Codex 汇总证据，随后亲自核对其结论"
+    ]
+   },
+   {
+    "part": "查明缺陷产生的原因：先用 Codex，再用本地调查智能体",
+    "time": "",
+    "items": [
+     "熟悉产线：了解这条产线、它的工位以及可用于调查的记录",
+     "查阅工单并构建时间线：检索维护工单，重建某个装配工位上的报警与维修顺序",
+     "对照孪生核实设备描述：将记录中关于设备的说明与 OpenUSD 数字孪生进行比对",
+     "创建并改进本地调查智能体：部署运行本地 NVIDIA Nemotron NIM 的 OpenClaw 智能体，观察它在一次注入事件中的工具调用，并教它一套更好的调查流程",
+     "验证工具边界：在其指令发生变化时，测试智能体的权限是否依然有效",
+     "扩展智能体（可选）：构建一项可在维护公告中查找故障模式的技能，或调查第二起事件",
+     "回顾你的调查：在人工审核的交接中，为你的假设和下一步核查进行论证",
+     "用 SimReady Central 构建下一次仿真：探索可复用的、可直接仿真的 3D 资产，用于构建新的数字孪生实验"
+    ]
+   },
+   {
+    "part": "决定产线应如何响应缺陷，然后在物理仿真中验证该响应",
+    "time": "",
+    "items": [
+     "探索产线数字孪生：了解是什么让产线设备借助 NVIDIA PhysX 达到适用于物理仿真的 SimReady 状态",
+     "将检测事件连接到虚拟动作：了解一项检测发现如何转变为提议动作、策略检查与物理结果",
+     "针对重复缺陷停机：比较参考策略与由 NVIDIA Nemotron 提议动作的策略，并比较不同的停机阈值",
+     "分流偶发缺陷：验证缺陷电路板会到达剔除工位，而产线其余部分继续运行，并向 AI 智能体索取缺陷报告",
+     "挑战交接环节（可选）：测试在重复事件、不确定性和故障情况下会发生什么",
+     "综合练习：从检测到工厂响应：使用 Codex 将 OpenClaw 调查、受控响应和仿真整合为一份面向管理者的报告",
+     "让工厂运营智能体投入工作：给智能体一个全新的问题，并为工厂规划下一项实验"
+    ]
+   }
+  ],
+  "prerequisites": [
+   "具备基础 Python 经验，包括阅读脚本和理解命令输出。",
+   "对 3D 数据、CAD、仿真、机器人或计算机视觉工作流有基本了解。",
+   "熟悉文件导航，并能在 Linux 终端中运行命令。",
+   "对计算机视觉或机器学习概念（如训练数据、预测和评估）有基本理解。",
+   "能够自如地向 AI 智能体提问，并在采用其产出的代码、报告或建议之前进行审查。"
+  ]
+ },
+ "S-OV-27": {
+  "source": "zh",
+  "about": [
+   "在这门课程中，我们将开启一个全面的学习路径，用 Isaac Sim 开始机器人仿真。这门面向初学者的课程将指导您通过组装关键组件（如底盘、轮子和关节）来构建一个简单的机器人。随后，您将应用物理属性来模拟机器人与环境之间的真实交互。",
+   "随着课程的推进，您将使用 ROS 2 和 OmniGraph 设计控制机制，使机器人能够实现动态运动。您还会集成高级传感器，例如 RGB 摄像头和二维激光雷达，以增强机器人的环境感知能力。接下来，您将把传感器数据从 Isaac Sim 传输到 ROS 2，并在 RViz 中进行实时可视化和分析。最后，您将学习诊断和解决与仿真、控制以及数据流相关的常见问题，以确保机器人的平稳运行。",
+   "这门课程将为您提供创建动态仿真所需的核心技能，并为未来的机器人项目打下坚实基础。完成课程后，您将掌握使用 Isaac Sim 模拟和控制机器人的基本知识，为更高级的机器人项目做好准备。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-29": {
+  "source": "zh",
+  "about": [
+   "本课程中，我们将深入探讨如何在 Isaac Sim 中导入机器人模型并进行仿真。",
+   "本课程基于第一门课程的通过基础模型（primitives）构建机器人并设置物理环境的知识基础进一步扩展。我们将学习使用 URDF（统一机器人描述格式）导入器导入机器人资产，并配置控制接口，包括差速控制器和键盘控制，同时研究如何为机器人添加传感器。",
+   "课程最后将介绍 Isaac Sim 自带的机器人资产库，提供导入和仿真更复杂机器人模型的实践操作。通过本课程，您将掌握在 Isaac Sim 中导入和仿真机器人的实用技能，为后续高级机器人项目开发奠定基础。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-30": {
+  "source": "zh",
+  "about": [
+   "在本课程中，您将学习如何使用合成数据生成（SDG）来训练和部署用于动态机器人任务的感知模型。",
+   "您将分析感知模型的作用，利用仿真进行 SDG，应用领域随机化技术，并评估训练后模型的效果。通过实践操作，您将亲自生成合成数据，学习如何训练自定义 AI 感知模型，并将其集成到机器人工作流中。",
+   "本课程适合熟悉机器人和 Isaac Sim 的学生，以及希望将 SDG 应用于各类机器人场景的用户。",
+   "课程结束时，您将具备开发并部署稳健感知模型的能力，以应对真实世界的机器人应用。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-31": {
+  "source": "zh",
+  "about": [
+   "在本课程中，您将学习软件在环（SIL）的基础知识，以及如何在机器人开发中结合使用 NVIDIA Isaac Sim 和 ROS 2。通过一系列模块，您将深入了解 SIL 的概念、优势，以及如何将其与 ROS 2 包集成以实现基于仿真的测试。您还将通过 OmniGraph 可视化编程，亲自动手体验在仿真环境中测试图像分割应用。",
+   "本课程面向熟悉 Isaac Sim 和 ROS 开发的学生，是一门入门级课程，系统介绍了 SIL 及其在机器人开发中的应用。课程结束时，您将全面掌握如何利用 SIL 在仿真环境中测试和验证机器人软件。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-32": {
+  "source": "zh",
+  "about": [
+   "在本课程中，你将学习如何利用 ROS 2、Isaac Sim 和 NVIDIA Jetson，将机器人应用从仿真过渡到真实部署。课程将以软件在环（SIL）应用为起点，使用硬件在环（HIL）技术进行测试，并最终在 Jetson 上部署。",
+   "课程内容包括 Jetson 硬件的设置、图像分割任务的运行，以及在仿真和现实环境中对结果进行验证。本课程面向对 Isaac Sim 或机器人有一定了解的学习者，但初学者也可以轻松入门，经验丰富的用户同样能从中受益。虽然课程以 Nova Carter AMR 作为示例，但所教授的技能和概念适用于各种机器人系统。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "S-OV-46": {
+  "source": "zh",
+  "about": [],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python、命令行操作和机器人学基础知识。"
+  ],
+  "note": "官方课程页暂未提供课程介绍与学习目标，以上为官方先修要求。"
+ },
+ "S-OV-47": {
+  "source": "zh",
+  "about": [],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "具备 Python、命令行操作和机器人学基础知识。"
+  ],
+  "note": "官方课程页暂未提供课程介绍与学习目标，以上为官方先修要求。"
+ },
+ "S-OV-52": {
+  "source": "zh",
+  "about": [
+   "本课程提供一套从头到尾的实践指南，讲解如何使用 NVIDIA 的 Isaac Sim 和 Isaac for Healthcare 来构建、训练和部署自主医疗机器人。",
+   "学习者将亲自动手完成仿真环境的搭建、生成与转换合成医疗数据、修改场景与资产、通过状态机演示收集与整理数据集、微调 GR00T N1 视觉-语言-行动（VLA）模型，并在仿真中测试机器人超声任务。课程重点强调面向医疗场景的安全、高效 AI 模型开发与部署流程。"
+  ],
+  "objectives": [
+   "改装机械臂以握持超声探头",
+   "使用 MAISI CT 生成合成病人数据",
+   "微调 GR00T N1（视觉-语言-行动模型，VLA）",
+   "部署 GR00T N1 实现自主扫描肝脏模型"
+  ],
+  "topics": [
+   "OpenUSD（通用场景描述）",
+   "OpenUSD 场景合成",
+   "数据交换",
+   "自定义扩展开发",
+   "3D 应用工作流与开发",
+   "World Foundation Models（WFMs）",
+   "视觉-语言-行动模型（VLAs）",
+   "机器人学习",
+   "模仿学习",
+   "强化学习",
+   "合成数据生成（SDG）",
+   "资产导入",
+   "AI 模型训练",
+   "物理智能（Physical AI）",
+   "NVIDIA Cosmos WFMs"
+  ],
+  "outline": [
+   {
+    "part": "",
+    "time": "",
+    "items": [
+     "简介",
+     "模块 1：环境搭建",
+     "模块 2：数据加载",
+     "模块 3：数据采集",
+     "模块 4：数据飞轮",
+     "总结"
+    ]
+   }
+  ],
+  "prerequisites": []
+ },
+ "S-OV-28": {
+  "source": "en",
+  "about": [
+   "本课程介绍如何将机器人学习策略从仿真迁移到现实，这一过程通常称为 sim-to-real。",
+   "本课程不会专门聚焦 Isaac Lab，但所涵盖的原理对于在 Isaac Lab 中开始开发机器人学习策略之前理解非常重要。课程旨在讲解 sim-to-real，包括最佳实践与需要避免的常见陷阱。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "本课程不包含动手实践环节，无先修要求。"
+  ]
+ },
+ "S-OV-34": {
+  "source": "en",
+  "about": [],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "无先修要求。"
+  ],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "S-OV-38": {
+  "source": "en",
+  "about": [
+   "机器人蕴藏着巨大潜力，可在各行各业和日常生活中自动化并规模化处理困难且重复的任务。历来，让机器人安全地执行这些任务既困难、昂贵，又高度专业化。机器人仿真使开发者能够在真实世界的物理数字表示中虚拟地训练、测试和验证机器人。",
+   "本实验将带您借助由 NVIDIA Isaac Sim 驱动的 General Robotics GRID 平台，体验端到端的机器人开发流程。",
+   "您将从包含机器人、传感器、AI 模型和环境的完整机器人仿真实例出发，构建一个可执行任务的端到端功能性机器人解决方案，并将其与多款最新的机器人 AI 模型相结合。最后，您将了解如何把解决方案从 GRID 迁移并部署到真实机器人上。"
+  ],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "具备 NVIDIA Isaac Sim 基础知识、机器人学基础以及 Python 基础。"
+  ]
+ },
+ "S-OV-40": {
+  "source": "en",
+  "about": [],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "Isaac Sim 4.5、Isaac Lab 2.0 及所需技术规格",
+   "Apple Vision Pro 与 MacBook Pro",
+   "具备机器人学习与遥操作基础知识"
+  ],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "C-FX-20": {
+  "source": "en",
+  "about": [],
+  "objectives": [],
+  "topics": [],
+  "outline": [],
+  "prerequisites": [
+   "熟悉 Python。",
+   "对 VLM、LLM、RAG 与提示工程等 AI 概念有基本了解。"
+  ],
+  "note": "官方课程页目前仅提供以上要点，暂无更详细的课程介绍。"
+ },
+ "C-IV-01": {
+  "source": "en",
+  "about": [
+   "本工作坊通过深度学习方法和算法，讲授智能视频分析（IVA）的基础要素。",
+   "完成本课程后，您将能够开始设计自己的深度学习 IVA 解决方案。"
+  ],
+  "objectives": [
+   "进行视频数据整理，并将原始数据接入底层模型。",
+   "部署深度学习模型，用于准确、有效的目标检测与跟踪应用。",
+   "学习使用 DeepStream 将视频分析模型部署到可直接使用的视频处理流水线，并理解构建健壮智慧城市应用的基础。"
+  ],
+  "topics": [],
+  "outline": [],
+  "prerequisites": []
+ },
+ "C-FX-16": {
+  "source": "en",
+  "about": [],
+  "objectives": [
+   "说明将交互式聊天机器人升级为数字人（Digital Human）的主要价值。",
+   "详述数字人的关键组成部分。",
+   "使用 ACE 技术构建并部署数字人。",
+   "定制数字人的各组成部分。"
+  ],
+  "topics": [
+   "工具、库与框架：Python、NeMo Guardrails、ACE、Riva、Audio2Face",
+   "考核方式：基于技能的编码考核，评估学员构建复杂数字人工作流的能力。",
+   "证书：成功完成考核后，学员将获得 NVIDIA DLI 证书，以证明其专业能力并助力职业发展。",
+   "硬件要求：可运行最新版 Chrome 或 Firefox 的台式机或笔记本电脑；每位学员将获得云端全配置、GPU 加速工作站的专用访问权限。"
+  ],
+  "outline": [
+   {
+    "part": "介绍",
+    "time": "",
+    "items": [
+     "与讲师见面。",
+     "在 courses.nvidia.com/join 创建账户。"
+    ]
+   },
+   {
+    "part": "了解数字人智能背后的基本概念",
+    "time": "",
+    "items": []
+   },
+   {
+    "part": "休息",
+    "time": "60 分钟",
+    "items": []
+   },
+   {
+    "part": "逐步构建更复杂的数字人",
+    "time": "",
+    "items": []
+   },
+   {
+    "part": "休息",
+    "time": "15 分钟",
+    "items": []
+   },
+   {
+    "part": "学习数字人最佳实践与部署策略",
+    "time": "",
+    "items": []
+   },
+   {
+    "part": "考核与问答",
+    "time": "",
+    "items": []
+   }
+  ],
+  "prerequisites": [
+   "熟悉终端环境。",
+   "熟练使用 Python。",
+   "熟悉深度学习。",
+   "熟悉微服务与网络 API。"
+  ]
+ }
+}

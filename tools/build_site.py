@@ -4,6 +4,8 @@ import json, os, re, html, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'courses.json')
 EXTRA = os.path.join(ROOT, 'data', 'extra_courses.json')
+EXTRA_DETAILS = os.path.join(ROOT, 'data', 'extra_details.json')
+EXTRA_META = os.path.join(ROOT, 'tools', 'extra_meta.json')
 ASSETS = 'assets'
 
 SOURCE_LABEL = {
@@ -31,6 +33,24 @@ def load():
 def load_extra():
     with open(EXTRA, encoding='utf-8') as f:
         return json.load(f)
+
+
+def load_extra_details():
+    with open(EXTRA_DETAILS, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def load_extra_meta():
+    with open(EXTRA_META, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def extra_meta_map(meta):
+    out = {}
+    for items in meta['types'].values():
+        for it in items:
+            out[it['code']] = it
+    return out
 
 
 def build_order(data):
@@ -155,16 +175,30 @@ def section_head(id_, title, desc='', mono=''):
             % (id_, title, d, m))
 
 
-def extra_url(c):
-    cid = 'course-v1:DLI+%s+%s' % (c['codes'][0], c['version'])
+def extra_slug(c):
+    return c['codes'][0].lower()
+
+
+def extra_course_url(c):
+    return 'courses/%s.html' % extra_slug(c)
+
+
+def extra_official_url(code, version, zh=False):
+    cid = 'course-v1:DLI+%s+%s' % (code, version)
+    if zh:
+        cid += '-ZH'
     return 'https://learn.nvidia.com/courses/course-detail?course_id=' + urllib.parse.quote(cid, safe='')
+
+
+def extra_url(c):
+    return extra_official_url(c['codes'][0], c['version'])
 
 
 def extra_card(c):
     label, cls = ('官方中文', 'zh') if c['lang'] == 'zh' else ('英文摘译', 'en')
     end = '<span class="xend">至 %s</span>' % esc(c['end']) if c.get('end') else ''
     return (
-        '<a class="xcard" href="%s" target="_blank" rel="noopener" data-xtype="%s">'
+        '<a class="xcard" href="%s" data-xtype="%s">'
         '<div class="xcard-top"><span class="xcard-code">%s</span>'
         '<span class="xcard-badge %s">%s</span></div>'
         '<div class="xcard-title">%s</div>'
@@ -172,7 +206,7 @@ def extra_card(c):
         '<p class="xcard-desc">%s</p>'
         '<div class="xcard-meta"><span>%s</span><span>%s</span>%s</div>'
         '</a>'
-    ) % (esc(extra_url(c)), esc(c['type']), esc(' / '.join(c['codes'])), cls, label,
+    ) % (esc(extra_course_url(c)), esc(c['type']), esc(' / '.join(c['codes'])), cls, label,
          esc(c['title_zh']), esc(c['title_en']), esc(c['summary']),
          esc(c['hours']), esc(c['format']), end)
 
@@ -207,13 +241,14 @@ def extra_section(extras):
     explain = (
         '<div class="xnote"><p><b>收录口径：</b>%s</p>'
         '<p>卡片标注「官方中文」表示官方提供简体中文课程页，其余按官方英文页摘译；'
-        '同题多编号的课程合并为一张卡片并列出全部编号。课程页可能设置访问截止日期，以卡片上的日期徽标为准；'
-        '费用与报名信息请以官方页面为准。</p></div>'
+        '同题多编号的课程合并为一张卡片并列出全部编号。点击卡片可打开站内中文详情页；'
+        '课程页可能设置访问截止日期，以卡片上的日期徽标为准；费用与报名信息请以官方页面为准。</p></div>'
     ) % esc(extras['intro'])
 
     body = (
         section_head('extra', '目录外课程',
-                     '未列入 DLI 官方目录、不进站内搜索索引、仅直链可达的 %d 门课程，按类型分组浏览。' % total,
+                     '未列入 DLI 官方目录、不进站内搜索索引、仅直链可达的 %d 门课程，按类型分组浏览；'
+                     '每门课程均可打开站内中文详情页。' % total,
                      'BEYOND THE CATALOG')
         + explain
         + '<div class="xtabs">%s</div>' % tabs_html
@@ -433,6 +468,189 @@ def version_html(c):
             '<tbody>%s</tbody></table></div>' % ''.join(rows))
 
 
+def text_list_html(items):
+    parts, buf = [], []
+
+    def flush():
+        if buf:
+            parts.append('<ul>%s</ul>' % ''.join('<li>%s</li>' % esc(x) for x in buf))
+            del buf[:]
+
+    for it in items:
+        if it.endswith('：'):
+            flush()
+            parts.append('<p>%s</p>' % esc(it))
+        else:
+            buf.append(it)
+    flush()
+    return ''.join(parts)
+
+
+def section_text_html(items):
+    if not items:
+        return ''
+    if len(items) == 1 and not items[0].endswith('：'):
+        return '<p>%s</p>' % esc(items[0])
+    return text_list_html(items)
+
+
+def extra_versions_html(c, meta_by_code):
+    rows = []
+    for code in c['codes']:
+        m = meta_by_code.get(code) or {}
+        ver = m.get('ver') or c['version']
+        fmt = '讲师工作坊' if code.startswith('C-') else '在线自主'
+        hours = m.get('duration') or c['hours']
+        has_zh = bool(m.get('zh_title'))
+        lang = '简中 / EN' if has_zh else 'EN'
+        end = (m.get('end') or c.get('end') or '')[:10] or '—'
+        title = m.get('zh_title') or m.get('title_en') or c['title_en']
+        links = []
+        if has_zh:
+            links.append(('简中', extra_official_url(code, ver, True)))
+        links.append(('EN', extra_official_url(code, ver, False)))
+        link_html = ''.join('<a class="v-link" href="%s" target="_blank" rel="noopener">%s ↗</a>'
+                            % (esc(u), label) for label, u in links)
+        rows.append(
+            '<tr><td class="v-code">%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
+            '<td>%s</td><td><div class="v-links">%s</div></td></tr>'
+            % (esc(code), esc(fmt), esc(hours), esc(lang), esc(end), esc(title), link_html))
+    return ('<div class="table-scroll"><table class="version-table"><thead><tr><th>编号</th><th>形式</th>'
+            '<th>时长</th><th>语言</th><th>访问截止</th><th>版本标题</th><th>官方页面</th></tr></thead>'
+            '<tbody>%s</tbody></table></div>' % ''.join(rows))
+
+
+def extra_official_links_html(c, meta_by_code):
+    multi = len(c['codes']) > 1
+    seen, parts = set(), []
+    for code in c['codes']:
+        m = meta_by_code.get(code) or {}
+        ver = m.get('ver') or c['version']
+        suffix = (' · ' + code) if multi else ''
+        links = []
+        if m.get('zh_title'):
+            links.append(('简中', extra_official_url(code, ver, True)))
+        links.append(('EN', extra_official_url(code, ver, False)))
+        for label, url in links:
+            if url in seen:
+                continue
+            seen.add(url)
+            name = '官方页 · ' + label + suffix
+            parts.append('<a class="official-btn" href="%s" target="_blank" rel="noopener">%s ↗</a>'
+                         % (esc(url), esc(name)))
+    return ('<div class="official-row"><span class="official-label">NVIDIA 官方课程页</span>%s</div>'
+            % ''.join(parts))
+
+
+def build_extra_detail(c, detail, extras, meta_by_code, prev_c, next_c):
+    tinfo = next(t for t in extras['types'] if t['id'] == c['type'])
+    source = detail.get('source') or ('zh' if c['lang'] == 'zh' else 'en')
+    label, label_cls = ('官方中文', 'zh') if source == 'zh' else ('英文摘译', 'paid')
+
+    meta = [
+        ('课程编号', ' / '.join(c['codes']),
+         ' / '.join('%s %s' % (code, (meta_by_code.get(code) or {}).get('ver') or c['version'])
+                    for code in c['codes'])),
+        ('类型', tinfo['name'], '目录外课程'),
+        ('形式', c['format'], ''),
+        ('时长', c['hours'], ''),
+        ('语言', '简中 / EN' if c['lang'] == 'zh' else 'EN', ''),
+        ('访问截止', c.get('end') or '未标注', ''),
+        ('收录状态', '仅直链可达', '未列入官方目录'),
+        ('内容来源', label, ''),
+    ]
+    meta_html = ''.join(
+        '<div class="meta-item"><dt>%s</dt><dd>%s%s</dd></div>'
+        % (esc(k), esc(str(v)), ('<span class="sub">%s</span>' % esc(sub)) if sub else '')
+        for k, v, sub in meta)
+
+    sections, toc = [], []
+    if detail.get('note'):
+        sections.append('<p class="placeholder">%s</p>' % esc(detail['note']))
+    if detail['about']:
+        toc.append(('about', '课程介绍'))
+        sections.append('<section class="section" id="about"><h2>课程介绍</h2>%s</section>'
+                        % ''.join('<p>%s</p>' % esc(x) for x in detail['about']))
+    if detail['objectives']:
+        toc.append(('objectives', '学习目标'))
+        sections.append('<section class="section" id="objectives"><h2>学习目标</h2>%s</section>'
+                        % section_text_html(detail['objectives']))
+    if detail['topics']:
+        toc.append(('topics', '课程主题'))
+        sections.append('<section class="section" id="topics"><h2>课程主题</h2>%s</section>'
+                        % section_text_html(detail['topics']))
+    if detail['outline']:
+        toc.append(('outline', '课程大纲'))
+        sections.append('<section class="section" id="outline"><h2>课程大纲</h2>%s</section>'
+                        % outline_html(detail['outline']))
+    if detail['prerequisites']:
+        toc.append(('prerequisites', '先修要求'))
+        sections.append('<section class="section" id="prerequisites"><h2>先修要求</h2>%s</section>'
+                        % section_text_html(detail['prerequisites']))
+    toc.append(('versions', '版本与官方页面'))
+    merge_note = ('同题多编号的课程合并为一页，各编号的官方页面见下表。' if len(c['codes']) > 1 else '')
+    sections.append('<section class="section" id="versions"><h2>版本与官方页面</h2>%s'
+                    '<p class="placeholder">讲师工作坊（C-）与在线自主（S-）按课程编号分别列出；%s'
+                    '费用、报名与开课信息请以官方页面为准。</p></section>'
+                    % (extra_versions_html(c, meta_by_code), merge_note))
+    toc.append(('source', '来源说明'))
+    source_note = ('课程介绍、学习目标、主题、大纲与先修要求整理自 NVIDIA 官方简体中文课程页。'
+                   if source == 'zh' else
+                   '官方课程页仅提供英文内容，本站对课程介绍、学习目标、主题、大纲与先修要求进行了中文摘译，技术名词保留英文。')
+    sections.append(
+        '<section class="section" id="source"><h2>来源说明</h2>'
+        '<div class="note source"><b>内容标注：%s。</b>%s<br>'
+        '本课程未列入 DLI 官方课程目录、不进官方站内搜索索引，仅可通过直链访问官方课程页。'
+        '整理日期 2026-12-04；官方课程页可能随时更新，费用、时长与证书信息请以官方链接为准。</div></section>'
+        % (esc(label), esc(source_note)))
+
+    toc_html = ''.join('<a href="#%s">%s</a>' % (i, t) for i, t in toc)
+    pager = ['<nav class="pager">']
+    if prev_c:
+        pager.append('<a href="%s.html"><span class="dir">← 上一门</span><div class="t">%s</div></a>'
+                     % (extra_slug(prev_c), esc(prev_c['title_zh'])))
+    else:
+        pager.append('<span></span>')
+    if next_c:
+        pager.append('<a class="next" href="%s.html"><span class="dir">下一门 →</span><div class="t">%s</div></a>'
+                     % (extra_slug(next_c), esc(next_c['title_zh'])))
+    pager.append('</nav>')
+
+    badges = ['<span class="badge">%s</span>' % esc(c['hours']),
+              '<span class="badge">%s</span>' % esc(c['format']),
+              '<span class="badge zh">中文</span>' if c['lang'] == 'zh' else '<span class="badge">EN</span>',
+              '<span class="badge %s">%s</span>' % (label_cls, esc(label)),
+              '<span class="badge">目录外</span>']
+    if c.get('end'):
+        badges.append('<span class="badge">至 %s</span>' % esc(c['end']))
+
+    body = (
+        '<header class="detail-top"><a class="brand" href="../index.html"><b></b>NVIDIA DLI <span>课程地图</span></a>'
+        '<a class="back" href="../index.html#extra">← 返回目录外课程</a>'
+        '<button class="icon-btn" data-theme-toggle type="button">☾ 深色</button></header>'
+        '<aside class="toc">%s</aside>'
+        '<main class="detail">'
+        '<div class="detail-hero">'
+        '<div class="crumbs"><a href="../index.html">课程地图</a><span class="sep">/</span>'
+        '<a href="../index.html#extra">目录外课程</a><span class="sep">/</span><span>%s</span></div>'
+        '<div class="kicker"><span class="cat">%s</span><span>·</span><span>目录外课程</span></div>'
+        '<h1>%s</h1><p class="en">%s</p>'
+        '<p class="lead">%s</p>'
+        '<div class="badges">%s</div>'
+        '%s'
+        '<dl class="meta-grid">%s</dl>'
+        '</div>'
+        '%s%s'
+        '</main>%s'
+    ) % (toc_html, esc(c['codes'][0]), esc(tinfo['name']), esc(c['title_zh']), esc(c['title_en']),
+         esc(c['summary']), ''.join(badges), extra_official_links_html(c, meta_by_code), meta_html,
+         ''.join(sections), ''.join(pager), footer())
+
+    title = '%s（%s）· NVIDIA DLI 目录外课程' % (c['title_zh'], c['codes'][0])
+    desc = c['summary'] or '%s %s' % (c['title_zh'], c['title_en'])
+    return page_shell(title, desc, body, '../', '--cat:%s' % tinfo['color'])
+
+
 def build_detail(c, data, cats, prev_c, next_c):
     cat = cats[c['category']]
     sub_name = next((s['name'] for s in (cat.get('subs') or []) if s['id'] == c['subcategory']), '')
@@ -546,10 +764,12 @@ def build_readme(data, extras):
 ## 结构
 
 - `index.html` — 首页：学习路径导航、搜索筛选、全部课程、选课路线、目录外课程（按类型子标签切换）、数据说明，并可导出课程清单 Excel
-- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明）；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
+- `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明），官方目录课程与目录外课程各有一页；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `data/extra_courses.json` — 目录外课程数据（%d 门，含官方中文与英文摘译说明）
+- `data/extra_details.json` — 目录外课程中文正文（课程介绍、目标、主题、大纲、先修要求）
+- `tools/extra_meta.json`、`tools/extra_cache/` — 目录外课程的官方 API 元数据快照
 - `tools/` — 数据抓取、解析与站点生成脚本
 - `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮、目录外类型切换）
 
@@ -579,7 +799,7 @@ GitHub Pages：Settings → Pages → Build and deployment → Deploy from a bra
 - 页面待完善：2 门官方页面仍为占位内容
 - 已下架：1 门课程保留存档页
 - 版本合并：%d 组讲师工作坊（C-）与在线自主（S-）合并为一页对比
-- 目录外课程：%d 门课程未列入官方目录、不进站内搜索索引，仅直链可达，单独列于选课路线之后
+- 目录外课程：%d 门课程未列入官方目录、不进站内搜索索引，仅直链可达，单独列于选课路线之后；每门课程均有站内中文详情页（官方中文或英文摘译）
 
 本站为非官方课程导览，课程版权归 NVIDIA 所有；价格、时长与证书以官方页面为准。
 """ % (stats['courses'], stats['categories'], extra_total, extra_total,
@@ -589,6 +809,9 @@ GitHub Pages：Settings → Pages → Build and deployment → Deploy from a bra
 def main():
     data = load()
     extras = load_extra()
+    extra_details = load_extra_details()
+    extra_meta = load_extra_meta()
+    meta_by_code = extra_meta_map(extra_meta)
     data['layout'] = data.get('layout') or []
     cats, order, by_code = build_order(data)
     courses = {c['code']: c for c in data['courses']}
@@ -610,12 +833,24 @@ def main():
         with open(os.path.join(out_dir, c['slug'] + '.html'), 'w', encoding='utf-8', newline='\n') as f:
             f.write(html_text)
 
+    extra_list = extras['courses']
+    for i, c in enumerate(extra_list):
+        detail = extra_details.get(c['codes'][0])
+        if not detail:
+            raise SystemExit('missing extra detail: %s' % c['codes'][0])
+        prev_c = extra_list[i - 1] if i > 0 else None
+        next_c = extra_list[i + 1] if i + 1 < len(extra_list) else None
+        html_text = build_extra_detail(c, detail, extras, meta_by_code, prev_c, next_c)
+        with open(os.path.join(out_dir, extra_slug(c) + '.html'), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(html_text)
+
     with open(os.path.join(ROOT, '.nojekyll'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('')
     with open(os.path.join(ROOT, 'README.md'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(build_readme(data, extras))
 
-    print('index.html + %d course pages generated' % len(ordered))
+    print('index.html + %d course pages + %d extra pages generated'
+          % (len(ordered), len(extra_list)))
 
 
 if __name__ == '__main__':
