@@ -205,7 +205,7 @@ def extra_section(extras):
     groups_html = ''.join(groups)
 
     explain = (
-        '<div class="xnote"><p><b>与上方课程的区别：</b>%s</p>'
+        '<div class="xnote"><p><b>收录口径：</b>%s</p>'
         '<p>卡片标注「官方中文」表示官方提供简体中文课程页，其余按官方英文页摘译；'
         '同题多编号的课程合并为一张卡片并列出全部编号。课程页可能设置访问截止日期，以卡片上的日期徽标为准；'
         '费用与报名信息请以官方页面为准。</p></div>'
@@ -213,7 +213,7 @@ def extra_section(extras):
 
     body = (
         section_head('extra', '目录外课程',
-                     'NVIDIA DLI 官方目录之外、课程页仍可访问的 %d 门课程，按类型分组浏览。' % total,
+                     '未列入 DLI 官方目录、不进站内搜索索引、仅直链可达的 %d 门课程，按类型分组浏览。' % total,
                      'BEYOND THE CATALOG')
         + explain
         + '<div class="xtabs">%s</div>' % tabs_html
@@ -339,7 +339,7 @@ def build_index(data, cats, order, by_code, extras):
         '<p class="lead">把 NVIDIA 深度学习培训中心（DLI）的课程整理成一张可检索的地图：'
         '按 AI 应用、推理、训练、算子加速、机器人、仿真、行业落地等学习路径归类，'
         '每门课程都有独立详情页，内容整理自 DLI 官方课程页，并标注官方中文、英文摘译或已下架状态。'
-        '官方目录之外另有 %d 门课程页面仍可访问，单独列在选课路线之后。</p>'
+        '官方目录之外另有 %d 门未列入目录、不进站内搜索索引、仅直链可达的课程，单独列在选课路线之后。</p>'
         '<div class="stats">%s</div>'
         '<div class="quick-links"><a href="#catalog">浏览 %d 门课程</a><a href="#paths">查看选课路线</a>'
         '<a href="#extra">目录外 %d 门课程</a>'
@@ -368,7 +368,7 @@ def build_index(data, cats, order, by_code, extras):
 
     return page_shell('NVIDIA DLI 课程地图 · 56 门收录 + %d 门目录外课程' % extra_total,
                       'NVIDIA 深度学习培训中心（DLI）课程整理：56 门官方目录课程、9 条学习路径，'
-                      '另附 %d 门目录外课程页，含官方中文内容、英文摘译与版本对比。' % extra_total,
+                      '另附 %d 门未列入官方目录、仅直链可达的课程页，含官方中文内容与英文摘译。' % extra_total,
                       body, '')
 
 
@@ -579,7 +579,7 @@ GitHub Pages：Settings → Pages → Build and deployment → Deploy from a bra
 - 页面待完善：2 门官方页面仍为占位内容
 - 已下架：1 门课程保留存档页
 - 版本合并：%d 组讲师工作坊（C-）与在线自主（S-）合并为一页对比
-- 目录外课程：%d 门课程页仍可访问但不在官方目录快照中，单独列于选课路线之后
+- 目录外课程：%d 门课程未列入官方目录、不进站内搜索索引，仅直链可达，单独列于选课路线之后
 
 本站为非官方课程导览，课程版权归 NVIDIA 所有；价格、时长与证书以官方页面为准。
 """ % (stats['courses'], stats['categories'], extra_total, extra_total,
