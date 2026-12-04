@@ -2,14 +2,14 @@
  "stats": {
   "courses": 56,
   "categories": 9,
-  "on_sale": 39,
-  "with_zh": 36,
+  "on_sale": 41,
+  "with_zh": 37,
   "with_official_zh": 38,
   "with_official_en": 51,
   "translated": 15,
   "instructor_versions": 30,
-  "self_paced_versions": 34,
-  "merged_pairs": 8,
+  "self_paced_versions": 37,
+  "merged_pairs": 11,
   "generated": "2026-12-02"
  },
  "categories": [
@@ -599,7 +599,8 @@
    "code": "C-FX-11",
    "slug": "c-fx-11",
    "codes": [
-    "C-FX-11"
+    "C-FX-11",
+    "S-FX-12"
    ],
    "category": "ai-app",
    "subcategory": "app-basic",
@@ -611,18 +612,21 @@
    "hours": "8 小时",
    "duration_official": "08:00",
    "formats": [
+    "在线自主",
     "讲师工作坊"
    ],
    "prices": [
-    "询价"
+    "询价",
+    "免费"
    ],
    "certificate": true,
-   "status": "leaving",
-   "status_label": "即将下架",
-   "status_note": "即将下架 10月已有",
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "即将下架 10月已有 / 在售",
    "languages": [
     "EN",
-    "繁中"
+    "繁中",
+    "简中"
    ],
    "topics": [
     "Generative AI/LLM"
@@ -654,6 +658,35 @@
      "links": {
       "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-11%2BV1",
       "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-11%2BV1-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-12",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "开发基于提示工程的大语言模型（LLM）应用",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-12%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-12%2BV2-ZH",
       "tw": null
      }
     }
@@ -2196,7 +2229,8 @@
    "code": "C-FX-17",
    "slug": "c-fx-17",
    "codes": [
-    "C-FX-17"
+    "C-FX-17",
+    "S-FX-42"
    ],
    "category": "ai-app",
    "subcategory": "multimodal",
@@ -2208,15 +2242,17 @@
    "hours": "8 小时",
    "duration_official": "08:00",
    "formats": [
+    "在线自主",
     "讲师工作坊"
    ],
    "prices": [
-    "询价"
+    "询价",
+    "免费"
    ],
    "certificate": true,
    "status": "ok",
    "status_label": "在售",
-   "status_note": "在售 精选 10月已有",
+   "status_note": "在售 精选 10月已有 / 在售",
    "languages": [
     "EN",
     "简中",
@@ -2254,6 +2290,35 @@
      "links": {
       "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-17%2BV1",
       "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-FX-17%2BV1-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-FX-42",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "利用多模态模型搭建 AI 智能体",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-42%2BV1",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-42%2BV1-ZH",
       "tw": null
      }
     }
@@ -6159,7 +6224,8 @@
    "code": "C-RX-02",
    "slug": "c-rx-02",
    "codes": [
-    "C-RX-02"
+    "C-RX-02",
+    "S-RX-02"
    ],
    "category": "industry",
    "subcategory": null,
@@ -6171,15 +6237,17 @@
    "hours": "8 小时",
    "duration_official": "08:00",
    "formats": [
+    "在线自主",
     "讲师工作坊"
    ],
    "prices": [
-    "询价"
+    "询价",
+    "免费"
    ],
    "certificate": true,
-   "status": "leaving",
-   "status_label": "即将下架",
-   "status_note": "即将下架 10月已有",
+   "status": "ok",
+   "status_label": "在售",
+   "status_note": "即将下架 10月已有 / 在售",
    "languages": [
     "EN",
     "简中",
@@ -6216,6 +6284,35 @@
      "links": {
       "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-RX-02%2BV2",
       "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BC-RX-02%2BV2-ZH",
+      "tw": null
+     }
+    },
+    {
+     "code": "S-RX-02",
+     "fmt": "SP",
+     "delivery": "在线自主",
+     "hours": "8 小时",
+     "raw_hours": "自主 8h",
+     "price": {
+      "label": "免费",
+      "type": "free",
+      "amount": 0
+     },
+     "certificate": false,
+     "status": {
+      "key": "ok",
+      "label": "在售",
+      "note": "在售"
+     },
+     "languages": [
+      "EN",
+      "简中"
+     ],
+     "title_zh": "使用 Jetson Nano 开发 AI 应用",
+     "title_en": null,
+     "links": {
+      "en": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-RX-02%2BV2",
+      "zh": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-RX-02%2BV2-ZH",
       "tw": null
      }
     }

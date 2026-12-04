@@ -1238,5 +1238,56 @@
    "8h · US$90"
   ],
   "links": []
+ },
+ {
+  "attrs": "data-fmt=\"SP\" data-st=\"ok\" data-price=\"free\" data-old=\"0\" data-zh=\"1\"",
+  "tds": [
+   "开发基于提示工程的大语言模型（LLM）应用 Building LLM Applications With Prompt Engineering S-FX-12",
+   "未标注",
+   "自主 8h",
+   "学习使用现代提示工程技巧构建各类 LLM 应用，覆盖提示设计、角色设定与迭代优化。",
+   "免费 无证书",
+   "EN 简中",
+   "在售",
+   "EN 简中"
+  ],
+  "links": [
+   "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-12%2BV2",
+   "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-12%2BV2-ZH"
+  ]
+ },
+ {
+  "attrs": "data-fmt=\"SP\" data-st=\"ok\" data-price=\"free\" data-old=\"0\" data-zh=\"1\"",
+  "tds": [
+   "利用多模态模型搭建 AI 智能体 Building AI Agents with Multimodal Models S-FX-42",
+   "未标注",
+   "自主 8h",
+   "探索如何用图像、视频等多模态模型构建 AI 智能体，把感知能力接入智能体工作流。",
+   "免费 无证书",
+   "EN 简中",
+   "在售",
+   "EN 简中"
+  ],
+  "links": [
+   "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-42%2BV1",
+   "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-FX-42%2BV1-ZH"
+  ]
+ },
+ {
+  "attrs": "data-fmt=\"SP\" data-st=\"ok\" data-price=\"free\" data-old=\"0\" data-zh=\"1\"",
+  "tds": [
+   "使用 Jetson Nano 开发 AI 应用 Getting Started with AI on Jetson Nano S-RX-02",
+   "未标注",
+   "自主 8h",
+   "用 Jetson Nano 开发者套件构建并训练图像分类数据集与模型，体验端侧 AI 开发全流程。",
+   "免费 无证书",
+   "EN 简中",
+   "在售",
+   "EN 简中"
+  ],
+  "links": [
+   "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-RX-02%2BV2",
+   "https://learn.nvidia.com/courses/course-detail?course_id=course-v1%3ADLI%2BS-RX-02%2BV2-ZH"
+  ]
  }
 ]

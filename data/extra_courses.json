@@ -1,0 +1,1019 @@
+{
+ "generated": "2026-12-04",
+ "intro": "以下课程可在 NVIDIA DLI 官方课程页访问，但没有出现在此前整理的官方目录与检索快照中，因此单独列出、不计入上面的 56 门课程。其中 3 门在线自主版与已收录的讲师版内容一致，已并入对应课程页的版本表。",
+ "types": [
+  {
+   "id": "llm",
+   "name": "LLM 与 RAG",
+   "color": "#4338ca",
+   "desc": "大语言模型应用、RAG、NVIDIA NIM、联邦学习与语音 / 天气等生成式 AI 短课。"
+  },
+  {
+   "id": "data",
+   "name": "数据科学",
+   "color": "#15803d",
+   "desc": "RAPIDS 数据科学、图分析、对抗机器学习、投资组合与时间序列等短课。"
+  },
+  {
+   "id": "cuda",
+   "name": "CUDA 与加速计算",
+   "color": "#1d4ed8",
+   "desc": "只用 C++ 标准库编写可移植、并行优先的 GPU 加速应用。"
+  },
+  {
+   "id": "openusd",
+   "name": "OpenUSD",
+   "color": "#0e7490",
+   "desc": "从 Stage / Prim / Attribute 基础到组合、资产结构与数据交换的 OpenUSD 系列微课。"
+  },
+  {
+   "id": "omniverse",
+   "name": "Omniverse 与数字孪生",
+   "color": "#b45309",
+   "desc": "数字孪生、DSX 基础设施仿真、Cosmos 世界模型与 AI 物理。"
+  },
+  {
+   "id": "robotics",
+   "name": "Isaac 与机器人",
+   "color": "#6d28d9",
+   "desc": "Isaac Sim 入门、Isaac Lab 强化学习、Isaac ROS 与合成数据生成。"
+  },
+  {
+   "id": "video",
+   "name": "视频与边缘 AI",
+   "color": "#c2410c",
+   "desc": "视频分析、数字人与 VSS 视频搜索摘要蓝图。"
+  }
+ ],
+ "courses": [
+  {
+   "codes": [
+    "S-FX-16"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "使用 RAG 增强大语言模型入门",
+   "title_en": "Augmenting LLMs Using Retrieval Augmented Generation",
+   "summary": "入门概览检索增强生成（RAG）的概念与应用，了解它如何改进生成式 AI。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-07"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "生成式 AI 入门",
+   "title_en": "Generative AI Explained",
+   "summary": "无需编程，认识生成式 AI 的基本概念、应用，以及当前的机遇与挑战。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-05"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "图神经网络入门",
+   "title_en": "Introduction to Graph Neural Networks",
+   "summary": "学习图神经网络（GNN）的基本概念、实现与应用，通过交互式练习把 GNN 用作图分析工具。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-08"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "基于 Transformer 的自然语言处理入门",
+   "title_en": "Introduction to Transformer-Based Natural Language Processing",
+   "summary": "学习作为现代 LLM 构建基础的 Transformer，并用它完成文本分类、命名实体识别、作者归属分析与问答等 NLP 任务。",
+   "hours": "6 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-09"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "用 Transformer 生成合成表格数据",
+   "title_en": "Synthetic Tabular Data Generation Using Transformers",
+   "summary": "学习用 Transformer 生成合成数据的端到端流程：数据预处理、模型预训练、微调、推理与评估。",
+   "hours": "4 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-23"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "NVIDIA NIM 入门",
+   "title_en": "Introduction to NVIDIA NIM™ Microservices",
+   "summary": "学习使用 NVIDIA NIM 构建、部署并规模化 AI 应用。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-27"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "多模态数据整理入门",
+   "title_en": "Introduction to Multi-modal Data Curation",
+   "summary": "了解 GPU 加速的 NeMo Curator 如何大规模处理文本、图像与视频数据，并用预置流水线生成合成数据来定制与评估生成式 AI 系统。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-18"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "规模化部署 LLM 推理系统",
+   "title_en": "Sizing LLM Inference Systems",
+   "summary": "学习使用 NVIDIA NIM 优化和部署大语言模型，覆盖流式输出、预填充与解码、张量并行和连续批处理，并通过基准测试选择推理超参数。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-20"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "提高 RAG 系统性能的关键技术",
+   "title_en": "Techniques for Improving the Effectiveness of RAG Systems",
+   "summary": "学习把 RAG 系统从概念验证转变为重要资产的关键技术。",
+   "hours": "4 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-33"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "领域自适应预训练：为专用场景定制 LLM",
+   "title_en": "Domain-Adaptive Pre-Training: Tailoring LLMs for Specialized Applications",
+   "summary": "通过整理领域数据集、训练新分词器，并应用领域自适应预训练与监督微调，把大语言模型定制到专业领域。",
+   "hours": "4 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-47"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "用 NVIDIA NeMo 在 GPU 上分布式微调 LLM",
+   "title_en": "Distributed Fine-Tuning of LLMs on GPUs With NVIDIA NeMo",
+   "summary": "通过向 GPU 集群提交 NeMo 分布式训练作业，学习为特定任务微调开放模型并测量训练速度。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-FX-46"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "面向 LLM 与 RAG 的 GPU 加速数据处理",
+   "title_en": "GPU-Accelerated Data Processing for LLMs and RAG",
+   "summary": "学习构建 GPU 加速的数据处理流水线，为 LLM 训练与 RAG 推理整理、清洗和索引大规模文本数据。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-FX-48"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "在 NVIDIA Dynamo 上基准测试 LLM 推理",
+   "title_en": "Benchmarking LLM Inference on NVIDIA Dynamo",
+   "summary": "学习在 NVIDIA Dynamo 上部署模型、对比面向智能体工作负载的服务配置，并在 GPU 集群上基准测试响应时间与吞吐。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-FX-49"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "提升 Kubernetes 上 AI 工作负载的 GPU 利用率",
+   "title_en": "Improving GPU Utilization for AI Workloads on Kubernetes",
+   "summary": "用 Kubernetes 作业、工具与推理端点构建 AI 智能体，并考察数据处理、模型定制与推理各阶段的资源占用。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-FX-28"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "NVIDIA FLARE 联邦学习入门",
+   "title_en": "Introduction to Federated Learning with NVIDIA FLARE",
+   "summary": "了解联邦学习是什么、医疗与金融等行业为何采用，以及 NVIDIA FLARE 开源 Python SDK 如何缓解数据隐私、安全与合规难题。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-29"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "用 NVIDIA Flare 实现规模化去中心化 AI",
+   "title_en": "Decentralized AI at Scale with NVIDIA Flare",
+   "summary": "学习用 NVFlare 实现保护隐私的分布式机器学习。",
+   "hours": "4 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-38"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "NVIDIA FLARE 高级联邦学习",
+   "title_en": "Advanced Federated Learning with NVIDIA FLARE",
+   "summary": "进一步学习用 NVIDIA FLARE 实现隐私保护的分布式机器学习，覆盖更完整的联邦训练流程。",
+   "hours": "8 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-04"
+   ],
+   "version": "V2",
+   "type": "llm",
+   "title_zh": "构建高精度定制语音识别（ASR）服务",
+   "title_en": "Get Started with Highly Accurate Custom ASR for Speech AI",
+   "summary": "学习使用 NVIDIA Riva 构建、训练、微调并部署 GPU 加速的自动语音识别服务，并加入定制化功能。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-30"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "构建高性能的 AI 传感器处理应用",
+   "title_en": "Build High-Performance and AI-Enabled Sensor Processing Applications",
+   "summary": "构建、部署并扩展与领域无关的 AI 传感器处理应用。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-FX-31"
+   ],
+   "version": "V1",
+   "type": "llm",
+   "title_zh": "使用 NVIDIA Earth-2 部署 AI 天气模型",
+   "title_en": "Applying AI Weather Models with NVIDIA Earth-2",
+   "summary": "探索最先进的 AI 天气预测模型，并学习如何将其集成到自定义工作流程中。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-01"
+   ],
+   "version": "V2",
+   "type": "data",
+   "title_zh": "加速端到端的数据科学工作流",
+   "title_en": "Accelerating End-to-End Data Science Workflows",
+   "summary": "学习使用 GPU 加速工具更快开展数据科学工作，从而获得更可扩展、可靠且具成本效益的结果。",
+   "hours": "8 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-04"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "加速聚类算法以获得最高性能",
+   "title_en": "Accelerating Clustering Algorithms to Achieve the Highest Performance",
+   "summary": "了解 K-Means、DBSCAN、HDBSCAN 等聚类算法如何发现数据模式，并用 NVIDIA GPU 加速整个工作流，获得快速、可扩展的结果。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-05"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "交互式分析与可视化大规模数据",
+   "title_en": "Analyzing and Visualizing Large Data Interactively using Accelerated Computing",
+   "summary": "使用 GPU 加速的 Python 库，为大规模数据集构建响应迅速的交互式仪表板。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-06"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "表格数据特征工程的 GPU 加速最佳实践",
+   "title_en": "Best Practices in Feature Engineering for Tabular Data With GPU Acceleration",
+   "summary": "使用 GPU 加速的 Python 库做特征工程，提升大规模数据集上的模型表现。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-10"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "时间序列预测的加速机器学习",
+   "title_en": "Accelerated Machine Learning for Time Series Forecasting",
+   "summary": "使用统计方法、机器学习、深度学习和 GPU 工具构建、评估并加速时间序列预测模型。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-09"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "加速投资组合优化",
+   "title_en": "Accelerating Portfolio Optimization",
+   "summary": "学习加速端到端的投资组合优化工作流。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-08"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "用 GPU 与向量数据库加速 RAG 流水线",
+   "title_en": "Use GPUs To Accelerate RAG Pipelines with Vector Databases",
+   "summary": "学习在 GPU 上优化向量数据库工作负载。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-07"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "从混沌到结构：用 cuGraph 与 NVIDIA NIM 加速 GraphRAG",
+   "title_en": "Structure From Chaos: Accelerate GraphRAG With cuGraph and NVIDIA NIM",
+   "summary": "学习把大语言模型与 NVIDIA NIM、cuGraph 结合，构建处理复杂关联数据的图式 AI 方案。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-DS-03"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "探索对抗机器学习",
+   "title_en": "Exploring Adversarial Machine Learning",
+   "summary": "面向数据科学家与安全从业者，了解采用机器学习可能带来的安全风险与漏洞，认识攻击者的常用技术并亲手构建攻击。",
+   "hours": "8 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "T-DS-01"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "用 RAPIDS cuDF 加速 DataFrame 操作",
+   "title_en": "Speed Up DataFrame Operations with RAPIDS cuDF",
+   "summary": "把常见 DataFrame 操作迁移到 GPU，在几乎不改代码的情况下获得显著加速。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "T-DS-03"
+   ],
+   "version": "V1",
+   "type": "data",
+   "title_zh": "零代码改动加速数据科学工作流",
+   "title_en": "Accelerate Data Science Workflows with Zero Code Changes",
+   "summary": "学习用 RAPIDS 加速基于 CPU 的数据科学工作流。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-AC-08"
+   ],
+   "version": "V1",
+   "type": "cuda",
+   "title_zh": "用 C++ 标准库实现 GPU 加速",
+   "title_en": "GPU Acceleration with the C++ Standard Library",
+   "summary": "只用标准 C++ 语言特性编写简单、可移植、并行优先的应用，无需修改即可编译运行在 NVIDIA GPU 加速环境。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-AC-09"
+   ],
+   "version": "V1",
+   "type": "cuda",
+   "title_zh": "用 C++ 标准库扩展 GPU 加速应用",
+   "title_en": "Scaling GPU-Accelerated Applications with the C++ Standard Library",
+   "summary": "学习把并行优先的 C++ 标准库应用扩展到更大规模的 GPU 加速环境。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-OV-17"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：认识 Stage、Prim 与 Attribute",
+   "title_en": "Learn OpenUSD: Learning About Stages, Prims, and Attributes",
+   "summary": "认识 OpenUSD 的基础术语，并在 Python 中动手实践 Stage、Prim 与 Attribute。",
+   "hours": "1 小时 30 分",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-25"
+  },
+  {
+   "codes": [
+    "S-OV-19"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：使用 Attribute",
+   "title_en": "Learn OpenUSD: Using Attributes",
+   "summary": "认识 OpenUSD 的基础术语，并在 Python 中动手实践 Attribute 的使用。",
+   "hours": "30 分钟",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-25"
+  },
+  {
+   "codes": [
+    "S-OV-20"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：使用 Prim 与默认 Schema",
+   "title_en": "Learn OpenUSD: Working With Prims and Default Schemas",
+   "summary": "了解创建无 Schema 的 Prim 意味着什么，并认识 OpenUSD 自带的一批默认 Schema。",
+   "hours": "45 分钟",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-27"
+  },
+  {
+   "codes": [
+    "S-OV-21"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：遍历 Stage",
+   "title_en": "Learn OpenUSD: Traversing Stages",
+   "summary": "认识 OpenUSD 的基础术语，并在 Python 中动手实践 Stage 遍历。",
+   "hours": "30 分钟",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-27"
+  },
+  {
+   "codes": [
+    "S-OV-22"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：理解 Model Kinds",
+   "title_en": "Learn OpenUSD: Understanding Model Kinds",
+   "summary": "认识 OpenUSD 的 Model Kinds，并在 Python 中动手实验其实现。",
+   "hours": "15 分钟",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-27"
+  },
+  {
+   "codes": [
+    "S-OV-24"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：Strength Ordering 入门",
+   "title_en": "Learn OpenUSD: An Introduction to Strength Ordering",
+   "summary": "认识 OpenUSD 的 Strength Ordering（强度排序），理解不同 opinion 的优先级。",
+   "hours": "30 分钟",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-25"
+  },
+  {
+   "codes": [
+    "S-OV-25"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：创建 Composition Arc",
+   "title_en": "Learn OpenUSD: Creating Composition Arcs",
+   "summary": "学习 USD 组合的核心概念：Layer、Sublayer、Reference、Payload、Variant Set、Inherit 与 Specialize。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-27"
+  },
+  {
+   "codes": [
+    "S-OV-33"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：资产结构原则与内容聚合",
+   "title_en": "Learn OpenUSD: Asset Structure Principles and Content Aggregation",
+   "summary": "学习资产结构设计的基本原则，以及组织 OpenUSD 场景的最佳实践。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-27"
+  },
+  {
+   "codes": [
+    "S-OV-54",
+    "S-OV-26"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：开发数据交换流水线",
+   "title_en": "Learn OpenUSD: Developing Data Exchange Pipelines",
+   "summary": "学习 OpenUSD 数据交换基础、数据抽取与转换技巧，并动手进行资产校验。",
+   "hours": "1.5–2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-56",
+    "C-OV-06"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "Learn OpenUSD：应用概念",
+   "title_en": "Learn OpenUSD: Applied Concepts",
+   "summary": "掌握资产结构、组合、模块化、实例化与数据交换，构建健壮、可复用的 OpenUSD 场景与流水线。",
+   "hours": "8 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-02"
+   ],
+   "version": "V1",
+   "type": "omniverse",
+   "title_zh": "在 Omniverse 中定制化开发和发布 Extensions",
+   "title_en": "Develop, Customize, and Publish in Omniverse With Extensions",
+   "summary": "用 Python 编写 Omniverse Extension，定制 Omniverse 的功能与界面，并学习打包与发布。",
+   "hours": "8 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-03-12"
+  },
+  {
+   "codes": [
+    "S-OV-12"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "构建原生 OpenUSD XR 应用",
+   "title_en": "How to Build a Native OpenUSD XR Application",
+   "summary": "学习创建 Kit 应用、注册扩展、布局界面，并添加 OpenUSD Variants 与 XR 功能，构建原生 OpenUSD XR 应用。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-03-12"
+  },
+  {
+   "codes": [
+    "S-OV-23"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "OpenUSD：设置基础动画",
+   "title_en": "OpenUSD: Setting Up Basic Animations",
+   "summary": "通过动手实践认识 OpenUSD 基础术语，并学习设置基础动画。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2027-05-27"
+  },
+  {
+   "codes": [
+    "S-OV-44"
+   ],
+   "version": "V1",
+   "type": "openusd",
+   "title_zh": "为 Apple Vision Pro 开发 OpenUSD 配置器体验",
+   "title_en": "Developing an OpenUSD Configurator Experience for Apple Vision Pro",
+   "summary": "用 Omniverse Kit SDK 与 OpenUSD 构建产品配置器，并为 Apple Vision Pro 开发原生空间计算应用，使用 SwiftUI 实时交互。",
+   "hours": "1 小时 30 分",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-49"
+   ],
+   "version": "V1",
+   "type": "omniverse",
+   "title_zh": "用 Omniverse 与 OpenUSD 组装第一个数字孪生",
+   "title_en": "Assembling Your First Digital Twin With Omniverse and OpenUSD",
+   "summary": "学习在 Omniverse 中用 OpenUSD 组装数字孪生场景的核心概念与最佳实践：组织项目、管理材质、构建可扩展的生产布局。",
+   "hours": "4 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-42"
+   ],
+   "version": "V1",
+   "type": "omniverse",
+   "title_zh": "NVIDIA Cosmos 物理 AI 入门",
+   "title_en": "An Introduction to NVIDIA Cosmos for Physical AI",
+   "summary": "动手体验 Cosmos 世界基础模型与工具，生成用于训练物理 AI 的数据。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "S-OV-48"
+   ],
+   "version": "V1",
+   "type": "omniverse",
+   "title_zh": "用 NVIDIA AI Physics 加速计算机辅助工程（CAE）",
+   "title_en": "Accelerating Computer-Aided Engineering (CAE) with NVIDIA AI Physics Technology",
+   "summary": "使用 NVIDIA PhysicsNeMo 库加速外部空气动力学仿真。",
+   "hours": "8 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": "2026-12-31"
+  },
+  {
+   "codes": [
+    "C-OV-04"
+   ],
+   "version": "V2",
+   "type": "omniverse",
+   "title_zh": "用 NVIDIA Omniverse 为物理 AI 构建数字孪生",
+   "title_en": "Building Digital Twins for Physical AI With NVIDIA Omniverse",
+   "summary": "用 OpenUSD 组装工厂场景、用 Cosmos 生成合成数据，并部署 Metropolis VSS 获得 AI 驱动的洞察。",
+   "hours": "8 小时",
+   "format": "讲师工作坊",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "C-OV-08"
+   ],
+   "version": "V1",
+   "type": "omniverse",
+   "title_zh": "OpenUSD 速成：为物理 AI 构建 3D 数据流水线",
+   "title_en": "OpenUSD Crash Course: Build 3D Data Pipelines for Physical AI",
+   "summary": "学习用 OpenUSD 与 Python 脚本搭建可扩展的 3D 数据流水线，覆盖组合弧、资产层级设计与性能优化。",
+   "hours": "8 小时",
+   "format": "讲师工作坊",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "C-OV-09"
+   ],
+   "version": "V2",
+   "type": "omniverse",
+   "title_zh": "用 NVIDIA DSX Sim 构建高效、负责任的 AI 基础设施",
+   "title_en": "Building Efficient, Responsible Infrastructure With NVIDIA DSX Sim",
+   "summary": "在建设前通过数字孪生工作流优化电力、冷却、算力与运营，并由前沿智能体加速。",
+   "hours": "8 小时",
+   "format": "讲师工作坊",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "C-OV-10"
+   ],
+   "version": "V2",
+   "type": "omniverse",
+   "title_zh": "面向智能体的工厂视觉 AI：缺陷检测与根因分析",
+   "title_en": "Agent-First Vision AI for Factory Defect Detection and Root-Cause Analysis",
+   "summary": "用 OpenUSD、合成数据与 AI 智能体检查 PCB 元件、调查生产发现，并在仿真工厂中验证响应。",
+   "hours": "8 小时",
+   "format": "讲师工作坊",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-27"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "使用 Isaac Sim 模拟机器人",
+   "title_en": "Building Your First Robot in Isaac Sim",
+   "summary": "Isaac Sim 学习路径第一课：在 Isaac Sim 中构建机器人仿真与控制的基础技能。",
+   "hours": "1 小时 30 分",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-29"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "在 Isaac Sim 中导入机器人资产并模拟机器人",
+   "title_en": "Ingesting Robot Assets and Simulating Your Robot in Isaac Sim",
+   "summary": "学习导入机器人资产、添加传感器并运行简单仿真。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-30"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "在 Isaac Sim 中生成用于感知模型训练的合成数据",
+   "title_en": "Synthetic Data Generation for Perception Model Training in Isaac Sim",
+   "summary": "学习用合成数据生成（SDG）训练并部署感知模型，结合领域随机化与仿真迁移到真实机器人场景。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-31"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "在 Isaac Sim 中使用软件在环（SIL）开发机器人",
+   "title_en": "Developing Robots With Software-in-the-Loop (SIL) in Isaac Sim",
+   "summary": "学习使用 NVIDIA Isaac Sim 与 ROS 2 掌握软件在环（SIL）基础，在仿真环境中测试、验证与开发机器人软件。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-32"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "在 Isaac Sim 中使用 ROS 2 和硬件在环（HIL）进行仿真",
+   "title_en": "Leveraging ROS 2 and Hardware-in-the-Loop (HIL) in Isaac Sim",
+   "summary": "结合 ROS 2、Isaac Sim 与 NVIDIA Jetson 的硬件在环（HIL），弥合仿真与现实机器人之间的差距。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-46"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "在 Isaac Lab 中训练第一个机器人",
+   "title_en": "Train Your First Robot With Isaac Lab",
+   "summary": "Isaac Lab 机器人强化学习第一课：训练你的第一个机器人。",
+   "hours": "3 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-47"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "在 Isaac Lab 中训练第二个机器人",
+   "title_en": "Training Your Second Robot With Isaac Lab",
+   "summary": "继续 Isaac Lab 强化学习：训练你的第二个机器人。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-52"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "使用 Isaac for Healthcare 从零开始训练医疗机器人",
+   "title_en": "Training Healthcare Robots from Scratch Using Isaac for Healthcare",
+   "summary": "端到端实践指南：使用 Isaac Sim 与 Isaac for Healthcare 构建、训练并部署自主医疗机器人。",
+   "hours": "4 小时",
+   "format": "在线自主",
+   "lang": "zh",
+   "end": "2027-04-01"
+  },
+  {
+   "codes": [
+    "S-OV-28"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "把机器人学习策略从仿真迁移到现实",
+   "title_en": "Transferring Robot Learning Policies From Simulation to Reality",
+   "summary": "学习开发有效机器人学习策略的原则，理解从仿真到现实的迁移。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-34"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "NVIDIA Isaac ROS 机器人开发入门",
+   "title_en": "An Introduction to AI-Based Robot Development With NVIDIA Isaac ROS",
+   "summary": "概览 NVIDIA Isaac、Isaac ROS 与 NITROS。",
+   "hours": "30 分钟",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-38"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "用 General Robotics 开发、仿真并部署机器人智能",
+   "title_en": "Develop, Simulate, and Deploy Robot Intelligence With General Robotics",
+   "summary": "基于 NVIDIA Isaac Sim 驱动的 Scaled Foundations 浏览器 Open GRID 平台，完成端到端机器人开发。",
+   "hours": "1 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "S-OV-40"
+   ],
+   "version": "V1",
+   "type": "robotics",
+   "title_zh": "用 Isaac Lab 与 Apple Vision Pro 进行模仿学习",
+   "title_en": "Imitation Learning Techniques Using NVIDIA Isaac Lab and Apple Vision Pro",
+   "summary": "结合 Apple Vision Pro 与 GR00T-Mimic，用模仿学习在数分钟内训练机械臂。",
+   "hours": "1 小时 30 分",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "C-FX-20",
+    "S-FX-36"
+   ],
+   "version": "V1",
+   "type": "video",
+   "title_zh": "用 NVIDIA VSS Blueprint 构建视频分析 AI 智能体",
+   "title_en": "Build Video Analytics AI Agents using NVIDIA VSS Blueprint",
+   "summary": "理解视频搜索与摘要（VSS）蓝图的架构，用 REST API 使用各组件，并通过配置提升准确率；面向存档与实时视频流。",
+   "hours": "2 小时",
+   "format": "在线自主",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "C-IV-01"
+   ],
+   "version": "V3",
+   "type": "video",
+   "title_zh": "智能视频分析深度学习",
+   "title_en": "Deep Learning for Intelligent Video Analytics",
+   "summary": "学习设计、训练、测试并部署硬件加速的智能视频分析构建模块。",
+   "hours": "8 小时",
+   "format": "讲师工作坊",
+   "lang": "en",
+   "end": null
+  },
+  {
+   "codes": [
+    "C-FX-16"
+   ],
+   "version": "V1",
+   "type": "video",
+   "title_zh": "构建与部署 AI 驱动的数字人",
+   "title_en": "Building and Deploying AI-Powered Digital Humans",
+   "summary": "设计并部署由生成式 AI 与语言模型驱动的数字人，用作虚拟助手、客服与销售支持，覆盖对话体验与系统设计。",
+   "hours": "8 小时",
+   "format": "讲师工作坊",
+   "lang": "en",
+   "end": null
+  }
+ ]
+}

@@ -70,6 +70,23 @@
     apply();
   }
 
+  var xtabs = Array.prototype.slice.call(document.querySelectorAll('.xtab[data-xtype]'));
+  if (xtabs.length) {
+    var xgroups = Array.prototype.slice.call(document.querySelectorAll('.xgroup[data-xtype]'));
+    xtabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        xtabs.forEach(function (t) { t.classList.remove('on'); t.setAttribute('aria-pressed', 'false'); });
+        tab.classList.add('on');
+        tab.setAttribute('aria-pressed', 'true');
+        var type = tab.getAttribute('data-xtype');
+        xgroups.forEach(function (g) {
+          g.hidden = type !== 'all' && g.getAttribute('data-xtype') !== type;
+        });
+      });
+      tab.setAttribute('aria-pressed', tab.classList.contains('on') ? 'true' : 'false');
+    });
+  }
+
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
   if (tocLinks.length && 'IntersectionObserver' in window) {
     var map = {};
