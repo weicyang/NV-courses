@@ -399,7 +399,7 @@ def build_index(data, cats, order, by_code, extras):
          directions_html, section_head('catalog', '全部课程', '支持按学习路径筛选与关键词搜索；卡片上的「英文摘译」「已下架」等标记表示内容来源与当前状态。', 'CATALOG'),
          chips_html, data['stats']['courses'], data['stats']['courses'], catalog_html,
          '<div class="section-head" id="paths"><div><div class="title-row"><h2>选课路线</h2>'
-         '<a class="pdf-link" href="downloads/nvidia-learning-paths-zh.pdf" target="_blank" rel="noopener">DLI官方学习路径</a>'
+         '<a class="pdf-link" href="downloads/nvidia-learning-paths-zh.pdf?v=2" target="_blank" rel="noopener">DLI官方学习路径</a>'
          '</div><p>按主题与难度递进排列的选课顺序，供参考，并非官方认证路径。</p></div>'
          '<span class="mono">ROUTES</span></div>', paths_html,
          extra_html, section_head('notes', '数据说明', '', 'SOURCES'), notes, footer())
