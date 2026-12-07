@@ -163,7 +163,7 @@ def page_shell(title, desc, body, root, body_style=''):
         '\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
         '<title>%s</title>\n<meta name="description" content="%s">\n'
         '<link rel="icon" href="%s">\n<link rel="stylesheet" href="%s%s/site.css">\n</head>\n'
-        '<body%s>\n%s\n<script src="%s%s/site.js"></script>\n</body>\n</html>\n'
+        '<body%s>\n%s\n<script src="%s%s/site.js?v=2"></script>\n</body>\n</html>\n'
     ) % (esc(title), esc(desc), FAVICON, root, ASSETS, (' style="%s"' % body_style) if body_style else '',
          body, root, ASSETS)
 
