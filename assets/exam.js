@@ -14,6 +14,8 @@
   var state = { attempts: {}, open: {}, stars: {}, wrong: {}, view: "all", filters: { level: "all", cert: "all", topic: "all", type: "all", q: "" }, lastId: null };
   var filtered = [], cur = 0, revealed = {}, ngEls = [];
   var flashTimer = null, toastTimer = null, undoSnapshot = null;
+  var navPage = 0, NG_PAGE = 100, loaded = 0, pendingRestore = null, searchTimer = null, idb = null, certSlots = {};
+  var userMoved = false;
 
   function loadState() {
     try {
@@ -51,37 +53,114 @@
   }
   function current() { return filtered[cur]; }
 
-  /* ---------- data load ---------- */
+  /* ---------- data load: progressive ingest + IndexedDB cache ---------- */
+  function idbOpen() {
+    return new Promise(function (res) {
+      if (!window.indexedDB) return res(null);
+      var rq;
+      try { rq = indexedDB.open("nv-exam-cache", 1); } catch (e) { return res(null); }
+      rq.onupgradeneeded = function () { rq.result.createObjectStore("parts"); };
+      rq.onsuccess = function () { res(rq.result); };
+      rq.onerror = function () { res(null); };
+      rq.onblocked = function () { res(null); };
+    });
+  }
+  function idbGet(db, key) {
+    return new Promise(function (res) {
+      if (!db) return res(null);
+      try {
+        var rq = db.transaction("parts", "readonly").objectStore("parts").get(key);
+        rq.onsuccess = function () { res(rq.result || null); };
+        rq.onerror = function () { res(null); };
+      } catch (e) { res(null); }
+    });
+  }
+  function idbPut(db, key, val) {
+    if (!db) return;
+    try { db.transaction("parts", "readwrite").objectStore("parts").put(val, key); } catch (e) {}
+  }
+  function loadMsgHtml() {
+    var pct = meta.total ? (loaded / meta.total * 100).toFixed(1) : 0;
+    return '<div class="loading"><div class="spinner"></div><div id="load-msg">正在加载题库… 已载入 ' + loaded + ' / ' + meta.total + '</div>'
+      + '<div class="load-bar"><i id="load-fill" style="width:' + pct + '%"></i></div></div>';
+  }
+  function setLoad() {
+    var msg = $("load-msg"), fill = $("load-fill"), chip = $("loadchip");
+    if (msg) msg.textContent = "正在加载题库… 已载入 " + loaded + " / " + meta.total;
+    if (fill) fill.style.width = (meta.total ? loaded / meta.total * 100 : 0) + "%";
+    if (chip) {
+      chip.hidden = loaded >= meta.total;
+      chip.textContent = "加载中 " + loaded + " / " + meta.total;
+    }
+  }
+  function failLoad(err) {
+    if (!questions.length) {
+      $("card-host").innerHTML = '<div class="empty"><div class="em">⚠</div><h3>题库加载失败</h3><p>' + esc(err.message) + '</p><p style="margin-top:8px;font-size:12px">请通过本地服务器（python -m http.server）或线上站点访问本页，直接双击打开 file:// 会因浏览器安全策略无法加载数据。</p></div>';
+    } else {
+      var chip = $("loadchip");
+      if (chip) { chip.hidden = false; chip.classList.add("err"); chip.textContent = "部分题库加载失败"; }
+      toast("题库加载不完整：" + err.message);
+    }
+  }
+  function ingest(c, pi, qs) {
+    certSlots[c][pi] = qs;
+    questions = []; byId = {};
+    meta.certs.forEach(function (cc) {
+      (certSlots[cc.id] || []).forEach(function (part) {
+        if (!part) return;
+        part.forEach(function (q) { questions.push(q); byId[q.id] = q; });
+      });
+    });
+    loaded = questions.length;
+    if (pendingRestore && byId[pendingRestore]) {
+      state.lastId = pendingRestore; pendingRestore = null;
+      computeList(true);
+    } else computeList(false, !userMoved);
+    setLoad();
+    renderStats();
+  }
+  function loadAll() {
+    var order = meta.certs.map(function (c) { return c.id; });
+    var prio = state.filters.cert !== "all" ? state.filters.cert : null;
+    if (!prio && state.lastId) order.forEach(function (c) { if (state.lastId.indexOf(c + "-") === 0) prio = c; });
+    order.sort(function (a, b) {
+      var pa = a === prio ? 0 : 1, pb = b === prio ? 0 : 1;
+      if (pa !== pb) return pa - pb;
+      return meta.files[a].bytes - meta.files[b].bytes;
+    });
+    order.forEach(function (c) {
+      var parts = meta.files[c].parts;
+      certSlots[c] = parts.map(function () { return null; });
+      parts.forEach(function (p, pi) {
+        var ver = meta.generated + "|" + p.bytes + "|" + p.count;
+        idbGet(idb, p.file).then(function (rec) {
+          if (rec && rec.v === ver && rec.questions) return rec.questions;
+          return fetch("data/" + p.file).then(function (r) { if (!r.ok) throw new Error(p.file + " " + r.status); return r.json(); })
+            .then(function (j) { idbPut(idb, p.file, { v: ver, questions: j.questions }); return j.questions; });
+        }).then(function (qs) { ingest(c, pi, qs); }).catch(failLoad);
+      });
+    });
+  }
   function boot() {
     fetch("data/exam_index.json").then(function (r) { if (!r.ok) throw new Error("index " + r.status); return r.json(); })
       .then(function (idx) {
         meta = idx;
-        var certs = Object.keys(idx.files);
-        return Promise.all(certs.map(function (c) {
-          return fetch("data/" + idx.files[c].file).then(function (r) { if (!r.ok) throw new Error(c + " " + r.status); return r.json(); });
-        }));
-      })
-      .then(function (parts) {
-        parts.forEach(function (p) { p.questions.forEach(function (q) { questions.push(q); }); });
-        questions.forEach(function (q) {
-          byId[q.id] = q;
-          q._hay = (q.stem + " " + q.options.map(function (o) { return o.text; }).join(" ") + " " + q.tag + " " + (q.explanation || "") + " " + q.topic + " " + q.cert + " " + q.reference_points.join(" ")).toLowerCase();
-        });
         loadState();
-        buildFilters();
         bind();
+        buildFilters();
         if (window.matchMedia("(max-width: 1080px)").matches) {
           $("deck").classList.add("collapsed");
           $("deck-toggle").setAttribute("aria-expanded", "false");
         }
-        computeList(true);
-        renderStats();
         $("count-total").textContent = meta.total;
         $("prog-total").textContent = meta.total;
+        $("count-shown").textContent = "…";
+        pendingRestore = state.lastId;
+        renderStats();
+        setLoad();
+        return idbOpen().then(function (db) { idb = db; loadAll(); });
       })
-      .catch(function (err) {
-        $("card-host").innerHTML = '<div class="empty"><div class="em">⚠</div><h3>题库加载失败</h3><p>' + esc(err.message) + '</p><p style="margin-top:8px;font-size:12px">请通过本地服务器（python -m http.server）或线上站点访问本页，直接双击打开 file:// 会因浏览器安全策略无法加载数据。</p></div>';
-      });
+      .catch(failLoad);
   }
 
   /* ---------- filters UI ---------- */
@@ -89,8 +168,8 @@
     return '<button type="button" class="pill' + (extra ? " " + extra : "") + (state.filters[kind] === val ? " on" : "") + '" data-kind="' + kind + '" data-val="' + esc(val) + '">' + esc(label) + (count != null ? '<span class="c">' + count + '</span>' : "") + '</button>';
   }
   function buildFilters() {
-    var lv = { "all": 0, "入门级": 0, "工作级": 0 };
-    questions.forEach(function (q) { lv[q.level]++; });
+    var lv = { "入门级": 0, "工作级": 0 };
+    meta.certs.forEach(function (c) { lv[c.level] += c.count; });
     $("f-level").innerHTML = pill("level", "all", "全部", meta.total) + pill("level", "入门级", "入门级 NCA", lv["入门级"]) + pill("level", "工作级", "工作级 NCP", lv["工作级"]);
     var ch = pill("cert", "all", "全部", meta.total);
     meta.certs.forEach(function (c) { ch += pill("cert", c.id, c.id, c.count); });
@@ -98,9 +177,7 @@
     var tp = pill("topic", "all", "全部", meta.total);
     meta.topics.forEach(function (t) { tp += pill("topic", t.id, t.id, t.count, "topic"); });
     $("f-topic").innerHTML = tp;
-    var ty = { single: 0, multi: 0, open: 0 };
-    questions.forEach(function (q) { ty[q.type]++; });
-    $("f-type").innerHTML = pill("type", "all", "全部", meta.total) + pill("type", "single", "单选", ty.single) + pill("type", "multi", "多选", ty.multi) + pill("type", "open", "开放", ty.open);
+    $("f-type").innerHTML = pill("type", "all", "全部", meta.total) + pill("type", "single", "单选", meta.counts.single) + pill("type", "multi", "多选", meta.counts.multi) + pill("type", "open", "开放", meta.counts.open);
     $("search").value = state.filters.q || "";
     $("search-wrap").classList.toggle("has", !!state.filters.q);
   }
@@ -117,7 +194,13 @@
   }
 
   /* ---------- list / navigation ---------- */
-  function computeList(restore) {
+  function hay(q) {
+    if (q._hay == null) {
+      q._hay = (q.stem + " " + q.options.map(function (o) { return o.text; }).join(" ") + " " + q.tag + " " + (q.explanation || "") + " " + q.topic + " " + q.cert + " " + q.reference_points.join(" ")).toLowerCase();
+    }
+    return q._hay;
+  }
+  function computeList(restore, pinFirst) {
     var prevId = filtered[cur] ? filtered[cur].id : null;
     var f = state.filters, terms = (f.q || "").trim().toLowerCase().split(/\s+/).filter(Boolean);
     var arr = questions;
@@ -127,11 +210,12 @@
     if (f.cert !== "all") arr = arr.filter(function (q) { return q.cert === f.cert; });
     if (f.topic !== "all") arr = arr.filter(function (q) { return q.topic === f.topic; });
     if (f.type !== "all") arr = arr.filter(function (q) { return q.type === f.type; });
-    if (terms.length) arr = arr.filter(function (q) { return terms.every(function (t) { return q._hay.indexOf(t) !== -1; }); });
+    if (terms.length) arr = arr.filter(function (q) { return terms.every(function (t) { return hay(q).indexOf(t) !== -1; }); });
     filtered = arr;
-    var want = restore ? state.lastId : prevId;
+    var want = restore ? state.lastId : (pinFirst ? null : prevId);
     var idx = want ? filtered.findIndex(function (q) { return q.id === want; }) : -1;
     cur = idx >= 0 ? idx : 0;
+    navPage = Math.floor(cur / NG_PAGE);
     buildNav();
     $("count-shown").textContent = filtered.length;
     $("navgrid-wrap").hidden = filtered.length === 0;
@@ -142,15 +226,25 @@
   function buildNav() {
     var host = $("navgrid"), frag = document.createDocumentFragment();
     ngEls = [];
-    filtered.forEach(function (q, i) {
+    var pages = Math.max(1, Math.ceil(filtered.length / NG_PAGE));
+    if (navPage > pages - 1) navPage = pages - 1;
+    if (navPage < 0) navPage = 0;
+    var start = navPage * NG_PAGE, end = Math.min(filtered.length, start + NG_PAGE);
+    for (var i = start; i < end; i++) {
+      var q = filtered[i];
       var b = document.createElement("button");
       b.type = "button"; b.className = "ng"; b.dataset.idx = i;
       b.textContent = i + 1;
       b.title = q.id + " · " + q.stem.slice(0, 40);
       ngClass(b, q, i);
       frag.appendChild(b); ngEls.push(b);
-    });
+    }
     host.innerHTML = ""; host.appendChild(frag);
+    var pg = $("ng-page");
+    if (pg) pg.textContent = filtered.length ? (start + 1) + "–" + end + " / " + filtered.length : "0 / 0";
+    var pp = $("ng-prev"), pn = $("ng-next");
+    if (pp) pp.disabled = navPage <= 0;
+    if (pn) pn.disabled = navPage >= pages - 1;
   }
   function ngClass(b, q, i) {
     b.className = "ng";
@@ -159,9 +253,11 @@
     if (state.stars[q.id]) b.classList.add("starred");
     if (i === cur) b.classList.add("cur");
   }
-  function updateNav(i) { if (ngEls[i]) ngClass(ngEls[i], filtered[i], i); }
+  function updateNav(i) { var j = i - navPage * NG_PAGE; if (ngEls[j] && filtered[i]) ngClass(ngEls[j], filtered[i], i); }
   function updateNavActive() {
-    ngEls.forEach(function (b, i) { b.classList.toggle("cur", i === cur); });
+    var page = Math.floor(cur / NG_PAGE);
+    if (page !== navPage) { navPage = page; buildNav(); }
+    ngEls.forEach(function (b, j) { b.classList.toggle("cur", navPage * NG_PAGE + j === cur); });
     var q = current();
     var lbl = filtered.length ? (cur + 1) + " / " + filtered.length : "0 / 0";
     $("idx-label").textContent = lbl; $("idx-label-m").textContent = lbl;
@@ -171,15 +267,22 @@
     var st = $("star");
     if (q) { st.classList.toggle("on", !!state.stars[q.id]); st.textContent = state.stars[q.id] ? "★" : "☆"; st.disabled = false; }
     else st.disabled = true;
-    if (ngEls[cur]) ngEls[cur].scrollIntoView({ block: "nearest", inline: "nearest" });
+    var el = ngEls[cur - navPage * NG_PAGE];
+    if (el) el.scrollIntoView({ block: "nearest", inline: "nearest" });
   }
-  function jump(i) { if (i < 0 || i >= filtered.length) return; cur = i; renderCard(); updateNavActive(); save(); }
+  function jump(i) {
+    if (i < 0 || i >= filtered.length) return;
+    userMoved = true;
+    cur = i; navPage = Math.floor(i / NG_PAGE);
+    buildNav(); renderCard(); updateNavActive(); save();
+  }
   function nav(d) { jump(cur + d); }
 
   /* ---------- card ---------- */
   function renderCard() {
     var host = $("card-host"), q = current();
     if (!q) {
+      if (meta && loaded < meta.total) { host.innerHTML = loadMsgHtml(); return; }
       var msg = state.view === "wrong" ? "错题本是空的——答错的题会自动收进来。" : state.view === "star" ? "还没有收藏题——点右上角 ☆ 收藏本题。" : "没有符合筛选条件的题目，试试放宽筛选或清空搜索。";
       host.innerHTML = '<div class="empty"><div class="em">' + (state.view === "star" ? "☆" : state.view === "wrong" ? "✓" : "⌕") + '</div><h3>这里空空如也</h3><p>' + msg + '</p></div>';
       return;
@@ -252,27 +355,27 @@
     flashTimer = setTimeout(function () { c.classList.remove("ok-flash", "bad-flash"); }, 600);
   }
 
-  /* ---------- stats ---------- */
+  /* ---------- stats (derived from saved state, independent of load progress) ---------- */
   function renderStats() {
-    var done = 0, ok = 0, bad = 0, star = 0;
-    questions.forEach(function (q) {
-      if (isAnswered(q)) done++;
-      if (isCorrect(q)) ok++;
-      if (isWrong(q)) bad++;
-    });
-    star = Object.keys(state.stars).length;
-    var todo = questions.length - done;
+    var done = 0, ok = 0, k;
+    for (k in state.attempts) { var a = state.attempts[k]; if (a && a.graded) { done++; if (a.correct) ok++; } }
+    for (k in state.open) { done++; if (state.open[k] === "mastered") ok++; }
+    var bad = Object.keys(state.wrong).length;
+    var star = Object.keys(state.stars).length;
+    var total = meta ? meta.total : questions.length;
+    var todo = Math.max(0, total - done);
     $("prog-done").textContent = done;
     $("prog-acc").textContent = (ok + bad) ? Math.round(ok / (ok + bad) * 100) + "%" : "—";
-    $("prog-bar").style.width = (questions.length ? done / questions.length * 100 : 0) + "%";
+    $("prog-bar").style.width = (total ? done / total * 100 : 0) + "%";
     $("lg-ok").textContent = ok; $("lg-bad").textContent = bad; $("lg-star").textContent = star; $("lg-todo").textContent = todo;
     $("mini-star").textContent = star; $("mini-bad").textContent = bad;
-    $("seg-all").textContent = questions.length; $("seg-wrong").textContent = bad; $("seg-star").textContent = star;
+    $("seg-all").textContent = total; $("seg-wrong").textContent = bad; $("seg-star").textContent = star;
   }
 
   /* ---------- mutations ---------- */
   function selectKey(key) {
     var q = current(); if (!q || q.type === "open") return;
+    userMoved = true;
     var a = attempt(q.id);
     if (a && a.graded) return;
     if (q.type === "single") {
@@ -288,6 +391,7 @@
   }
   function submitMulti() {
     var q = current(); if (!q || q.type !== "multi") return;
+    userMoved = true;
     var a = attempt(q.id); if (!a || !a.sel.length || a.graded) return;
     a.graded = true; a.correct = setEq(a.sel, q.answer);
     afterAnswer(q);
@@ -312,6 +416,7 @@
   function reveal() { var q = current(); if (q) { revealed[q.id] = true; renderCard(); } }
   function assess(val) {
     var q = current(); if (!q || q.type !== "open") return;
+    userMoved = true;
     state.open[q.id] = val; revealed[q.id] = true;
     if (val === "mastered") delete state.wrong[q.id]; else state.wrong[q.id] = 1;
     save();
@@ -330,14 +435,17 @@
   }
   function setView(v) {
     if (state.view === v) return;
+    userMoved = true;
     state.view = v; save(); computeList(false); renderStats();
     $("practice").scrollIntoView({ behavior: "smooth", block: "start" });
   }
   function setFilter(kind, val) {
+    userMoved = true;
     state.filters[kind] = (state.filters[kind] === val) ? "all" : val;
     save(); computeList(false);
   }
   function setSearch(v) {
+    userMoved = true;
     state.filters.q = v; $("search-wrap").classList.toggle("has", !!v);
     save(); computeList(false);
   }
@@ -373,6 +481,9 @@
       case "reset": resetAll(); break;
       case "clear-search": setSearch(""); $("search").value = ""; $("search").focus(); break;
       case "ribbon": $("ribbon").hidden = true; document.body.classList.add("ribbon-off"); break;
+      case "ng-prev": if (navPage > 0) { navPage--; buildNav(); } break;
+      case "ng-next": if ((navPage + 1) * NG_PAGE < filtered.length) { navPage++; buildNav(); } break;
+      case "ng-cur": navPage = Math.floor(cur / NG_PAGE); buildNav(); updateNavActive(); break;
       case "deck": var d = $("deck"); d.classList.toggle("collapsed"); el.setAttribute("aria-expanded", String(!d.classList.contains("collapsed"))); break;
     }
   }
@@ -386,8 +497,11 @@
       var vw = e.target.closest("[data-view]"); if (vw) { e.preventDefault(); setView(vw.dataset.view); return; }
     });
     var s = $("search");
-    s.addEventListener("input", function () { setSearch(s.value); });
-    s.addEventListener("keydown", function (e) { if (e.key === "Escape") { s.value = ""; setSearch(""); s.blur(); } });
+    s.addEventListener("input", function () {
+      if (searchTimer) clearTimeout(searchTimer);
+      searchTimer = setTimeout(function () { setSearch(s.value); }, 140);
+    });
+    s.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (searchTimer) clearTimeout(searchTimer); s.value = ""; setSearch(""); s.blur(); } });
     document.addEventListener("keydown", function (e) {
       var tag = (e.target.tagName || "").toLowerCase();
       if (tag === "input" || tag === "textarea" || e.metaKey || e.ctrlKey || e.altKey) {
@@ -411,7 +525,7 @@
         if (i < q.options.length) { e.preventDefault(); selectKey(q.options[i].key); }
       }
     });
-    window.addEventListener("resize", function () { if (ngEls[cur]) ngEls[cur].scrollIntoView({ block: "nearest" }); });
+    window.addEventListener("resize", function () { var el = ngEls[cur - navPage * NG_PAGE]; if (el) el.scrollIntoView({ block: "nearest" }); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);

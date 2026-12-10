@@ -8,7 +8,7 @@
 <meta name="description" content="NVIDIA AI 应用认证社区回忆·模拟题在线练习：1874 题全中文，即时判分、解析、收藏、错题本、进度与筛选搜索。非官方，仅供学习参考。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2376b900'/%3E%3Cpath d='M7 22V10h3.2l6 8.1V10H19v12h-3.2l-6-8.1V22z' fill='%2312110f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/exam.css?v=1">
+<link rel="stylesheet" href="assets/exam.css?v=2">
 </head>
 <body>
 <div class="ambient" aria-hidden="true"></div>
@@ -109,6 +109,7 @@
   <section class="stage">
     <div class="stage-bar">
       <div class="count">显示 <b id="count-shown">0</b> / <span id="count-total">1874</span> 题</div>
+      <span class="loadchip" id="loadchip" hidden>加载中 0 / 1874</span>
       <div class="spacer"></div>
       <div class="navbtns">
         <button class="btn icon" id="prev" type="button" data-action="prev" aria-label="上一题">←<span class="lbl"> 上一题</span></button>
@@ -119,7 +120,7 @@
     </div>
 
     <div id="card-host">
-      <div class="loading"><div class="spinner"></div><div>正在加载题库…</div></div>
+      <div class="loading"><div class="spinner"></div><div id="load-msg">正在加载题库…</div><div class="load-bar"><i id="load-fill"></i></div></div>
     </div>
 
     <div class="navgrid-wrap" id="navgrid-wrap" hidden>
@@ -133,6 +134,12 @@
         </div>
       </div>
       <div class="navgrid" id="navgrid"></div>
+      <div class="ng-pager">
+        <button class="btn icon" type="button" data-action="ng-prev" id="ng-prev" aria-label="上一页题号">←</button>
+        <span class="pg" id="ng-page">1–100 / 1874</span>
+        <button class="btn icon" type="button" data-action="ng-next" id="ng-next" aria-label="下一页题号">→</button>
+        <button class="btn" type="button" data-action="ng-cur">跳至当前题</button>
+      </div>
     </div>
 
     <div class="mobilenav">
@@ -151,6 +158,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/site.js?v=2"></script>
-<script src="assets/exam.js?v=1"></script>
+<script src="assets/exam.js?v=2"></script>
 </body>
 </html>

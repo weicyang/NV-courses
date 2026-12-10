@@ -194,17 +194,28 @@ def main():
     print("percert", dict(percert))
     print("topics", dict(topic_counts))
 
-    # per-cert split (lazy/parallel load) + index without questions
+    # per-cert split (lazy/parallel load) + index without questions.
+    # Big certs are chunked so the page can ingest and render part-by-part
+    # instead of waiting for one multi-MB download.
     split_dir = os.path.join(DATA, "exam")
     os.makedirs(split_dir, exist_ok=True)
     index = dict(meta); index["files"] = {}
+    PART_MAX = 450
     for c in percert:
         cq = [q for q in questions if q["cert"] == c]
-        fn = "%s.json" % c
-        b2 = json.dumps({"cert": c, "count": len(cq), "questions": cq}, ensure_ascii=False, separators=(",", ":"))
-        open(os.path.join(split_dir, fn), "w", encoding="utf-8", newline="\n").write(b2)
-        index["files"][c] = {"file": "exam/" + fn, "count": len(cq), "bytes": len(b2.encode("utf-8"))}
-        print("  exam/%s bytes %d (%d q)" % (fn, len(b2.encode("utf-8")), len(cq)))
+        chunks = [cq[i:i + PART_MAX] for i in range(0, len(cq), PART_MAX)]
+        parts = []
+        for pi, chunk in enumerate(chunks):
+            fn = "%s.json" % c if len(chunks) == 1 else "%s.p%d.json" % (c, pi + 1)
+            b2 = json.dumps({"cert": c, "count": len(chunk), "questions": chunk}, ensure_ascii=False, separators=(",", ":"))
+            open(os.path.join(split_dir, fn), "w", encoding="utf-8", newline="\n").write(b2)
+            parts.append({"file": "exam/" + fn, "count": len(chunk), "bytes": len(b2.encode("utf-8"))})
+            print("  exam/%s bytes %d (%d q)" % (fn, len(b2.encode("utf-8")), len(chunk)))
+        if len(chunks) > 1:
+            stale = os.path.join(split_dir, "%s.json" % c)
+            if os.path.exists(stale):
+                os.remove(stale)
+        index["files"][c] = {"parts": parts, "count": len(cq), "bytes": sum(p["bytes"] for p in parts)}
     ib = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(DATA, "exam_index.json"), "w", encoding="utf-8", newline="\n").write(ib)
     print("exam_index.json bytes:", len(ib.encode("utf-8")))
