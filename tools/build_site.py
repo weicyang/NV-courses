@@ -132,18 +132,19 @@ def card_html(c, cats):
          alias_html, esc(c['summary'] or ''), meta_badges(c))
 
 
-def topbar(root=''):
+def topbar(root='', exam=False):
     prefix = '' if root == '' else root
+    exam_link = '<a href="%sexam.html">在线做题</a>' % prefix if exam else ''
     return (
         '<header class="top">'
         '<a class="brand" href="%sindex.html"><b></b>NVIDIA DLI <span>课程地图</span></a>'
         '<nav><a href="%sindex.html#catalog">全部课程</a><a href="%sindex.html#directions">学习路径</a>'
         '<a href="%sindex.html#paths">选课路线</a><a href="%sindex.html#extra">目录外课程</a>'
-        '<a href="%sindex.html#notes">数据说明</a></nav>'
+        '<a href="%sindex.html#notes">数据说明</a>%s</nav>'
         '<div class="top-actions"><span class="search-chip">/ 搜索</span>'
         '<button class="icon-btn" data-theme-toggle type="button">☾ 深色</button></div>'
         '</header>'
-    ) % (prefix, prefix, prefix, prefix, prefix, prefix)
+    ) % (prefix, prefix, prefix, prefix, prefix, prefix, exam_link)
 
 
 def footer():
@@ -363,7 +364,7 @@ def build_index(data, cats, order, by_code, extras):
     )
 
     body = (
-        topbar() +
+        topbar(exam=True) +
         '<aside class="page-nav"><a href="#overview" class="active">概览</a><a href="#directions">学习路径</a>'
         '<a href="#catalog">全部课程</a><a href="#paths">选课路线</a><a href="#extra">目录外课程</a>'
         '<a href="#notes">数据说明</a></aside>'
@@ -376,7 +377,7 @@ def build_index(data, cats, order, by_code, extras):
         '每门课程都有独立详情页，内容整理自 DLI 官方课程页，并标注官方中文、英文摘译或已下架状态。'
         '官方目录之外另有 %d 门未列入目录、不进站内搜索索引、仅直链可达的课程，单独列在选课路线之后。</p>'
         '<div class="stats">%s</div>'
-        '<div class="quick-links"><a href="#catalog">浏览 %d 门课程</a><a href="#paths">查看选课路线</a>'
+        '<div class="quick-links"><a class="exam-link" href="exam.html">✎ 在线做题 · 1874 题</a><a href="#catalog">浏览 %d 门课程</a><a href="#paths">查看选课路线</a>'
         '<a href="#extra">目录外 %d 门课程</a>'
         '<a class="export-link" href="downloads/nv-dli-courses.xlsx?v=2" download>导出课程清单 Excel</a>'
         '<a href="#notes">查看数据说明</a></div>'
