@@ -148,6 +148,7 @@
         loadState();
         bind();
         buildFilters();
+        buildGlossary();
         if (window.matchMedia("(max-width: 1080px)").matches) {
           $("deck").classList.add("collapsed");
           $("deck-toggle").setAttribute("aria-expanded", "false");
@@ -164,6 +165,25 @@
   }
 
   /* ---------- filters UI ---------- */
+  var CERT_EN = {
+    "NCA-GENL": "NVIDIA-Certified Associate: Generative AI LLMs",
+    "NCA-GENM": "NVIDIA-Certified Associate: Multimodal Generative AI",
+    "NCA-AMAD": "NVIDIA-Certified Associate: AI Model and Application Development",
+    "NCP-AAI": "NVIDIA-Certified Professional: Agentic AI",
+    "NCP-GENL": "NVIDIA-Certified Professional: Generative AI LLMs"
+  };
+  function buildGlossary() {
+    var host = $("glossary-certs");
+    if (!host) return;
+    host.innerHTML = meta.certs.map(function (c) {
+      var en = CERT_EN[c.id] || "";
+      var zh = c.label.split("· ")[1] || c.label;
+      if (zh.slice(-c.level.length) === c.level) zh = zh.slice(0, -c.level.length).trim();
+      return '<div class="gl-row" title="' + esc(en) + '"><span class="gl-code">' + esc(c.id) + '</span><div><b>'
+        + esc(en.replace(/^NVIDIA-Certified (Associate|Professional): /, "")) + '</b><span>'
+        + esc(zh) + " · " + esc(c.level) + " · " + c.count + " 题</span></div></div>";
+    }).join("");
+  }
   function pill(kind, val, label, count, extra) {
     return '<button type="button" class="pill' + (extra ? " " + extra : "") + (state.filters[kind] === val ? " on" : "") + '" data-kind="' + kind + '" data-val="' + esc(val) + '">' + esc(label) + (count != null ? '<span class="c">' + count + '</span>' : "") + '</button>';
   }
@@ -174,6 +194,7 @@
     var ch = pill("cert", "all", "全部", meta.total);
     meta.certs.forEach(function (c) { ch += pill("cert", c.id, c.id, c.count); });
     $("f-cert").innerHTML = ch;
+    document.querySelectorAll("#f-cert .pill").forEach(function (p) { if (CERT_EN[p.dataset.val]) p.title = CERT_EN[p.dataset.val]; });
     var tp = pill("topic", "all", "全部", meta.total);
     meta.topics.forEach(function (t) { tp += pill("topic", t.id, t.id, t.count, "topic"); });
     $("f-topic").innerHTML = tp;
@@ -484,6 +505,7 @@
       case "ng-prev": if (navPage > 0) { navPage--; buildNav(); } break;
       case "ng-next": if ((navPage + 1) * NG_PAGE < filtered.length) { navPage++; buildNav(); } break;
       case "ng-cur": navPage = Math.floor(cur / NG_PAGE); buildNav(); updateNavActive(); break;
+      case "glossary": var g = $("glossary"); g.hidden = !g.hidden; el.setAttribute("aria-expanded", String(!g.hidden)); el.classList.toggle("on", !g.hidden); break;
       case "deck": var d = $("deck"); d.classList.toggle("collapsed"); el.setAttribute("aria-expanded", String(!d.classList.contains("collapsed"))); break;
     }
   }

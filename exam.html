@@ -8,7 +8,7 @@
 <meta name="description" content="NVIDIA AI 应用认证社区回忆·模拟题在线练习：1874 题全中文，即时判分、解析、收藏、错题本、进度与筛选搜索。非官方，仅供学习参考。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2376b900'/%3E%3Cpath d='M7 22V10h3.2l6 8.1V10H19v12h-3.2l-6-8.1V22z' fill='%2312110f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/exam.css?v=2">
+<link rel="stylesheet" href="assets/exam.css?v=3">
 </head>
 <body>
 <div class="ambient" aria-hidden="true"></div>
@@ -72,8 +72,29 @@
           <div class="pills" id="f-level"></div>
         </div>
         <div class="fgroup">
-          <div class="flabel"><span class="k">02</span> 认证</div>
+          <div class="flabel"><span class="k">02</span> 认证
+            <button class="info-btn" id="glossary-toggle" type="button" data-action="glossary" aria-expanded="false" aria-controls="glossary">? 代码释义</button>
+          </div>
           <div class="pills" id="f-cert"></div>
+          <div class="glossary" id="glossary" hidden>
+            <div class="gl-sec">
+              <h5>前缀 · 认证级别</h5>
+              <div class="gl-row"><span class="gl-code">NCA</span><div><b>NVIDIA-Certified Associate</b><span>助理级（入门）· 官方考试 60 分钟</span></div></div>
+              <div class="gl-row"><span class="gl-code">NCP</span><div><b>NVIDIA-Certified Professional</b><span>专业级（中级）· 官方考试 120 分钟</span></div></div>
+            </div>
+            <div class="gl-sec">
+              <h5>后缀 · 考试方向</h5>
+              <div class="gl-row"><span class="gl-code">GENL</span><div><b>Generative AI LLMs</b><span>生成式 AI 与大语言模型</span></div></div>
+              <div class="gl-row"><span class="gl-code">GENM</span><div><b>Multimodal Generative AI</b><span>多模态生成式 AI</span></div></div>
+              <div class="gl-row"><span class="gl-code">AMAD</span><div><b>AI Model and Application Development</b><span>AI 模型与应用开发</span></div></div>
+              <div class="gl-row"><span class="gl-code">AAI</span><div><b>Agentic AI</b><span>代理式 AI（智能体）</span></div></div>
+            </div>
+            <div class="gl-sec">
+              <h5>本题库科目</h5>
+              <div id="glossary-certs"></div>
+            </div>
+            <p class="gl-note">代码对照 <a href="https://www.nvidia.cn/training/certification/" target="_blank" rel="noopener">NVIDIA 官方认证科目</a>；本题库为社区回忆·模拟，仅供学习参考。</p>
+          </div>
         </div>
         <div class="fgroup">
           <div class="flabel"><span class="k">03</span> 主题</div>
@@ -158,6 +179,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/site.js?v=2"></script>
-<script src="assets/exam.js?v=2"></script>
+<script src="assets/exam.js?v=3"></script>
 </body>
 </html>
