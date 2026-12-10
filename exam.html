@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<script id="lec-theme-early">(function(){try{var s=localStorage.getItem("lec-theme");if(s==="dark"||(!s&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>在线做题 · NVIDIA AI 应用认证练习（1874 题）</title>
+<meta name="description" content="NVIDIA AI 应用认证社区回忆·模拟题在线练习：1874 题全中文，即时判分、解析、收藏、错题本、进度与筛选搜索。非官方，仅供学习参考。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2376b900'/%3E%3Cpath d='M7 22V10h3.2l6 8.1V10H19v12h-3.2l-6-8.1V22z' fill='%2312110f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/exam.css?v=1">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="index.html"><b></b>NVIDIA DLI <span>在线做题</span></a>
+  <nav>
+    <a href="index.html">返回课程地图</a>
+    <a href="#practice" data-view="all">练习</a>
+    <a href="#practice" data-view="wrong">错题本</a>
+    <a href="#practice" data-view="star">收藏</a>
+  </nav>
+  <div class="top-actions">
+    <span class="search-chip">/ 搜索</span>
+    <button class="icon-btn" data-theme-toggle type="button">☾ 深色</button>
+  </div>
+</header>
+
+<div class="ribbon" id="ribbon">
+  <span class="dot" aria-hidden="true"></span>
+  <span><b>非官方社区回忆·模拟题</b>，仅供学习参考，不代表 NVIDIA 官方考题；题目版权归原作者/来源站点所有，答案与解析为社区共识或本站摘译，请以 NVIDIA 官方认证大纲为准。</span>
+  <button class="ribbon-x" id="ribbon-x" data-action="ribbon" type="button" aria-label="收起免责声明">收起</button>
+</div>
+
+<main class="exam-shell" id="practice">
+  <!-- ===== control deck ===== -->
+  <aside class="deck" id="deck">
+    <button class="deck-toggle" id="deck-toggle" data-action="deck" type="button" aria-expanded="true">
+      <span>🎛 筛选与进度</span><span class="chev">▾</span>
+    </button>
+    <div class="deck-body" id="deck-body">
+
+      <div class="panel">
+        <div class="panel-h"><span class="pin">◉</span> 练习视图</div>
+        <div class="seg" id="seg">
+          <button type="button" data-view="all" class="on"><span class="n" id="seg-all">0</span>全部</button>
+          <button type="button" data-view="wrong"><span class="n" id="seg-wrong">0</span>错题本</button>
+          <button type="button" data-view="star"><span class="n" id="seg-star">0</span>收藏</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-h"><span class="pin">◉</span> 总进度</div>
+        <div class="prog-top">
+          <div class="big"><span id="prog-done">0</span><small> / <span id="prog-total">1874</span> 已答</small></div>
+          <div class="acc">正确率<b id="prog-acc">—</b></div>
+        </div>
+        <div class="bar"><i id="prog-bar"></i></div>
+        <div class="prog-legend">
+          <span><i class="swatch sw-ok"></i>对 <b id="lg-ok">0</b></span>
+          <span><i class="swatch sw-bad"></i>错 <b id="lg-bad">0</b></span>
+          <span><i class="swatch sw-star"></i>收藏 <b id="lg-star">0</b></span>
+          <span><i class="swatch sw-todo"></i>未做 <b id="lg-todo">0</b></span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-h"><span class="pin">◉</span> 筛选</div>
+        <div class="fgroup">
+          <div class="flabel"><span class="k">01</span> 级别</div>
+          <div class="pills" id="f-level"></div>
+        </div>
+        <div class="fgroup">
+          <div class="flabel"><span class="k">02</span> 认证</div>
+          <div class="pills" id="f-cert"></div>
+        </div>
+        <div class="fgroup">
+          <div class="flabel"><span class="k">03</span> 主题</div>
+          <div class="pills" id="f-topic"></div>
+        </div>
+        <div class="fgroup">
+          <div class="flabel"><span class="k">04</span> 题型</div>
+          <div class="pills" id="f-type"></div>
+        </div>
+        <div class="fgroup">
+          <div class="flabel"><span class="k">05</span> 关键词</div>
+          <div class="search" id="search-wrap">
+            <span class="ico">⌕</span>
+            <input id="search" type="search" placeholder="搜索题干 / 选项 / 解析…（/ 聚焦）" autocomplete="off">
+            <button class="clr" id="search-clear" data-action="clear-search" type="button" aria-label="清空搜索">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-h"><span class="pin">◉</span> 我的记录</div>
+        <div class="mini">
+          <div class="tile star"><b id="mini-star">0</b><span>收藏题</span></div>
+          <div class="tile bad"><b id="mini-bad">0</b><span>错题本</span></div>
+        </div>
+        <button class="btn-reset" id="reset" data-action="reset" type="button">重置全部练习进度</button>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- ===== stage ===== -->
+  <section class="stage">
+    <div class="stage-bar">
+      <div class="count">显示 <b id="count-shown">0</b> / <span id="count-total">1874</span> 题</div>
+      <div class="spacer"></div>
+      <div class="navbtns">
+        <button class="btn icon" id="prev" type="button" data-action="prev" aria-label="上一题">←<span class="lbl"> 上一题</span></button>
+        <span class="idx" id="idx-label">0 / 0</span>
+        <button class="btn icon" id="next" type="button" data-action="next" aria-label="下一题"><span class="lbl">下一题 </span>→</button>
+        <button class="btn icon star" id="star" type="button" data-action="star" aria-label="收藏本题">☆</button>
+      </div>
+    </div>
+
+    <div id="card-host">
+      <div class="loading"><div class="spinner"></div><div>正在加载题库…</div></div>
+    </div>
+
+    <div class="navgrid-wrap" id="navgrid-wrap" hidden>
+      <div class="navgrid-h">
+        <span>题号导航</span>
+        <div class="lg">
+          <span><i class="swatch sw-todo"></i>未做</span>
+          <span><i class="swatch sw-ok"></i>答对</span>
+          <span><i class="swatch sw-bad"></i>答错</span>
+          <span><i class="swatch sw-star"></i>收藏</span>
+        </div>
+      </div>
+      <div class="navgrid" id="navgrid"></div>
+    </div>
+
+    <div class="mobilenav">
+      <button class="btn" type="button" data-action="prev">← 上一题</button>
+      <span class="idx" id="idx-label-m">0 / 0</span>
+      <button class="btn primary" type="button" data-action="next">下一题 →</button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>本站为非官方的课程导览与练习工具，题库为社区回忆·模拟题，仅供学习参考，不代表 NVIDIA 官方考题；题目版权归原作者/来源站点所有，课程名称与大纲版权归 NVIDIA 所有。</p>
+  <p>内容整理日期 2026-12-10 · 官方入口 <a href="https://www.nvidia.cn/training/" target="_blank" rel="noopener">nvidia.cn/training</a> · <a href="https://learn.nvidia.com/courses" target="_blank" rel="noopener">learn.nvidia.com/courses</a> · <a href="index.html">返回课程地图</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/site.js?v=2"></script>
+<script src="assets/exam.js?v=1"></script>
+</body>
+</html>

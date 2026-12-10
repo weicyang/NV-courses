@@ -13,6 +13,10 @@
 - `tools/extra_meta.json`、`tools/extra_cache/` — 目录外课程的官方 API 元数据快照
 - `tools/` — 数据抓取、解析与站点生成脚本
 - `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮、目录外类型切换）
+- `exam.html` — 在线做题页（练习模式）：1874 题全中文，即时判分 / 解析 / 收藏 / 错题本 / 进度 / 筛选搜索
+- `assets/exam.css`、`assets/exam.js` — 做题页样式（暖纸 + NVIDIA 绿）与原生 JS 练习引擎（localStorage 持久化）
+- `data/exam.json` — 题库完整数据（1874 题，单文件）；`data/exam_index.json` + `data/exam/<cert>.json` — 按认证拆分的懒加载版本（做题页实际加载）
+- `tools/build_exam.py` — 从 `D:\exam\NV-AI应用考题库\中文分类题库` 构建做题数据（可用 `NV_BANK` 环境变量或首个参数覆盖题库路径）
 
 ## 本地预览
 
@@ -27,7 +31,21 @@ python -m http.server 8000
 python tools/build_data.py   # 需要 tools/cache/ 中的官方 API 缓存
 python tools/build_site.py
 python tools/build_excel.py  # 重新生成 downloads/nv-dli-courses.xlsx
+python tools/build_exam.py   # 重新生成 data/exam.json + data/exam/*.json（需访问题库源目录）
 ```
+
+## 在线做题（练习模式）
+
+`exam.html`（线上 `/NV-courses/exam.html`）从首页顶部导航「在线做题」与 hero 快捷链接进入。首版为**练习模式**：
+
+- 单选即点即判、多选「提交本题」后判分；答对绿、答错红并高亮正确项；有解析则展示，无解析显示「本题暂无解析，正确答案已高亮」（不编造）。
+- 开放题「显示参考要点」后自评「已掌握 / 待复习」，待复习自动入错题本。
+- 收藏 ★、错题本（答错自动收入、重答正确自动移出）、题号导航网格、总进度与正确率、上一题 / 下一题。
+- 筛选：级别 / 认证 / 主题（12 类）/ 题型 + 关键词搜索（`/` 聚焦、`Esc` 清空）；快捷键 `1–5` 选项、`←/→` 翻题、`Enter` 提交、`B` 收藏。
+- 进度 / 收藏 / 错题本存于浏览器 localStorage，刷新后保留；支持深色模式与移动端布局。
+- **限时模拟考模式留待后续**。
+
+题库源为社区回忆·模拟题（非官方），中文翻译与解析回填脚本见题库工程 `D:\exam\NV-AI应用考题库`（`extract_remaining.py` / `assemble_remaining.py` / `backfill_align.py` / `backfill_insert.py` / `verify_zh.py`）。页面顶部常驻免责声明：仅供学习参考，不代表 NVIDIA 官方考题，版权归原作者/来源站点所有。
 
 ## 部署
 

@@ -121,6 +121,9 @@ button, input { font: inherit; color: inherit; }
 .quick-links a.export-link:hover { background: color-mix(in srgb, var(--accent) 88%, #000); color: #fffdf8; }
 html.dark .quick-links a.export-link { color: #12110f; }
 html.dark .quick-links a.export-link:hover { color: #12110f; }
+.quick-links a.exam-link { background: linear-gradient(135deg, #76b900, #4f7d00); border-color: transparent; color: #10240a; font-weight: 650; box-shadow: 0 6px 18px -8px rgba(118, 185, 0, .55); }
+.quick-links a.exam-link:hover { color: #10240a; filter: brightness(1.06); border-color: transparent; transform: translateY(-1px); }
+html.dark .quick-links a.exam-link { background: linear-gradient(135deg, #93d800, #6fa300); color: #10240a; }
 
 .official-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line-2); }
 .official-label { font-size: 12px; color: var(--ink-3); margin-right: 2px; }
