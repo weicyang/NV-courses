@@ -115,8 +115,11 @@ button, input { font: inherit; color: inherit; }
 .stat span { font-size: 12px; color: var(--ink-3); }
 
 .quick-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+@media (min-width: 1000px) { .hero .quick-links { width: 940px; max-width: none; } }
 .quick-links a { font-size: 13px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--ink-2); transition: border-color .15s, color .15s, transform .15s; }
 .quick-links a:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.quick-links a.pdf-link { border-color: color-mix(in srgb, var(--accent) 45%, var(--line-2)); color: var(--accent); font-weight: 600; }
+.quick-links a.pdf-link:hover { background: color-mix(in srgb, var(--accent) 10%, var(--bg-2)); }
 .quick-links a.export-link { background: var(--accent); border-color: var(--accent); color: #fffdf8; font-weight: 600; }
 .quick-links a.export-link:hover { background: color-mix(in srgb, var(--accent) 88%, #000); color: #fffdf8; }
 html.dark .quick-links a.export-link { color: #12110f; }
