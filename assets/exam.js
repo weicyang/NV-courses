@@ -92,6 +92,11 @@
       chip.hidden = loaded >= meta.total;
       chip.textContent = "加载中 " + loaded + " / " + meta.total;
     }
+    var dl = $("bank-download"), hint = $("dl-hint");
+    if (dl) dl.disabled = loaded < meta.total;
+    if (hint) hint.textContent = loaded < meta.total
+      ? "加载中 " + loaded + " / " + meta.total + "…"
+      : meta.certs.length + " 科目 · " + meta.total + " 题 · JSON + Markdown + 说明";
   }
   function failLoad(err) {
     if (!questions.length) {
@@ -479,6 +484,131 @@
     });
   }
 
+  /* ---------- bank zip export (no deps; deflate-raw when available, store fallback) ---------- */
+  var CRC_T = (function () {
+    var t = new Uint32Array(256);
+    for (var n = 0; n < 256; n++) {
+      var c = n;
+      for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+      t[n] = c >>> 0;
+    }
+    return t;
+  })();
+  function crc32(u8) {
+    var c = 0xFFFFFFFF;
+    for (var i = 0; i < u8.length; i++) c = CRC_T[(c ^ u8[i]) & 0xFF] ^ (c >>> 8);
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  }
+  function dosDateTime(d) {
+    return {
+      time: (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1),
+      date: ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate()
+    };
+  }
+  function deflateRaw(u8) {
+    if (typeof CompressionStream === "undefined") return Promise.resolve(null);
+    try {
+      var stream = new Blob([u8]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+      return new Response(stream).arrayBuffer().then(function (buf) { return new Uint8Array(buf); })
+        .catch(function () { return null; });
+    } catch (e) { return Promise.resolve(null); }
+  }
+  function buildZip(entries) {
+    var now = dosDateTime(new Date());
+    var enc = new TextEncoder();
+    return Promise.all(entries.map(function (en) {
+      var data = typeof en.data === "string" ? enc.encode(en.data) : en.data;
+      return deflateRaw(data).then(function (comp) {
+        var useDeflate = comp && comp.length < data.length;
+        return { name: enc.encode(en.name), data: data, payload: useDeflate ? comp : data, method: useDeflate ? 8 : 0, crc: crc32(data) };
+      });
+    })).then(function (files) {
+      var chunks = [], central = [], offset = 0;
+      files.forEach(function (f) {
+        var lh = new DataView(new ArrayBuffer(30));
+        lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true);
+        lh.setUint16(8, f.method, true); lh.setUint16(10, now.time, true); lh.setUint16(12, now.date, true);
+        lh.setUint32(14, f.crc, true); lh.setUint32(18, f.payload.length, true); lh.setUint32(22, f.data.length, true);
+        lh.setUint16(26, f.name.length, true); lh.setUint16(28, 0, true);
+        chunks.push(new Uint8Array(lh.buffer), f.name, f.payload);
+        var ch = new DataView(new ArrayBuffer(46));
+        ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true);
+        ch.setUint16(10, f.method, true); ch.setUint16(12, now.time, true); ch.setUint16(14, now.date, true);
+        ch.setUint32(16, f.crc, true); ch.setUint32(20, f.payload.length, true); ch.setUint32(24, f.data.length, true);
+        ch.setUint16(28, f.name.length, true);
+        ch.setUint32(42, offset, true);
+        central.push(new Uint8Array(ch.buffer), f.name);
+        offset += 30 + f.name.length + f.payload.length;
+      });
+      var cdSize = central.reduce(function (s, c) { return s + c.length; }, 0);
+      var eo = new DataView(new ArrayBuffer(22));
+      eo.setUint32(0, 0x06054b50, true); eo.setUint16(8, files.length, true); eo.setUint16(10, files.length, true);
+      eo.setUint32(12, cdSize, true); eo.setUint32(16, offset, true);
+      return new Blob(chunks.concat(central, [new Uint8Array(eo.buffer)]), { type: "application/zip" });
+    });
+  }
+  function bankMarkdown(c, qs) {
+    var h = "# " + c.label + "\n\n> 非官方社区回忆·模拟题，仅供学习参考；科目代码对照 NVIDIA 官方认证。\n\n";
+    qs.forEach(function (q, i) {
+      h += "### " + (i + 1) + ". [" + q.topic + "] " + q.stem + "\n";
+      if (q.type === "open") {
+        h += "参考要点：\n" + q.reference_points.map(function (r) { return "- " + r; }).join("\n") + "\n\n";
+      } else {
+        h += q.options.map(function (o) { return "- " + o.key + ". " + o.text; }).join("\n") + "\n";
+        h += "答案：" + q.answer.join("、") + "\n";
+        h += (q.explanation ? "解析：" + q.explanation : "解析：（暂无）") + "\n\n";
+      }
+    });
+    return h;
+  }
+  function bankReadme() {
+    var L = [];
+    L.push("NVIDIA AI 应用认证 · 社区题库打包");
+    L.push("生成日期：" + meta.generated + "　总计 " + meta.total + " 题（单选 " + meta.counts.single + " / 多选 " + meta.counts.multi + " / 开放 " + meta.counts.open + "；带解析 " + meta.counts.with_explanation + "）");
+    L.push("");
+    L.push("科目与代码释义：");
+    L.push("  NCA = NVIDIA-Certified Associate（助理级·入门）；NCP = NVIDIA-Certified Professional（专业级·中级）");
+    L.push("  GENL = Generative AI LLMs；GENM = Multimodal Generative AI；AMAD = AI Model and Application Development；AAI = Agentic AI");
+    meta.certs.forEach(function (c) {
+      L.push("  " + c.id + "　" + (CERT_EN[c.id] || "") + "　" + c.level + "　" + c.count + " 题");
+    });
+    L.push("");
+    L.push("文件说明：json/ 每科目一个 JSON（cert/count/questions）；md/ 每科目一个可读 Markdown（题干/选项/答案/解析）；exam_index.json 为索引与计数。");
+    L.push("");
+    L.push("免责声明：" + meta.disclaimer);
+    L.push("官方认证：https://www.nvidia.cn/training/certification/");
+    L.push("在线练习：https://weicyang.github.io/NV-courses/exam.html");
+    return L.join("\n") + "\n";
+  }
+  function downloadBank() {
+    if (loaded < meta.total) { toast("题库仍在加载，请稍候…"); return; }
+    var btn = $("bank-download");
+    btn.disabled = true; btn.textContent = "… 打包中";
+    setTimeout(function () {
+      var entries = [
+        { name: "nv-exam-bank/README.txt", data: bankReadme() },
+        { name: "nv-exam-bank/exam_index.json", data: JSON.stringify(meta) }
+      ];
+      meta.certs.forEach(function (c) {
+        var qs = questions.filter(function (q) { return q.cert === c.id; });
+        entries.push({ name: "nv-exam-bank/json/" + c.id + ".json", data: JSON.stringify({ cert: c.id, count: qs.length, questions: qs }) });
+        entries.push({ name: "nv-exam-bank/md/" + c.id + ".md", data: bankMarkdown(c, qs) });
+      });
+      buildZip(entries).then(function (blob) {
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url; a.download = "nv-exam-bank-" + meta.generated.replace(/-/g, "") + ".zip";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        toast("已开始下载题库包（约 " + (blob.size / 1048576).toFixed(1) + " MB）");
+      }).catch(function (e) {
+        toast("打包失败：" + e.message);
+      }).then(function () {
+        btn.disabled = false; btn.textContent = "⬇ 下载题库 ZIP";
+      });
+    }, 30);
+  }
+
   /* ---------- toast ---------- */
   function toast(msg, undo) {
     var t = $("toast");
@@ -506,6 +636,7 @@
       case "ng-next": if ((navPage + 1) * NG_PAGE < filtered.length) { navPage++; buildNav(); } break;
       case "ng-cur": navPage = Math.floor(cur / NG_PAGE); buildNav(); updateNavActive(); break;
       case "glossary": var g = $("glossary"); g.hidden = !g.hidden; el.setAttribute("aria-expanded", String(!g.hidden)); el.classList.toggle("on", !g.hidden); break;
+      case "download-bank": downloadBank(); break;
       case "deck": var d = $("deck"); d.classList.toggle("collapsed"); el.setAttribute("aria-expanded", String(!d.classList.contains("collapsed"))); break;
     }
   }
