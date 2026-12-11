@@ -1,0 +1,97 @@
+{
+  "generated": "2026-12-12",
+  "groups": [
+    {
+      "id": "certification",
+      "name": "认证学习路径",
+      "desc": "按 NVIDIA 官方认证分级整理：助理级认证 3 项、专业级认证 2 项；每项认证列出官方推荐课程，课程链接到本站详情页。",
+      "paths": [
+        {
+          "name": "助理级认证",
+          "desc": "Associate 级认证，验证生成式 AI、多模态与 AI 应用开发的基础技能。",
+          "official": "https://www.nvidia.cn/training/certification/",
+          "link_label": "官方认证",
+          "subs": [
+            {
+              "name": "NVIDIA 认证助理——生成式 AI 大语言模型",
+              "courses": ["C-FX-01", "C-FX-09"]
+            },
+            {
+              "name": "NVIDIA 认证助理——生成式 AI 多模态",
+              "courses": ["C-FX-01", "C-FX-17"]
+            },
+            {
+              "name": "NVIDIA 认证助理——AI 模型与应用开发",
+              "courses": ["C-FX-30"]
+            }
+          ]
+        },
+        {
+          "name": "专业级认证",
+          "desc": "Professional 级认证，验证设计、构建、部署与优化生成式 AI / 代理式 AI 方案的能力。",
+          "official": "https://www.nvidia.cn/training/certification/",
+          "link_label": "官方认证",
+          "subs": [
+            {
+              "name": "NVIDIA 认证专业人士——生成式 AI 大语言模型",
+              "courses": ["C-FX-15", "C-FX-26", "C-FX-09", "C-FX-18", "C-FX-25", "S-AC-03"]
+            },
+            {
+              "name": "NVIDIA 认证专业人士——代理式 AI",
+              "courses": ["C-FX-15", "S-FX-32", "C-FX-25", "C-FX-26", "C-FX-18"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "name": "按主题划分的学习路径",
+      "desc": "按技术领域组织的 7 条培训路径，从数据科学、深度学习到机器人、OpenUSD 与加速计算。",
+      "paths": [
+        {
+          "name": "加速数据科学学习路径",
+          "desc": "了解如何使用热门 Python 库和必备工具加速工作流。",
+          "official": "https://www.nvidia.cn/training/learning-path/accelerated-data-science/",
+          "courses": ["S-DS-01", "S-DS-04", "S-DS-05", "S-FX-01", "S-DS-06", "T-DS-03", "S-FX-09", "S-FX-27", "S-DS-02", "C-DS-04", "S-FX-08", "S-FX-16", "S-DS-07", "S-DS-08", "S-DS-03", "S-HX-05"]
+        },
+        {
+          "name": "深度学习学习路径",
+          "desc": "系统掌握模型训练、数据优化与 GPU 规模化加速的实操技能，具备在多种环境中部署模型的能力。",
+          "official": "https://www.nvidia.cn/training/learning-path/deep-learning/",
+          "courses": ["T-FX-01", "S-FX-01", "S-FX-05", "S-ES-01", "S-FX-31", "S-IV-01", "S-HX-02", "C-TC-01", "S-RX-02", "S-FX-30", "S-DS-03", "S-FX-28", "S-FX-29", "S-FX-08", "S-FX-04"]
+        },
+        {
+          "name": "生成式 AI 与大语言模型 (LLM) 学习路径",
+          "desc": "提升您在生成式 AI 和大语言模型 (LLM) 方面不同领域的开发技能。",
+          "official": "https://www.nvidia.cn/training/learning-path/generative-ai-llm/",
+          "courses": ["S-FX-16", "S-FX-23", "S-FX-15", "S-FX-19", "S-FX-20", "S-FX-18", "S-FX-12", "S-FX-26", "S-FX-01", "S-FX-08", "S-FX-09", "S-FX-07", "S-FX-14"]
+        },
+        {
+          "name": "数字孪生学习路径",
+          "desc": "学习 OpenUSD 数字孪生应用与工作流开发的核心概念，为物理 AI 时代做好准备。",
+          "official": "https://www.nvidia.cn/training/learning-path/digital-twins/",
+          "courses": ["S-OV-15", "S-OV-11", "S-OV-16", "S-OV-13", "S-OV-43", "S-OV-49", "S-OV-25", "S-OV-33", "S-OV-26", "S-OV-42"]
+        },
+        {
+          "name": "机器人开发学习路径",
+          "desc": "掌握机器人仿真、机器人操作系统 (ROS) 和机器人学习方面的必要基础知识。",
+          "official": "https://www.nvidia.cn/training/learning-path/robotics/",
+          "courses": ["S-OV-35", "S-OV-42", "S-OV-27", "S-OV-29", "S-OV-30", "S-OV-31", "S-OV-32", "S-OV-38", "S-OV-37", "S-OV-39", "S-OV-36", "S-OV-28", "S-OV-46", "S-OV-47", "S-OV-34", "S-OV-41", "S-OV-52"]
+        },
+        {
+          "name": "OpenUSD 学习路径",
+          "desc": "加速 OpenUSD 工作流，面向开发者和从事 3D 相关专业人士的免费课程。",
+          "official": "https://docs.nvidia.com/learn-openusd/latest/index.html",
+          "courses": ["S-OV-15", "S-OV-55", "S-OV-17", "S-OV-19", "S-OV-20", "S-OV-21", "S-OV-22", "S-OV-24", "S-OV-25", "S-OV-33", "S-OV-54", "S-OV-56"]
+        },
+        {
+          "name": "加速计算学习路径",
+          "desc": "学习利用 GPU 实现加速计算，涵盖并行编程、性能优化和高效部署。",
+          "official": "https://www.nvidia.cn/training/learning-path/accelerated-computing/",
+          "courses": ["T-AC-01", "S-AC-04", "S-AC-10", "S-AC-08", "S-AC-09", "S-AC-03", "S-AC-13", "S-AC-14"]
+        }
+      ]
+    }
+  ]
+}
