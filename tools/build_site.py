@@ -297,7 +297,13 @@ def lp_ext_chip(ext):
             % (esc(ext['url']), esc(ext['name']), esc(ext['name']), esc(tag)))
 
 
-def lp_course_list(codes, index, external=()):
+def lp_soon_chip(item):
+    return ('<span class="lp-course lp-soon" title="%s">'
+            '<span>%s</span><code>即将上线</code></span>'
+            % (esc(item['desc']), esc(item['name'])))
+
+
+def lp_course_list(codes, index, external=(), upcoming=()):
     chips, missing = [], []
     for code in codes:
         entry = index.get(code.upper())
@@ -306,11 +312,13 @@ def lp_course_list(codes, index, external=()):
         else:
             missing.append(code)
     chips.extend(lp_ext_chip(ext) for ext in external)
+    n = len(chips)
+    chips.extend(lp_soon_chip(item) for item in upcoming)
     html = '<div class="lp-courses">%s</div>' % ''.join(chips) if chips else ''
     if missing:
         html += ('<p class="lp-gap">另有 %d 门未收录：%s</p>'
                  % (len(missing), esc('、'.join(missing))))
-    return html, len(chips), missing
+    return html, n, missing
 
 
 def lp_path_html(path, index):
@@ -318,14 +326,21 @@ def lp_path_html(path, index):
     if path.get('subs'):
         subs = []
         for sub in path['subs']:
+            upcoming = sub.get('upcoming', [])
             body, n, miss = lp_course_list(
-                sub.get('courses', []), index, sub.get('external', []))
+                sub.get('courses', []), index, sub.get('external', []),
+                upcoming)
             resolved += n
             missing += miss
             head = '<h5>%s</h5>' % esc(sub['name'])
             if sub.get('exam'):
                 head += '<span class="lp-exam">%s</span>' % esc(sub['exam'])
-            head += '<span>%d 门</span>' % n
+            if upcoming:
+                head += ('<span>%d 门（即将上线）</span>' % len(upcoming)
+                         if n == 0 else
+                         '<span>%d 门 + %d 即将上线</span>' % (n, len(upcoming)))
+            else:
+                head += '<span>%d 门</span>' % n
             note = ('<p class="lp-gap">%s</p>' % esc(sub['note'])
                     if sub.get('note') else '')
             subs.append(
@@ -344,6 +359,9 @@ def lp_path_html(path, index):
         count = '%d 个认证 · %d 门课程（去重）' % (len(path['subs']), total)
         if missing:
             count += '（%d 门未收录）' % len(missing)
+        soon = sum(len(sub.get('upcoming', [])) for sub in path['subs'])
+        if soon:
+            count += ' · 另 %d 门即将上线' % soon
     else:
         count = '%d / %d 门' % (resolved, total) if missing else '%d 门' % resolved
     link_label = path.get('link_label', '官方路径')

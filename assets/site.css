@@ -176,6 +176,8 @@ html.dark .pdf-link { color: #12110f; }
 .lp-sub-head .lp-exam { font-size: 10px; color: var(--lp-color, var(--accent)); border: 1px solid color-mix(in srgb, var(--lp-color, var(--accent)) 35%, var(--line)); border-radius: 5px; padding: 1px 6px; white-space: nowrap; }
 .lp-sub-head::after { content: ""; height: 1px; flex: 1; background: var(--line); }
 .lp-course.lp-ext code { color: var(--lp-color, var(--accent)); }
+.lp-course.lp-soon { border-style: dashed; color: var(--ink-3); cursor: default; }
+.lp-course.lp-soon:hover { border-color: var(--line); color: var(--ink-3); background: var(--bg); }
 
 .direction-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 18px; }
 .direction { display: flex; gap: 12px; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-2); box-shadow: var(--shadow); transition: transform .15s, border-color .15s; }

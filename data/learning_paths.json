@@ -53,7 +53,11 @@
               "name": "NVIDIA 认证助理——AI 电力与散热",
               "exam": "NCA-APC · 1 小时 · $125",
               "courses": [],
-              "note": "本认证为官网认证目录新增，2026-10 中文《学习路径》PDF 尚未收录；官方推荐的自学课程（Electrical and Liquid Cooling Installation、MGX Physical Installation）尚未上线。"
+              "upcoming": [
+                {"name": "Electrical and Liquid Cooling Installation", "desc": "官方简介（摘译）：自学课程，讲解如何安全地安装、连接并启动电气与液冷硬件，重点训练危险识别与判断何时上报问题。"},
+                {"name": "MGX Physical Installation", "desc": "官方简介（摘译）：自学课程，分步指导如何完成 NVIDIA MGX 模块化系统的物理组装、上架与集成。"}
+              ],
+              "note": "本认证为官网认证目录新增，2026-10 中文《学习路径》PDF 尚未收录；下列两门官方备考自学课程在官网标注 Coming soon，尚未开放。"
             }
           ]
         },
