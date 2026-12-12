@@ -4,7 +4,7 @@
     {
       "id": "certification",
       "name": "认证学习路径",
-      "desc": "按 NVIDIA 官方认证分级整理：助理级认证 7 项、专业级认证 8 项；每项认证列出官方推荐课程，DLI 课程链接到本站详情页，Academy 课程直链官网。",
+      "desc": "按 NVIDIA 官方认证分级整理：助理级认证 7 项、专业级认证 8 项；其中 12 项与官方中文《学习路径》PDF（2026-10）一致，3 项为其后官网认证目录新增（见备注）。每项认证列出官方推荐课程，DLI 课程链接到本站详情页，Academy 课程直链官网。",
       "paths": [
         {
           "name": "助理级认证",
@@ -47,13 +47,13 @@
               "external": [
                 {"name": "Learn OpenUSD 官方免费教程", "url": "https://docs.nvidia.com/learn-openusd/latest/index.html", "tag": "免费文档"}
               ],
-              "note": "官方备考推荐为 Learn OpenUSD 免费教程各模块（Setting the Stage、Composition Arcs、Asset Structure、Data Exchange Pipelines 等）。"
+              "note": "官方备考推荐为 Learn OpenUSD 免费教程各模块（Setting the Stage、Composition Arcs、Asset Structure、Data Exchange Pipelines 等）。本认证为官网认证目录新增，2026-10 中文《学习路径》PDF 尚未收录。"
             },
             {
               "name": "NVIDIA 认证助理——AI 电力与散热",
               "exam": "NCA-APC · 1 小时 · $125",
               "courses": [],
-              "note": "官方推荐的自学课程（Electrical and Liquid Cooling Installation、MGX Physical Installation）尚未上线。"
+              "note": "本认证为官网认证目录新增，2026-10 中文《学习路径》PDF 尚未收录；官方推荐的自学课程（Electrical and Liquid Cooling Installation、MGX Physical Installation）尚未上线。"
             }
           ]
         },
@@ -107,7 +107,8 @@
               "courses": [],
               "external": [
                 {"name": "Cable Validation Tool (CVT) Fundamentals", "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15853439", "tag": "Academy 免费"}
-              ]
+              ],
+              "note": "本认证为官网认证目录新增，2026-10 中文《学习路径》PDF 尚未收录。"
             },
             {
               "name": "NVIDIA 认证专业人士——加速数据科学",
