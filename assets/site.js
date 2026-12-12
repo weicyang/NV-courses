@@ -138,3 +138,135 @@
     });
   }
 })();
+
+(function () {
+  var backdrop = document.getElementById('cert-modal');
+  var dataEl = document.getElementById('cert-data');
+  if (!backdrop || !dataEl) return;
+  var data;
+  try { data = JSON.parse(dataEl.textContent); } catch (e) { return; }
+  var body = document.getElementById('cert-modal-body');
+  var closeBtn = backdrop.querySelector('.modal-close');
+  var lastFocus = null;
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function section(title) {
+    var s = el('section', 'modal-sec');
+    s.appendChild(el('h4', null, title));
+    return s;
+  }
+
+  function render(code) {
+    var c = data.certs[code];
+    if (!c) return false;
+    body.textContent = '';
+    var head = el('div', 'modal-head');
+    var h = el('h3', null, c.name);
+    h.id = 'cert-modal-title';
+    head.appendChild(h);
+    head.appendChild(el('span', 'modal-code', code + ' · ' + c.level));
+    body.appendChild(head);
+    body.appendChild(el('p', 'modal-desc', c.desc));
+
+    var grid = el('div', 'modal-grid');
+    var rows = [
+      ['考试时长', c.exam.duration],
+      ['考试价格', c.exam.price],
+      ['题量', c.exam.questions],
+      ['考试语言', c.exam.language],
+      ['考试形式', c.exam.platform || data.common.platform]
+    ];
+    if (c.exam.lab) rows.push(['动手实验', c.exam.lab]);
+    if (c.exam.scoring) rows.push(['评分方式', c.exam.scoring]);
+    rows.forEach(function (r) {
+      var cell = el('div', 'modal-cell');
+      cell.appendChild(el('span', null, r[0]));
+      cell.appendChild(el('b', null, r[1]));
+      grid.appendChild(cell);
+    });
+    body.appendChild(grid);
+
+    if (c.prereq) {
+      var sp = section('建议基础');
+      sp.appendChild(el('p', null, c.prereq));
+      body.appendChild(sp);
+    }
+    if (c.audience || (c.roles && c.roles.length)) {
+      var sa = section('适合人群');
+      if (c.audience) sa.appendChild(el('p', null, c.audience));
+      if (c.roles && c.roles.length) {
+        var chips = el('div', 'modal-roles');
+        c.roles.forEach(function (r) { chips.appendChild(el('span', null, r)); });
+        sa.appendChild(chips);
+      }
+      body.appendChild(sa);
+    }
+    if (c.topics && c.topics.length) {
+      var st = section('考点权重');
+      var list = el('div', 'modal-topics');
+      c.topics.forEach(function (t) {
+        var row = el('div', 'modal-topic');
+        row.appendChild(el('span', 'mt-name', t.name));
+        var bar = el('span', 'mt-bar');
+        var fill = el('i');
+        fill.style.width = t.weight + '%';
+        bar.appendChild(fill);
+        row.appendChild(bar);
+        row.appendChild(el('span', 'mt-weight', t.weight + '%'));
+        list.appendChild(row);
+      });
+      st.appendChild(list);
+      if (c.topics_note) st.appendChild(el('p', 'modal-note', c.topics_note));
+      body.appendChild(st);
+    }
+    var sv = section('有效期与凭证');
+    sv.appendChild(el('p', null, data.common.validity));
+    sv.appendChild(el('p', null, data.common.credential));
+    body.appendChild(sv);
+
+    var foot = el('div', 'modal-foot');
+    var a = el('a', null, '官方认证页 ↗');
+    a.href = c.url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    foot.appendChild(a);
+    foot.appendChild(el('p', 'modal-note',
+      '信息整理摘译自 NVIDIA 官方英文认证页（页面更新于 ' + c.updated +
+      '，本站整理于 ' + data.source_date + '）；报名、价格与考试政策以官网为准。'));
+    body.appendChild(foot);
+    return true;
+  }
+
+  function open(code) {
+    if (!render(code)) return;
+    lastFocus = document.activeElement;
+    backdrop.hidden = false;
+    document.body.style.overflow = 'hidden';
+    body.scrollTop = 0;
+    closeBtn.focus();
+  }
+
+  function close() {
+    backdrop.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('[data-cert]') : null;
+    if (btn) open(btn.getAttribute('data-cert'));
+  });
+  closeBtn.addEventListener('click', close);
+  backdrop.addEventListener('click', function (e) {
+    if (e.target === backdrop) close();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !backdrop.hidden) close();
+  });
+})();

@@ -178,6 +178,44 @@ html.dark .pdf-link { color: #12110f; }
 .lp-course.lp-ext code { color: var(--lp-color, var(--accent)); }
 .lp-course.lp-soon { border-style: dashed; color: var(--ink-3); cursor: default; }
 .lp-course.lp-soon:hover { border-color: var(--line); color: var(--ink-3); background: var(--bg); }
+button.lp-exam { background: transparent; font-family: var(--mono); cursor: pointer; transition: background .15s, border-color .15s; }
+button.lp-exam:hover { background: color-mix(in srgb, var(--lp-color, var(--accent)) 10%, var(--bg)); border-color: var(--lp-color, var(--accent)); }
+
+/* 认证详情弹框 */
+.modal-backdrop { position: fixed; inset: 0; z-index: 60; background: rgba(28, 25, 23, .45); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.modal-backdrop[hidden] { display: none; }
+.modal { position: relative; width: min(680px, 100%); max-height: min(84vh, 860px); display: flex; flex-direction: column; background: var(--bg-2); border: 1px solid var(--line-2); border-radius: 8px; box-shadow: var(--shadow); }
+.modal-close { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink-3); font-size: 16px; line-height: 1; cursor: pointer; z-index: 1; }
+.modal-close:hover { color: var(--ink); border-color: var(--line-2); }
+.modal-body { overflow-y: auto; padding: 22px 24px 18px; }
+.modal-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; padding-right: 34px; }
+.modal-head h3 { font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.4; }
+.modal-code { font-family: var(--mono); font-size: 10.5px; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: 5px; padding: 1px 6px; white-space: nowrap; }
+.modal-desc { margin-top: 8px; font-size: 12.5px; line-height: 1.7; color: var(--ink-2); }
+.modal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; margin-top: 12px; }
+.modal-cell { border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; background: var(--bg); display: flex; flex-direction: column; gap: 3px; }
+.modal-cell span { font-size: 10.5px; color: var(--ink-3); }
+.modal-cell b { font-size: 12px; font-weight: 650; color: var(--ink); line-height: 1.45; }
+.modal-sec { margin-top: 14px; }
+.modal-sec h4 { font-size: 12px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.modal-sec p { font-size: 12px; line-height: 1.7; color: var(--ink-2); }
+.modal-roles { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.modal-roles span { font-size: 11px; color: var(--ink-2); border: 1px solid var(--line); border-radius: 5px; padding: 2px 7px; background: var(--bg); }
+.modal-topics { display: flex; flex-direction: column; gap: 5px; }
+.modal-topic { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(60px, 1fr) 38px; align-items: center; gap: 8px; }
+.mt-name { font-size: 11.5px; color: var(--ink-2); line-height: 1.4; }
+.mt-bar { height: 6px; border-radius: 3px; background: var(--accent-soft); overflow: hidden; }
+.mt-bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.mt-weight { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); text-align: right; }
+.modal-note { margin-top: 6px; font-size: 10.5px; color: var(--ink-3); line-height: 1.6; }
+.modal-foot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.modal-foot a { font-size: 12px; font-weight: 650; color: var(--accent); text-decoration: none; }
+.modal-foot a:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .modal-backdrop { padding: 10px; }
+  .modal-body { padding: 18px 16px 14px; }
+  .modal-topic { grid-template-columns: minmax(0, 1.4fr) minmax(40px, 1fr) 34px; }
+}
 
 .direction-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 18px; }
 .direction { display: flex; gap: 12px; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-2); box-shadow: var(--shadow); transition: transform .15s, border-color .15s; }

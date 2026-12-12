@@ -1,0 +1,285 @@
+{
+  "source_date": "2026-12-12",
+  "common": {
+    "validity": "自颁发之日起有效期 2 年；可通过重新参加考试续证。",
+    "credential": "通过考试后获得数字徽章，以及可选的证书（标明认证级别与主题）。",
+    "platform": "在线远程监考，通过 Certiverse 账号报名考试。"
+  },
+  "certs": {
+    "NCA-GENL": {
+      "name": "NVIDIA 认证助理——生成式 AI 大语言模型",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "updated": "2026-10-30",
+      "desc": "入门级认证，验证使用 NVIDIA 解决方案开发、集成和维护生成式 AI 与大语言模型（LLM）驱动的 AI 应用所需的基础概念。",
+      "audience": "面向参与生成式 AI LLM 系统开发、编程与质量保证的助理级开发者：与 AI 团队协作构建数据集、选择并训练模型、实施模型测试与调试；应理解模型的应用部署，并能进行高质量软件设计与实现、多语言多平台编程及系统更新维护。",
+      "prereq": "对生成式 AI 与大语言模型有基础理解。",
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "英文"},
+      "topics": [
+        {"name": "核心机器学习与 AI 知识", "weight": 30},
+        {"name": "数据分析", "weight": 14},
+        {"name": "实验与评估", "weight": 22},
+        {"name": "软件开发", "weight": 24},
+        {"name": "可信 AI", "weight": 10}
+      ]
+    },
+    "NCA-GENM": {
+      "name": "NVIDIA 认证助理——生成式 AI 多模态",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/",
+      "updated": "2026-10-30",
+      "desc": "入门级认证，验证设计、实现和管理能够跨文本、图像、音频模态合成与解释数据的 AI 系统所需的基础技能。考试为在线远程监考，限时 60 分钟。",
+      "audience": "面向参与生成式 AI 多模态模型开发、编程与质量保证的助理级开发者：与 AI 团队协作构建数据集、选择并训练模型、实施模型测试与调试；应理解模型的应用部署，并能进行高质量软件设计与实现、多语言多平台编程及系统更新维护。",
+      "prereq": "对生成式 AI 有基础理解。",
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "英文"},
+      "topics": [
+        {"name": "核心机器学习与 AI 知识", "weight": 20},
+        {"name": "数据分析", "weight": 10},
+        {"name": "实验与评估", "weight": 25},
+        {"name": "多模态数据", "weight": 15},
+        {"name": "性能优化", "weight": 10},
+        {"name": "软件开发", "weight": 15},
+        {"name": "可信 AI", "weight": 5}
+      ]
+    },
+    "NCA-AMAD": {
+      "name": "NVIDIA 认证助理——AI 模型与应用开发",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+      "updated": "2026-12-07",
+      "desc": "验证在 NVIDIA 平台上构建、定制和部署 AI 模型与应用所需的基础技能，覆盖 AI 应用全生命周期：选择与定制模型、构建检索与数据管线、优化推理、使用 NVIDIA AI 软件部署，以及在生产环境中评估和改进系统；还涵盖代理式系统（智能体如何规划、使用工具与协调）以及部署所需的规模估算与配置决策。",
+      "audience": "面向入门级 AI 开发者：理解 AI 模型如何被定制、服务化并作为应用消费；能为具体用例选择与评估预训练模型，通过微调或提示工程定制模型，使用推理服务框架部署，并集成到企业应用中。",
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "多语言（官网标注 Multiple，未列明具体语种）", "lab": "无动手实验", "scoring": "通过/不通过（Pass/Fail）"},
+      "topics": [
+        {"name": "代理式 AI", "weight": 17},
+        {"name": "数据处理与数据飞轮", "weight": 17},
+        {"name": "推理概念", "weight": 15},
+        {"name": "模型定制与微调概念", "weight": 14},
+        {"name": "模型与模型类型", "weight": 11},
+        {"name": "NVIDIA AI Enterprise 与 Blueprints 概览", "weight": 10},
+        {"name": "物理 AI", "weight": 6},
+        {"name": "规模估算与配置", "weight": 10}
+      ]
+    },
+    "NCA-AIIO": {
+      "name": "NVIDIA 认证助理——AI 基础设施与运维",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
+      "updated": "2026-11-03",
+      "desc": "入门级认证，验证与基础设施和运维相关的 AI 计算基础概念。考试为在线远程监考，共 50 题，限时 60 分钟。",
+      "audience": "面向刚进入 AI 基础设施与运维领域的 IT 专业人员，覆盖从技术售前到数据中心运维的广泛角色。",
+      "prereq": "对数据中心基础设施有基础理解。",
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50 题", "language": "英文"},
+      "topics": [
+        {"name": "AI 必备知识", "weight": 38},
+        {"name": "AI 基础设施", "weight": 40},
+        {"name": "AI 运维", "weight": 22}
+      ]
+    },
+    "NCA-ADS": {
+      "name": "NVIDIA 认证助理——加速数据科学",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/",
+      "updated": "2026-10-30",
+      "desc": "入门级认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，50–60 题，限时 60 分钟。",
+      "roles": ["数据科学家", "数据分析师", "数据工程师", "机器学习工程师", "AI DevOps 工程师", "软件工程师", "解决方案架构师", "深度学习性能工程师", "研究人员"],
+      "prereq": "1–2 年加速数据科学经验，使用 GPU 工具高效处理和分析大型数据集，提升机器学习、ETL 与分析工作负载的性能。",
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 题", "language": "英文"},
+      "topics": [
+        {"name": "数据操作与准备", "weight": 23},
+        {"name": "RAPIDS 机器学习", "weight": 16},
+        {"name": "数据科学管线与工作流自动化", "weight": 13},
+        {"name": "描述性分析与可视化", "weight": 13},
+        {"name": "加速数据科学基础", "weight": 12},
+        {"name": "MLOps 入门实践", "weight": 10},
+        {"name": "高级数据结构", "weight": 7},
+        {"name": "软件与环境管理", "weight": 6}
+      ]
+    },
+    "NCA-OFW": {
+      "name": "NVIDIA 认证助理——OpenUSD 基础与工作流",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
+      "updated": "2026-11-26",
+      "desc": "助理级认证，验证对 OpenUSD 概念的理解，以及将其应用于工作流设计与管线规划的能力；面向与技术团队协作设计 OpenUSD 解决方案的领域专家和工作流专员。",
+      "audience": "不限行业，覆盖机器人、工业工程、动画、视觉特效、游戏、制造与 AECO（建筑、工程、施工与运维）等领域；对影响组织工作流的资深、主管或经理级角色尤为有价值，也适合任何希望理解 OpenUSD 的从业者。",
+      "roles": ["机器人开发者", "机械工程师", "工业工程师", "3D 艺术家", "制作经理", "技术项目经理", "架构师"],
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "英文"},
+      "topics": [
+        {"name": "OpenUSD 基础", "weight": 27},
+        {"name": "合成与场景组装", "weight": 26},
+        {"name": "工作流架构", "weight": 24},
+        {"name": "OpenUSD 价值与生态", "weight": 23}
+      ]
+    },
+    "NCA-APC": {
+      "name": "NVIDIA 认证助理——AI 电力与散热",
+      "level": "助理级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+      "updated": "2026-11-26",
+      "desc": "入门级认证，验证对支撑 AI 数据中心与 AI 工厂的电力、散热和机械系统的基础理解，特别强调安全、有效的跨工种协作。",
+      "audience": "面向入门及有经验的工种人员、学徒、助手、安装工、技师、设施员工、承包商、调试支持与项目人员，以及任何需要物理基础设施入门认知的人；适合需要识别主要基础设施系统、理解电力与散热如何支撑 AI 设备、并与相关负责团队有效沟通的从业者。",
+      "roles": ["电气系统与配电", "机械系统、暖通空调、管道与管工", "控制与监控", "安装与调试支持", "设施运营与维护", "施工与项目协调"],
+      "prereq": "无需 AI 数据中心经验；具备一般技术或现场常识、了解主要电力与散热部件及基本电气/热流路径即可；应能读懂简单图示、标签与状态指示，遵守现场规程，沟通观察到的状况并向授权人员上报。本认证验证基础认知，不替代工种资质、岗位培训或现场作业授权。",
+      "exam": {"duration": "1 小时", "price": "$125", "questions": "50 题", "language": "英文", "scoring": "通过/不通过（Pass/Fail）"},
+      "topics": [
+        {"name": "AI 工厂基础", "weight": 14},
+        {"name": "电力基础设施认知", "weight": 18},
+        {"name": "散热与机械基础设施认知", "weight": 17},
+        {"name": "安装、集成与调试认知", "weight": 21},
+        {"name": "运营与维护认知", "weight": 15},
+        {"name": "安全、作业边界与团队沟通", "weight": 15}
+      ]
+    },
+    "NCP-GENL": {
+      "name": "NVIDIA 认证专业人士——生成式 AI 大语言模型",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+      "updated": "2026-10-30",
+      "desc": "专业级（中级）认证，验证设计、训练和微调前沿 LLM 的能力，运用高级分布式训练技术与优化策略交付高性能 AI 解决方案。考试为在线远程监考，60–70 题，限时 120 分钟。",
+      "roles": ["软件开发人员", "软件工程师", "解决方案架构师", "机器学习工程师", "数据科学家", "AI 战略师", "生成式 AI 专员"],
+      "prereq": "2–3 年 LLM 相关 AI/ML 实践经验，扎实掌握 Transformer 架构、提示工程、分布式并行与参数高效微调；熟悉高级采样、幻觉缓解、检索增强生成（RAG）、模型评估指标与性能剖析；具备高效编码能力（Python，优化场景用 C++）、容器化与编排工具经验，了解 NVIDIA AI 平台更佳但非硬性要求。",
+      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文"},
+      "topics": [
+        {"name": "LLM 架构", "weight": 6},
+        {"name": "提示工程", "weight": 13},
+        {"name": "数据准备", "weight": 9},
+        {"name": "模型优化", "weight": 17},
+        {"name": "微调", "weight": 13},
+        {"name": "评估", "weight": 7},
+        {"name": "GPU 加速与优化", "weight": 14},
+        {"name": "模型部署", "weight": 9},
+        {"name": "生产监控与可靠性", "weight": 7},
+        {"name": "安全、伦理与合规", "weight": 5}
+      ]
+    },
+    "NCP-AAI": {
+      "name": "NVIDIA 认证专业人士——代理式 AI",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
+      "updated": "2026-10-30",
+      "desc": "专业级（中级）认证，验证架构、开发、部署和治理高级代理式 AI 解决方案的能力，重点关注多智能体交互、分布式推理、可扩展性与伦理保障。考试为在线远程监考，60–70 题，限时 120 分钟。",
+      "roles": ["软件开发人员", "软件工程师", "解决方案架构师", "机器学习工程师", "数据科学家", "AI 战略师", "AI 专员"],
+      "prereq": "1–2 年 AI/ML 岗位经验并有生产级代理式 AI 项目实战；扎实掌握智能体开发、架构、编排、多智能体框架及跨平台工具与模型集成；具备评估、可观测性、部署、用户界面设计、可靠性护栏与快速原型平台经验。",
+      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文"},
+      "topics": [
+        {"name": "智能体架构与设计", "weight": 15},
+        {"name": "智能体开发", "weight": 15},
+        {"name": "评估与调优", "weight": 13},
+        {"name": "部署与扩展", "weight": 13},
+        {"name": "认知、规划与记忆", "weight": 10},
+        {"name": "知识集成与数据处理", "weight": 10},
+        {"name": "NVIDIA 平台实现", "weight": 7},
+        {"name": "运行、监控与维护", "weight": 5},
+        {"name": "安全、伦理与合规", "weight": 5},
+        {"name": "人机交互与监督", "weight": 5}
+      ],
+      "topics_note": "官方页面权重合计为 98%，以官网为准。"
+    },
+    "NCP-AII": {
+      "name": "NVIDIA 认证专业人士——AI 基础设施",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/",
+      "updated": "2026-12-09",
+      "desc": "专业级（中级）认证，验证部署、配置和验证高级 NVIDIA AI 基础设施的能力。",
+      "audience": "面向在复杂 GPU 环境中部署、配置、验证和维护高级 AI 基础设施的专业人员，适合负责在 AI 系统全生命周期中进行管理、排障与优化的角色。",
+      "exam": {"duration": "2 小时", "price": "$400", "questions": "70–75 题", "language": "英文"},
+      "topics": [
+        {"name": "系统与服务器初始化", "weight": 31},
+        {"name": "物理层管理", "weight": 5},
+        {"name": "控制平面安装与配置", "weight": 19},
+        {"name": "集群测试与验证", "weight": 33},
+        {"name": "排障与优化", "weight": 12}
+      ]
+    },
+    "NCP-AIO": {
+      "name": "NVIDIA 认证专业人士——AI 运维",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
+      "updated": "2026-10-16",
+      "desc": "专业级（中级）认证，验证监控、排障和优化 NVIDIA AI 基础设施的能力。考试为在线远程监考，含 30 道选择题与 3 个动手实验，限时 120 分钟。",
+      "audience": "面向管理和维护数据中心 AI 基础设施的专业人员，尤其适合管理 AI 集群、调度工作负载，并使用 Slurm、Kubernetes 与 NVIDIA Base Command Manager 排查性能问题的角色。",
+      "prereq": "2–3 年使用 NVIDIA 硬件解决方案的数据中心运维经验；能够监控和管理支撑 AI 工作负载的数据中心基础设施的各个部分。",
+      "exam": {"duration": "2 小时", "price": "$500", "questions": "30 道选择题 + 3 个动手实验", "language": "英文"},
+      "topics": [
+        {"name": "安装与部署", "weight": 31},
+        {"name": "系统管理", "weight": 23},
+        {"name": "工作负载管理", "weight": 23},
+        {"name": "排障与优化", "weight": 23}
+      ]
+    },
+    "NCP-AIN": {
+      "name": "NVIDIA 认证专业人士——AI 网络",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+      "updated": "2026-12-07",
+      "desc": "专业级（中级）认证，验证部署和配置基于 NVIDIA 先进网络技术环境的专业能力。",
+      "audience": "面向为 AI 工作负载部署、配置、管理和排查 NVIDIA 网络基础设施的资深网络与数据中心专业人员，适合网络工程师、网络与基础设施管理员、系统与存储管理员、数据中心管理员及解决方案架构师，通常具备 2–3 年 NVIDIA 硬件方案的数据中心实战经验。",
+      "exam": {"duration": "2 小时", "price": "$500", "questions": "20 题 + 动手实验", "language": "英文", "scoring": "通过/不通过（Pass/Fail）"},
+      "topics": [
+        {"name": "AI 数据中心设计与优化", "weight": 5},
+        {"name": "NVIDIA Spectrum 网络", "weight": 30},
+        {"name": "NVIDIA InfiniBand 网络", "weight": 30},
+        {"name": "Kubernetes 集成", "weight": 5},
+        {"name": "排障工具", "weight": 20},
+        {"name": "自动化与配置", "weight": 10}
+      ]
+    },
+    "NCP-ARI": {
+      "name": "NVIDIA 认证专业人士——AI 机架与互连",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+      "updated": "2026-12-10",
+      "desc": "专业级（中级）认证，验证部署高密度 AI 基础设施的专业能力，覆盖高密度布线、机架准备、液冷互连/歧管与直流母线供电、安全标准及安装排障，确保数据中心环境为 NVIDIA 平台的峰值性能做好优化。",
+      "audience": "面向专注高密度 AI 集群部署的数据中心基础设施技师：负责前沿 NVIDIA AI 系统的物理就位、部署与验证，衔接设施工程（电力/散热）与网络工程，确保大规模计算集群安全上架、供电并以绝对精度互连。",
+      "exam": {"duration": "2 小时", "price": "$400", "questions": "70 题", "language": "英文"},
+      "topics": [
+        {"name": "数据中心 AI 基础设施基础", "weight": 20},
+        {"name": "AI 数据中心预部署规划与现场评估", "weight": 11},
+        {"name": "AI 平台机架基础设施准备", "weight": 10},
+        {"name": "AI 集群高密度布线安装", "weight": 30},
+        {"name": "线缆支撑系统与承重管理", "weight": 7},
+        {"name": "AI 布线测试、验证与文档", "weight": 12},
+        {"name": "数据中心安全、标准与合规", "weight": 10}
+      ]
+    },
+    "NCP-ADS": {
+      "name": "NVIDIA 认证专业人士——加速数据科学",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/",
+      "updated": "2026-10-30",
+      "desc": "专业级（中级）认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，60–70 题，限时 120 分钟。",
+      "roles": ["数据科学家", "数据工程师", "数据分析师", "机器学习工程师", "AI DevOps 工程师", "应用数据科学家", "软件工程师", "解决方案架构师", "深度学习性能工程师", "研究人员"],
+      "prereq": "2–3 年加速数据科学实战经验；扎实的机器学习与 GPU 加速计算基础；具备 GPU 优化策略与加速数据操作经验；深入理解从数据准备、清洗到模型开发与部署的端到端数据科学工作流，注重利用 GPU 加速提升性能与效率。",
+      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文", "platform": "在线远程监考（官方页面未注明考试平台）。"},
+      "topics": [
+        {"name": "数据分析", "weight": 14},
+        {"name": "数据操作与软件素养", "weight": 19},
+        {"name": "数据准备", "weight": 17},
+        {"name": "GPU 与云计算", "weight": 16},
+        {"name": "机器学习", "weight": 15},
+        {"name": "MLOps", "weight": 19}
+      ]
+    },
+    "NCP-OUSD": {
+      "name": "NVIDIA 认证专业人士——OpenUSD 开发",
+      "level": "专业级",
+      "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
+      "updated": "2026-10-30",
+      "desc": "专业级（中级）认证，验证使用 OpenUSD 构建、维护和优化 3D 内容创作管线的能力。考试为在线远程监考，60–70 题，限时 120 分钟。",
+      "roles": ["OpenUSD 开发者", "系统集成商", "管线工程师", "数据工程师", "数据架构师"],
+      "prereq": "2–3 年 OpenUSD 框架与 Python 或 C++ 编程经验，或完成官方学习指南材料；能够创建 3D 内容、解决技术问题、在协作环境中使用版本控制；理解渲染系统并能优化性能。",
+      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文"},
+      "topics": [
+        {"name": "合成（Composition）", "weight": 23},
+        {"name": "内容聚合", "weight": 10},
+        {"name": "USD 定制扩展", "weight": 6},
+        {"name": "数据交换", "weight": 15},
+        {"name": "数据建模", "weight": 13},
+        {"name": "调试与排障", "weight": 11},
+        {"name": "管线开发", "weight": 14},
+        {"name": "可视化", "weight": 8}
+      ]
+    }
+  }
+}

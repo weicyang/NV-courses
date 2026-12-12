@@ -7,6 +7,7 @@ EXTRA = os.path.join(ROOT, 'data', 'extra_courses.json')
 EXTRA_DETAILS = os.path.join(ROOT, 'data', 'extra_details.json')
 EXTRA_META = os.path.join(ROOT, 'tools', 'extra_meta.json')
 LEARNING_PATHS = os.path.join(ROOT, 'data', 'learning_paths.json')
+CERT_DETAILS = os.path.join(ROOT, 'data', 'cert_details.json')
 ASSETS = 'assets'
 
 SOURCE_LABEL = {
@@ -49,6 +50,24 @@ def load_extra_meta():
 def load_learning_paths():
     with open(LEARNING_PATHS, encoding='utf-8') as f:
         return json.load(f)
+
+
+def load_cert_details():
+    with open(CERT_DETAILS, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def cert_modal_html():
+    payload = json.dumps(load_cert_details(), ensure_ascii=False,
+                         separators=(',', ':')).replace('</', '<\\/')
+    return (
+        '<div class="modal-backdrop" id="cert-modal" hidden>'
+        '<div class="modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">'
+        '<button class="modal-close" type="button" aria-label="关闭认证详情">×</button>'
+        '<div class="modal-body" id="cert-modal-body"></div>'
+        '</div></div>'
+        '<script type="application/json" id="cert-data">%s</script>' % payload
+    )
 
 
 def extra_meta_map(meta):
@@ -170,7 +189,7 @@ def page_shell(title, desc, body, root, body_style=''):
         '\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
         '<title>%s</title>\n<meta name="description" content="%s">\n'
         '<link rel="icon" href="%s">\n<link rel="stylesheet" href="%s%s/site.css">\n</head>\n'
-        '<body%s>\n%s\n<script src="%s%s/site.js?v=2"></script>\n</body>\n</html>\n'
+        '<body%s>\n%s\n<script src="%s%s/site.js?v=3"></script>\n</body>\n</html>\n'
     ) % (esc(title), esc(desc), FAVICON, root, ASSETS, (' style="%s"' % body_style) if body_style else '',
          body, root, ASSETS)
 
@@ -334,7 +353,11 @@ def lp_path_html(path, index):
             missing += miss
             head = '<h5>%s</h5>' % esc(sub['name'])
             if sub.get('exam'):
-                head += '<span class="lp-exam">%s</span>' % esc(sub['exam'])
+                parts = sub['exam'].split(' · ')
+                label = parts[0] + (' · ' + parts[-1] if len(parts) > 1 else '')
+                head += ('<button class="lp-exam" type="button" data-cert="%s" '
+                         'aria-haspopup="dialog" title="查看 %s 认证详情">%s ⓘ</button>'
+                         % (esc(parts[0]), esc(parts[0]), esc(label)))
             if upcoming:
                 head += ('<span>%d 门（即将上线）</span>' % len(upcoming)
                          if n == 0 else
@@ -559,7 +582,7 @@ def build_index(data, cats, order, by_code, extras, lp):
         '%s<div class="path-list">%s</div>'
         '%s'
         '%s%s'
-        '</main>%s'
+        '</main>%s%s'
     ) % (cert_levels.get('助理级认证', 0), cert_levels.get('专业级认证', 0),
          training_total, extra_total, stats_html, data['stats']['courses'], extra_total,
          dli_head, dli_html,
@@ -569,7 +592,8 @@ def build_index(data, cats, order, by_code, extras, lp):
          '<div class="section-head" id="paths"><div><div class="title-row"><h2>选课路线</h2>'
          '</div><p>按主题与难度递进排列的选课顺序，供参考，并非官方认证路径。</p></div>'
          '<span class="mono">ROUTES</span></div>', paths_html,
-         extra_html, section_head('notes', '数据说明', '', 'SOURCES'), notes, footer())
+         extra_html, section_head('notes', '数据说明', '', 'SOURCES'), notes, footer(),
+         cert_modal_html())
 
     return page_shell('NVIDIA DLI 课程地图 · 56 门收录 + %d 门目录外课程' % extra_total,
                       'NVIDIA 深度学习培训中心（DLI）课程整理：56 门官方目录课程、%d 项 DLI 认证与 %d 条培训路径、'
@@ -946,6 +970,7 @@ def build_readme(data, extras, lp):
 
 - `index.html` — 首页：DLI 学习路径、课程分类导航、搜索筛选、全部课程、选课路线、目录外课程（按类型子标签切换）、数据说明，并可导出课程清单 Excel
 - `data/learning_paths.json` — NVIDIA 官网认证学习路径（助理级 / 专业级）与按主题划分的培训路径、课程编号清单及 Academy 官方外链，DLI 课程构建时映射到本站课程详情页
+- `data/cert_details.json` — 15 项认证的中文详情（考试时长 / 价格 / 题量 / 语言 / 建议基础 / 适合人群 / 考点权重 / 有效期），整理摘译自 NVIDIA 官方英文认证页；首页点击认证价格按钮弹出
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明），官方目录课程与目录外课程各有一页；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
@@ -953,7 +978,7 @@ def build_readme(data, extras, lp):
 - `data/extra_details.json` — 目录外课程中文正文（课程介绍、目标、主题、大纲、先修要求）
 - `tools/extra_meta.json`、`tools/extra_cache/` — 目录外课程的官方 API 元数据快照
 - `tools/` — 数据抓取、解析与站点生成脚本
-- `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮、目录外类型切换）
+- `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮、目录外类型切换、认证详情弹框）
 - `exam.html` — 在线做题页（练习模式）：1874 题全中文，即时判分 / 解析 / 收藏 / 错题本 / 进度 / 筛选搜索
 - `assets/exam.css`、`assets/exam.js` — 做题页样式（暖纸 + NVIDIA 绿）与原生 JS 练习引擎（localStorage 持久化）
 - `data/exam.json` — 题库完整数据（1874 题，单文件）；`data/exam_index.json` + `data/exam/<cert>.json` — 按认证拆分的懒加载版本（做题页实际加载）
