@@ -1,285 +1,4060 @@
 {
-  "source_date": "2026-12-12",
-  "common": {
-    "validity": "自颁发之日起有效期 2 年；可通过重新参加考试续证。",
-    "credential": "通过考试后获得数字徽章，以及可选的证书（标明认证级别与主题）。",
-    "platform": "在线远程监考，通过 Certiverse 账号报名考试。"
-  },
-  "certs": {
-    "NCA-GENL": {
-      "name": "NVIDIA 认证助理——生成式 AI 大语言模型",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
-      "updated": "2026-10-30",
-      "desc": "入门级认证，验证使用 NVIDIA 解决方案开发、集成和维护生成式 AI 与大语言模型（LLM）驱动的 AI 应用所需的基础概念。",
-      "audience": "面向参与生成式 AI LLM 系统开发、编程与质量保证的助理级开发者：与 AI 团队协作构建数据集、选择并训练模型、实施模型测试与调试；应理解模型的应用部署，并能进行高质量软件设计与实现、多语言多平台编程及系统更新维护。",
-      "prereq": "对生成式 AI 与大语言模型有基础理解。",
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "英文"},
-      "topics": [
-        {"name": "核心机器学习与 AI 知识", "weight": 30},
-        {"name": "数据分析", "weight": 14},
-        {"name": "实验与评估", "weight": 22},
-        {"name": "软件开发", "weight": 24},
-        {"name": "可信 AI", "weight": 10}
-      ]
+ "source_date": "2026-12-12",
+ "common": {
+  "validity": "自颁发之日起有效期 2 年；可通过重新参加考试续证。",
+  "credential": "通过考试后获得数字徽章，以及可选的证书（标明认证级别与主题）。",
+  "platform": "在线远程监考，通过 Certiverse 账号报名考试。"
+ },
+ "certs": {
+  "NCA-GENL": {
+   "name": "NVIDIA 认证助理——生成式 AI 大语言模型",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+   "updated": "2026-10-30",
+   "desc": "入门级认证，验证使用 NVIDIA 解决方案开发、集成和维护生成式 AI 与大语言模型（LLM）驱动的 AI 应用所需的基础概念。",
+   "audience": "面向参与生成式 AI LLM 系统开发、编程与质量保证的助理级开发者：与 AI 团队协作构建数据集、选择并训练模型、实施模型测试与调试；应理解模型的应用部署，并能进行高质量软件设计与实现、多语言多平台编程及系统更新维护。",
+   "prereq": "对生成式 AI 与大语言模型有基础理解。",
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50–60 道选择题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "核心机器学习与 AI 知识",
+     "weight": 30,
+     "desc": "了解让计算机能够从数据中学习、并基于数据做出预测或决策的算法、惯例与技术。",
+     "points": [
+      "在资深团队成员指导下，协助部署并评估模型的可扩展性、性能与可靠性。",
+      "了解通过数据挖掘、数据可视化等技术从大型数据集中提取洞察的流程。",
+      "构建检索增强生成 (RAG)、聊天机器人、摘要器等 LLM 用例。",
+      "为 RAG 整理并嵌入内容数据集。",
+      "熟悉机器学习基础（如特征工程、模型比较、交叉验证）。",
+      "熟悉 Python 自然语言处理包（spaCy、NumPy、向量数据库等）的能力。",
+      "阅读研究论文（文章、会议论文等）以识别新兴 LLM 趋势与技术。",
+      "选择并使用模型创建文本嵌入。",
+      "运用提示工程原则编写提示词以获得期望结果。",
+      "使用 Python 包（spaCy、NumPy、Keras 等）实现特定的传统机器学习分析。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "基于大语言模型 (LLM) 的快速应用开发",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-09+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Prompt Engineering Guide",
+       "u": "https://www.promptingguide.ai/"
+      },
+      {
+       "t": "An Introduction to Large Language Models: Prompt Engineering and P-Tuning",
+       "u": "https://developer.nvidia.com/blog/an-introduction-to-large-language-models-prompt-engineering-and-p-tuning/"
+      },
+      {
+       "t": "Attention Is All You Need",
+       "u": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+       "t": "End-to-End AI for NVIDIA-Based PCs: Transitioning AI Models With ONNX",
+       "u": "https://developer.nvidia.com/blog/end-to-end-ai-for-pcs-transitioning-ai-models-with-onnx/"
+      },
+      {
+       "t": "Generative AI — What Is It and How Does It Work?",
+       "u": "https://www.nvidia.com/en-us/glossary/generative-ai/"
+      },
+      {
+       "t": "What Are Foundation Models? — NVIDIA Blog",
+       "u": "https://blogs.nvidia.com/blog/what-are-foundation-models/"
+      },
+      {
+       "t": "LoRA: Low-Rank Adaptation of Large Language Models",
+       "u": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+       "t": "Generative AI Research Spotlight: Demystifying Diffusion-Based Models",
+       "u": "https://developer.nvidia.com/blog/generative-ai-research-spotlight-demystifying-diffusion-based-models/"
+      },
+      {
+       "t": "scikit-learn User Guide",
+       "u": "https://scikit-learn.org/stable/user_guide.html"
+      },
+      {
+       "t": "What is Milvus",
+       "u": "https://milvus.io/docs/overview.md"
+      },
+      {
+       "t": "What Is Retrieval-Augmented Generation aka RAG?, NVIDIA Blogs",
+       "u": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/"
+      },
+      {
+       "t": "Hugging Face LLM Course — Datasets",
+       "u": "https://huggingface.co/learn/llm-course/chapter5/1"
+      }
+     ]
     },
-    "NCA-GENM": {
-      "name": "NVIDIA 认证助理——生成式 AI 多模态",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/",
-      "updated": "2026-10-30",
-      "desc": "入门级认证，验证设计、实现和管理能够跨文本、图像、音频模态合成与解释数据的 AI 系统所需的基础技能。考试为在线远程监考，限时 60 分钟。",
-      "audience": "面向参与生成式 AI 多模态模型开发、编程与质量保证的助理级开发者：与 AI 团队协作构建数据集、选择并训练模型、实施模型测试与调试；应理解模型的应用部署，并能进行高质量软件设计与实现、多语言多平台编程及系统更新维护。",
-      "prereq": "对生成式 AI 有基础理解。",
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "英文"},
-      "topics": [
-        {"name": "核心机器学习与 AI 知识", "weight": 20},
-        {"name": "数据分析", "weight": 10},
-        {"name": "实验与评估", "weight": 25},
-        {"name": "多模态数据", "weight": 15},
-        {"name": "性能优化", "weight": 10},
-        {"name": "软件开发", "weight": 15},
-        {"name": "可信 AI", "weight": 5}
-      ]
+    {
+     "name": "数据分析",
+     "weight": 14,
+     "desc": "检查、清洗、转换并建模数据，以发现有用信息、支撑结论与决策。",
+     "points": [
+      "了解通过数据挖掘、数据可视化等技术从大型数据集中提取洞察的流程。",
+      "使用统计性能指标（如损失函数或解释方差比例）比较模型。",
+      "在资深团队成员指导下开展数据分析。",
+      "使用专业软件创建图形、图表或其他可视化以呈现数据分析结果。",
+      "识别可能影响研究结果的关系、趋势或各类因素。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "基于大语言模型 (LLM) 的快速应用开发",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-09+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "cuML Documentation",
+       "u": "https://docs.rapids.ai/api/cuml/stable/"
+      },
+      {
+       "t": "Get Started with GPU Acceleration for Data Science",
+       "u": "https://developer.nvidia.com/blog/get-started-with-gpu-acceleration-for-data-science/"
+      },
+      {
+       "t": "Matplotlib Tutorials",
+       "u": "https://matplotlib.org/stable/tutorials/index.html"
+      },
+      {
+       "t": "Python Data Science Handbook (free)",
+       "u": "https://jakevdp.github.io/PythonDataScienceHandbook/"
+      },
+      {
+       "t": "RAPIDS cuDF User Guide",
+       "u": "https://docs.nvidia.com/cudf/latest/"
+      },
+      {
+       "t": "scikit-learn — Metrics and Scoring",
+       "u": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+      }
+     ]
     },
-    "NCA-AMAD": {
-      "name": "NVIDIA 认证助理——AI 模型与应用开发",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
-      "updated": "2026-12-07",
-      "desc": "验证在 NVIDIA 平台上构建、定制和部署 AI 模型与应用所需的基础技能，覆盖 AI 应用全生命周期：选择与定制模型、构建检索与数据管线、优化推理、使用 NVIDIA AI 软件部署，以及在生产环境中评估和改进系统；还涵盖代理式系统（智能体如何规划、使用工具与协调）以及部署所需的规模估算与配置决策。",
-      "audience": "面向入门级 AI 开发者：理解 AI 模型如何被定制、服务化并作为应用消费；能为具体用例选择与评估预训练模型，通过微调或提示工程定制模型，使用推理服务框架部署，并集成到企业应用中。",
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "多语言（官网标注 Multiple，未列明具体语种）", "lab": "无动手实验", "scoring": "通过/不通过（Pass/Fail）"},
-      "topics": [
-        {"name": "代理式 AI", "weight": 17},
-        {"name": "数据处理与数据飞轮", "weight": 17},
-        {"name": "推理概念", "weight": 15},
-        {"name": "模型定制与微调概念", "weight": 14},
-        {"name": "模型与模型类型", "weight": 11},
-        {"name": "NVIDIA AI Enterprise 与 Blueprints 概览", "weight": 10},
-        {"name": "物理 AI", "weight": 6},
-        {"name": "规模估算与配置", "weight": 10}
-      ]
+    {
+     "name": "实验与评估",
+     "weight": 22,
+     "desc": "执行、评估并解读实验，包括 AI 模型评估，以及在标注或基于人类反馈的强化学习 (RLHF) 中使用人类受试者。",
+     "points": [
+      "在资深团队成员指导下协助模型训练与训练优化。",
+      "协助为预训练、微调与 RLHF 准备（如抓取、分词）大型数据集。",
+      "协助设计并执行 LLM 应用的硬件或软件测试。",
+      "协助评估当前或新兴技术，考量成本、可移植性、兼容性或可用性等因素。",
+      "了解并/或参与从人类受试者采集数据（如 RLHF）。",
+      "评估并改进现有模型 / 基准测试。",
+      "执行实验以评估模型与管线。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "基于大语言模型 (LLM) 的快速应用开发",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-09+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Hugging Face LLM Course — Fine-tune LLMs",
+       "u": "https://huggingface.co/learn/llm-course/chapter11/1"
+      },
+      {
+       "t": "Mastering LLM Techniques: Inference Optimization",
+       "u": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/"
+      },
+      {
+       "t": "Speech and Language Processing — Jurafsky & Martin (free)",
+       "u": "https://web.stanford.edu/~jurafsky/slp3/"
+      },
+      {
+       "t": "Hugging Face LLM Course — Tokenizers",
+       "u": "http://huggingface.co/learn/nlp-course"
+      },
+      {
+       "t": "Weights & Biases Quickstart",
+       "u": "https://docs.wandb.ai/quickstart"
+      },
+      {
+       "t": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
+       "u": "https://huggingface.co/blog/rlhf"
+      },
+      {
+       "t": "LM Evaluation Harness",
+       "u": "https://github.com/EleutherAI/lm-evaluation-harness"
+      }
+     ]
     },
-    "NCA-AIIO": {
-      "name": "NVIDIA 认证助理——AI 基础设施与运维",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
-      "updated": "2026-11-03",
-      "desc": "入门级认证，验证与基础设施和运维相关的 AI 计算基础概念。考试为在线远程监考，共 50 题，限时 60 分钟。",
-      "audience": "面向刚进入 AI 基础设施与运维领域的 IT 专业人员，覆盖从技术售前到数据中心运维的广泛角色。",
-      "prereq": "对数据中心基础设施有基础理解。",
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50 题", "language": "英文"},
-      "topics": [
-        {"name": "AI 必备知识", "weight": 38},
-        {"name": "AI 基础设施", "weight": 40},
-        {"name": "AI 运维", "weight": 22}
-      ]
+    {
+     "name": "软件开发",
+     "weight": 24,
+     "desc": "创建、维护并测试软件。",
+     "points": [
+      "在资深团队成员指导下协助部署并评估模型的可扩展性、性能与可靠性。",
+      "构建 RAG、聊天机器人、摘要器等 LLM 用例。",
+      "熟悉 Python 自然语言处理包（spaCy、NumPy、向量数据库等）的能力。",
+      "识别满足用户需求所需的系统数据、硬件或软件组件。",
+      "监控数据采集、实验及其他软件流程的运行。",
+      "使用 Python 包（spaCy、NumPy、Keras 等）实现特定的传统机器学习分析。",
+      "在资深团队成员指导下编写软件组件或脚本。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "基于大语言模型 (LLM) 的快速应用开发",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-09+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA Generative AI Examples",
+       "u": "https://github.com/NVIDIA/GenerativeAIExamples"
+      },
+      {
+       "t": "TensorRT — Get Started",
+       "u": "https://developer.nvidia.com/tensorrt-getting-started"
+      },
+      {
+       "t": "Best Practices — NVIDIA NeMo",
+       "u": "https://docs.nvidia.com/deeplearning/nemo/best-practices/index.html"
+      },
+      {
+       "t": "Mastering LLM Techniques: Customization",
+       "u": "https://resources.nvidia.com/en-us-ai-large-language-models/llm-customization-techniques"
+      },
+      {
+       "t": "Big Data? Datasets to the Rescue! — HuggingFace NLP Course",
+       "u": "https://huggingface.co/learn/llm-course/chapter5/2"
+      },
+      {
+       "t": "BERT: Pretraining of Deep Bidirectional Transformers",
+       "u": "https://arxiv.org/abs/1810.04805"
+      },
+      {
+       "t": "NVIDIA Triton Inference Server Quick Start",
+       "u": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html"
+      },
+      {
+       "t": "spaCy Documentation",
+       "u": "https://spacy.io/usage"
+      },
+      {
+       "t": "scikit-learn User Guide",
+       "u": "https://scikit-learn.org/stable/user_guide.html"
+      }
+     ]
     },
-    "NCA-ADS": {
-      "name": "NVIDIA 认证助理——加速数据科学",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/",
-      "updated": "2026-10-30",
-      "desc": "入门级认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，50–60 题，限时 60 分钟。",
-      "roles": ["数据科学家", "数据分析师", "数据工程师", "机器学习工程师", "AI DevOps 工程师", "软件工程师", "解决方案架构师", "深度学习性能工程师", "研究人员"],
-      "prereq": "1–2 年加速数据科学经验，使用 GPU 工具高效处理和分析大型数据集，提升机器学习、ETL 与分析工作负载的性能。",
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 题", "language": "英文"},
-      "topics": [
-        {"name": "数据操作与准备", "weight": 23},
-        {"name": "RAPIDS 机器学习", "weight": 16},
-        {"name": "数据科学管线与工作流自动化", "weight": 13},
-        {"name": "描述性分析与可视化", "weight": 13},
-        {"name": "加速数据科学基础", "weight": 12},
-        {"name": "MLOps 入门实践", "weight": 10},
-        {"name": "高级数据结构", "weight": 7},
-        {"name": "软件与环境管理", "weight": 6}
-      ]
-    },
-    "NCA-OFW": {
-      "name": "NVIDIA 认证助理——OpenUSD 基础与工作流",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
-      "updated": "2026-11-26",
-      "desc": "助理级认证，验证对 OpenUSD 概念的理解，以及将其应用于工作流设计与管线规划的能力；面向与技术团队协作设计 OpenUSD 解决方案的领域专家和工作流专员。",
-      "audience": "不限行业，覆盖机器人、工业工程、动画、视觉特效、游戏、制造与 AECO（建筑、工程、施工与运维）等领域；对影响组织工作流的资深、主管或经理级角色尤为有价值，也适合任何希望理解 OpenUSD 的从业者。",
-      "roles": ["机器人开发者", "机械工程师", "工业工程师", "3D 艺术家", "制作经理", "技术项目经理", "架构师"],
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50–60 道选择题", "language": "英文"},
-      "topics": [
-        {"name": "OpenUSD 基础", "weight": 27},
-        {"name": "合成与场景组装", "weight": 26},
-        {"name": "工作流架构", "weight": 24},
-        {"name": "OpenUSD 价值与生态", "weight": 23}
-      ]
-    },
-    "NCA-APC": {
-      "name": "NVIDIA 认证助理——AI 电力与散热",
-      "level": "助理级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
-      "updated": "2026-11-26",
-      "desc": "入门级认证，验证对支撑 AI 数据中心与 AI 工厂的电力、散热和机械系统的基础理解，特别强调安全、有效的跨工种协作。",
-      "audience": "面向入门及有经验的工种人员、学徒、助手、安装工、技师、设施员工、承包商、调试支持与项目人员，以及任何需要物理基础设施入门认知的人；适合需要识别主要基础设施系统、理解电力与散热如何支撑 AI 设备、并与相关负责团队有效沟通的从业者。",
-      "roles": ["电气系统与配电", "机械系统、暖通空调、管道与管工", "控制与监控", "安装与调试支持", "设施运营与维护", "施工与项目协调"],
-      "prereq": "无需 AI 数据中心经验；具备一般技术或现场常识、了解主要电力与散热部件及基本电气/热流路径即可；应能读懂简单图示、标签与状态指示，遵守现场规程，沟通观察到的状况并向授权人员上报。本认证验证基础认知，不替代工种资质、岗位培训或现场作业授权。",
-      "exam": {"duration": "1 小时", "price": "$125", "questions": "50 题", "language": "英文", "scoring": "通过/不通过（Pass/Fail）"},
-      "topics": [
-        {"name": "AI 工厂基础", "weight": 14},
-        {"name": "电力基础设施认知", "weight": 18},
-        {"name": "散热与机械基础设施认知", "weight": 17},
-        {"name": "安装、集成与调试认知", "weight": 21},
-        {"name": "运营与维护认知", "weight": 15},
-        {"name": "安全、作业边界与团队沟通", "weight": 15}
-      ]
-    },
-    "NCP-GENL": {
-      "name": "NVIDIA 认证专业人士——生成式 AI 大语言模型",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
-      "updated": "2026-10-30",
-      "desc": "专业级（中级）认证，验证设计、训练和微调前沿 LLM 的能力，运用高级分布式训练技术与优化策略交付高性能 AI 解决方案。考试为在线远程监考，60–70 题，限时 120 分钟。",
-      "roles": ["软件开发人员", "软件工程师", "解决方案架构师", "机器学习工程师", "数据科学家", "AI 战略师", "生成式 AI 专员"],
-      "prereq": "2–3 年 LLM 相关 AI/ML 实践经验，扎实掌握 Transformer 架构、提示工程、分布式并行与参数高效微调；熟悉高级采样、幻觉缓解、检索增强生成（RAG）、模型评估指标与性能剖析；具备高效编码能力（Python，优化场景用 C++）、容器化与编排工具经验，了解 NVIDIA AI 平台更佳但非硬性要求。",
-      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文"},
-      "topics": [
-        {"name": "LLM 架构", "weight": 6},
-        {"name": "提示工程", "weight": 13},
-        {"name": "数据准备", "weight": 9},
-        {"name": "模型优化", "weight": 17},
-        {"name": "微调", "weight": 13},
-        {"name": "评估", "weight": 7},
-        {"name": "GPU 加速与优化", "weight": 14},
-        {"name": "模型部署", "weight": 9},
-        {"name": "生产监控与可靠性", "weight": 7},
-        {"name": "安全、伦理与合规", "weight": 5}
-      ]
-    },
-    "NCP-AAI": {
-      "name": "NVIDIA 认证专业人士——代理式 AI",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
-      "updated": "2026-10-30",
-      "desc": "专业级（中级）认证，验证架构、开发、部署和治理高级代理式 AI 解决方案的能力，重点关注多智能体交互、分布式推理、可扩展性与伦理保障。考试为在线远程监考，60–70 题，限时 120 分钟。",
-      "roles": ["软件开发人员", "软件工程师", "解决方案架构师", "机器学习工程师", "数据科学家", "AI 战略师", "AI 专员"],
-      "prereq": "1–2 年 AI/ML 岗位经验并有生产级代理式 AI 项目实战；扎实掌握智能体开发、架构、编排、多智能体框架及跨平台工具与模型集成；具备评估、可观测性、部署、用户界面设计、可靠性护栏与快速原型平台经验。",
-      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文"},
-      "topics": [
-        {"name": "智能体架构与设计", "weight": 15},
-        {"name": "智能体开发", "weight": 15},
-        {"name": "评估与调优", "weight": 13},
-        {"name": "部署与扩展", "weight": 13},
-        {"name": "认知、规划与记忆", "weight": 10},
-        {"name": "知识集成与数据处理", "weight": 10},
-        {"name": "NVIDIA 平台实现", "weight": 7},
-        {"name": "运行、监控与维护", "weight": 5},
-        {"name": "安全、伦理与合规", "weight": 5},
-        {"name": "人机交互与监督", "weight": 5}
-      ],
-      "topics_note": "官方页面权重合计为 98%，以官网为准。"
-    },
-    "NCP-AII": {
-      "name": "NVIDIA 认证专业人士——AI 基础设施",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/",
-      "updated": "2026-12-09",
-      "desc": "专业级（中级）认证，验证部署、配置和验证高级 NVIDIA AI 基础设施的能力。",
-      "audience": "面向在复杂 GPU 环境中部署、配置、验证和维护高级 AI 基础设施的专业人员，适合负责在 AI 系统全生命周期中进行管理、排障与优化的角色。",
-      "exam": {"duration": "2 小时", "price": "$400", "questions": "70–75 题", "language": "英文"},
-      "topics": [
-        {"name": "系统与服务器初始化", "weight": 31},
-        {"name": "物理层管理", "weight": 5},
-        {"name": "控制平面安装与配置", "weight": 19},
-        {"name": "集群测试与验证", "weight": 33},
-        {"name": "排障与优化", "weight": 12}
-      ]
-    },
-    "NCP-AIO": {
-      "name": "NVIDIA 认证专业人士——AI 运维",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
-      "updated": "2026-10-16",
-      "desc": "专业级（中级）认证，验证监控、排障和优化 NVIDIA AI 基础设施的能力。考试为在线远程监考，含 30 道选择题与 3 个动手实验，限时 120 分钟。",
-      "audience": "面向管理和维护数据中心 AI 基础设施的专业人员，尤其适合管理 AI 集群、调度工作负载，并使用 Slurm、Kubernetes 与 NVIDIA Base Command Manager 排查性能问题的角色。",
-      "prereq": "2–3 年使用 NVIDIA 硬件解决方案的数据中心运维经验；能够监控和管理支撑 AI 工作负载的数据中心基础设施的各个部分。",
-      "exam": {"duration": "2 小时", "price": "$500", "questions": "30 道选择题 + 3 个动手实验", "language": "英文"},
-      "topics": [
-        {"name": "安装与部署", "weight": 31},
-        {"name": "系统管理", "weight": 23},
-        {"name": "工作负载管理", "weight": 23},
-        {"name": "排障与优化", "weight": 23}
-      ]
-    },
-    "NCP-AIN": {
-      "name": "NVIDIA 认证专业人士——AI 网络",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
-      "updated": "2026-12-07",
-      "desc": "专业级（中级）认证，验证部署和配置基于 NVIDIA 先进网络技术环境的专业能力。",
-      "audience": "面向为 AI 工作负载部署、配置、管理和排查 NVIDIA 网络基础设施的资深网络与数据中心专业人员，适合网络工程师、网络与基础设施管理员、系统与存储管理员、数据中心管理员及解决方案架构师，通常具备 2–3 年 NVIDIA 硬件方案的数据中心实战经验。",
-      "exam": {"duration": "2 小时", "price": "$500", "questions": "20 题 + 动手实验", "language": "英文", "scoring": "通过/不通过（Pass/Fail）"},
-      "topics": [
-        {"name": "AI 数据中心设计与优化", "weight": 5},
-        {"name": "NVIDIA Spectrum 网络", "weight": 30},
-        {"name": "NVIDIA InfiniBand 网络", "weight": 30},
-        {"name": "Kubernetes 集成", "weight": 5},
-        {"name": "排障工具", "weight": 20},
-        {"name": "自动化与配置", "weight": 10}
-      ]
-    },
-    "NCP-ARI": {
-      "name": "NVIDIA 认证专业人士——AI 机架与互连",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
-      "updated": "2026-12-10",
-      "desc": "专业级（中级）认证，验证部署高密度 AI 基础设施的专业能力，覆盖高密度布线、机架准备、液冷互连/歧管与直流母线供电、安全标准及安装排障，确保数据中心环境为 NVIDIA 平台的峰值性能做好优化。",
-      "audience": "面向专注高密度 AI 集群部署的数据中心基础设施技师：负责前沿 NVIDIA AI 系统的物理就位、部署与验证，衔接设施工程（电力/散热）与网络工程，确保大规模计算集群安全上架、供电并以绝对精度互连。",
-      "exam": {"duration": "2 小时", "price": "$400", "questions": "70 题", "language": "英文"},
-      "topics": [
-        {"name": "数据中心 AI 基础设施基础", "weight": 20},
-        {"name": "AI 数据中心预部署规划与现场评估", "weight": 11},
-        {"name": "AI 平台机架基础设施准备", "weight": 10},
-        {"name": "AI 集群高密度布线安装", "weight": 30},
-        {"name": "线缆支撑系统与承重管理", "weight": 7},
-        {"name": "AI 布线测试、验证与文档", "weight": 12},
-        {"name": "数据中心安全、标准与合规", "weight": 10}
-      ]
-    },
-    "NCP-ADS": {
-      "name": "NVIDIA 认证专业人士——加速数据科学",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/",
-      "updated": "2026-10-30",
-      "desc": "专业级（中级）认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，60–70 题，限时 120 分钟。",
-      "roles": ["数据科学家", "数据工程师", "数据分析师", "机器学习工程师", "AI DevOps 工程师", "应用数据科学家", "软件工程师", "解决方案架构师", "深度学习性能工程师", "研究人员"],
-      "prereq": "2–3 年加速数据科学实战经验；扎实的机器学习与 GPU 加速计算基础；具备 GPU 优化策略与加速数据操作经验；深入理解从数据准备、清洗到模型开发与部署的端到端数据科学工作流，注重利用 GPU 加速提升性能与效率。",
-      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文", "platform": "在线远程监考（官方页面未注明考试平台）。"},
-      "topics": [
-        {"name": "数据分析", "weight": 14},
-        {"name": "数据操作与软件素养", "weight": 19},
-        {"name": "数据准备", "weight": 17},
-        {"name": "GPU 与云计算", "weight": 16},
-        {"name": "机器学习", "weight": 15},
-        {"name": "MLOps", "weight": 19}
-      ]
-    },
-    "NCP-OUSD": {
-      "name": "NVIDIA 认证专业人士——OpenUSD 开发",
-      "level": "专业级",
-      "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
-      "updated": "2026-10-30",
-      "desc": "专业级（中级）认证，验证使用 OpenUSD 构建、维护和优化 3D 内容创作管线的能力。考试为在线远程监考，60–70 题，限时 120 分钟。",
-      "roles": ["OpenUSD 开发者", "系统集成商", "管线工程师", "数据工程师", "数据架构师"],
-      "prereq": "2–3 年 OpenUSD 框架与 Python 或 C++ 编程经验，或完成官方学习指南材料；能够创建 3D 内容、解决技术问题、在协作环境中使用版本控制；理解渲染系统并能优化性能。",
-      "exam": {"duration": "2 小时", "price": "$200", "questions": "60–70 题", "language": "英文"},
-      "topics": [
-        {"name": "合成（Composition）", "weight": 23},
-        {"name": "内容聚合", "weight": 10},
-        {"name": "USD 定制扩展", "weight": 6},
-        {"name": "数据交换", "weight": 15},
-        {"name": "数据建模", "weight": 13},
-        {"name": "调试与排障", "weight": 11},
-        {"name": "管线开发", "weight": 14},
-        {"name": "可视化", "weight": 8}
-      ]
+    {
+     "name": "可信 AI",
+     "weight": 10,
+     "desc": "创建并评估合乎伦理、注重能耗、可靠的人工智能系统，使其能够解读并整合多种形式的数据，并确保其设计与应用方式透明、公平、可验证。",
+     "points": [
+      "阐述可信 AI 的伦理原则。",
+      "阐述数据隐私与数据知情同意重要性之间的平衡。",
+      "阐述如何利用 NVIDIA 及其他技术提升 AI 可信度。",
+      "阐述如何最小化 AI 系统中的偏见。"
+     ],
+     "training": [
+      {
+       "t": "基于大语言模型 (LLM) 的快速应用开发",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-09+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Trustworthy AI for A Better World, NVIDIA",
+       "u": "https://www.nvidia.com/en-us/ai-trust-center/trustworthy-ai/"
+      },
+      {
+       "t": "What Is Trustworthy AI?, NVIDIA Blog",
+       "u": "https://blogs.nvidia.com/blog/what-is-trustworthy-ai/"
+      },
+      {
+       "t": "NIST AI Risk Management Framework",
+       "u": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      {
+       "t": "Google Responsible AI Practices",
+       "u": "https://ai.google/responsibility/responsible-ai-practices/"
+      }
+     ]
     }
+   ]
+  },
+  "NCA-GENM": {
+   "name": "NVIDIA 认证助理——生成式 AI 多模态",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/",
+   "updated": "2026-10-30",
+   "desc": "入门级认证，验证设计、实现和管理能够跨文本、图像、音频模态合成与解释数据的 AI 系统所需的基础技能。考试为在线远程监考，限时 60 分钟。",
+   "audience": "面向参与生成式 AI 多模态模型开发、编程与质量保证的助理级开发者：与 AI 团队协作构建数据集、选择并训练模型、实施模型测试与调试；应理解模型的应用部署，并能进行高质量软件设计与实现、多语言多平台编程及系统更新维护。",
+   "prereq": "对生成式 AI 有基础理解。",
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50–60 道选择题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "核心机器学习与 AI 知识",
+     "weight": 20,
+     "desc": "了解让计算机能够从数据中学习、并做出预测或决策的算法、惯例与技术。",
+     "points": [
+      "在多模态场景下控制训练稳定性。",
+      "编写介绍多模态损失函数的内容。",
+      "应用机器学习基础（特征工程、模型比较、交叉验证）。",
+      "解释非序列神经网络与残差连接。",
+      "设计用于评估多模态管线的统计分析。",
+      "编写面向多模态的迁移学习内容。",
+      "跟踪新兴多模态趋势与技术。",
+      "参与设计、开发并部署节能、可信的多模态 AI 模型。",
+      "运用提示工程原则编写提示词以获得期望结果。",
+      "使用 TensorFlow 或 PyTorch 等深度学习框架。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "使用多模态模型构建 AI 智能体",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-17+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Introduction · Hugging Face LLM Course, Chapter 1",
+       "u": "https://huggingface.co/learn/llm-course/en/chapter1/1"
+      },
+      {
+       "t": "How Transformers Work — DataCamp",
+       "u": "https://www.datacamp.com/tutorial/how-transformers-work"
+      },
+      {
+       "t": "Overfit and Underfit",
+       "u": "https://www.tensorflow.org/tutorials/keras/overfit_and_underfit"
+      },
+      {
+       "t": "Image Classification",
+       "u": "https://catalog.ngc.nvidia.com/orgs/nvidia/collections/imageclassification"
+      },
+      {
+       "t": "What Is a GAN?—Generative Adversarial Networks Explained",
+       "u": "https://aws.amazon.com/what-is/gan/"
+      },
+      {
+       "t": "Dive into Deep Learning — ResNet chapter",
+       "u": "https://d2l.ai/chapter_convolutional-modern/resnet.html"
+      },
+      {
+       "t": "Prompt Engineering Guide",
+       "u": "https://www.promptingguide.ai/"
+      },
+      {
+       "t": "Dive into Deep Learning — Convolutional Neural Networks",
+       "u": "https://d2l.ai/chapter_convolutional-neural-networks/"
+      },
+      {
+       "t": "Multimodal Machine Learning: A Survey and Taxonomy",
+       "u": "https://arxiv.org/abs/1705.09406"
+      },
+      {
+       "t": "Contrastive Representation Learning — Lil'Log",
+       "u": "https://lilianweng.github.io/posts/2021-05-31-contrastive/"
+      },
+      {
+       "t": "scikit-learn — Cross-Validation",
+       "u": "https://scikit-learn.org/stable/modules/cross_validation.html"
+      },
+      {
+       "t": "scikit-learn — Model Evaluation",
+       "u": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+      }
+     ]
+    },
+    {
+     "name": "数据分析",
+     "weight": 10,
+     "desc": "检查、清洗、转换并建模数据，以发现有用信息、支撑结论与决策。",
+     "points": [
+      "了解通过数据挖掘、数据可视化等技术从大型数据集中提取洞察的流程。",
+      "编写多模态场景下注意力图（attention map）相关内容。",
+      "使用专业软件创建图形、图表或其他可视化以呈现数据分析结果。",
+      "识别可能影响研究结果的关系、趋势或各类因素。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "使用多模态模型构建 AI 智能体",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-17+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "What Is Data Visualization? Definition, Examples, and Learning Resources",
+       "u": "https://www.tableau.com/learn/articles/data-visualization"
+      },
+      {
+       "t": "Essential Chart Types for Data Visualization,",
+       "u": "https://chartio.com/learn/charts/essential-chart-types-for-data-visualization/"
+      },
+      {
+       "t": "Guide to Data Cleaning: Definition, Benefits, Components, and How to Clean Your Data",
+       "u": "https://www.tableau.com/learn/articles/what-is-data-cleaning"
+      },
+      {
+       "t": "The Illustrated Transformer",
+       "u": "https://jalammar.github.io/illustrated-transformer/"
+      },
+      {
+       "t": "scikit-learn — Imputation of Missing Values",
+       "u": "https://scikit-learn.org/stable/modules/impute.html"
+      }
+     ]
+    },
+    {
+     "name": "实验与评估",
+     "weight": 25,
+     "desc": "研究如何执行、评估并解读实验，包括 AI 模型评估以及对各种模型架构的评估。",
+     "points": [
+      "协助开发并测试多模态 AI 模型。",
+      "管理并预处理来自多种来源的数据。",
+      "利用多模态模型提升可解释性。",
+      "在多模态场景下检验数据质量与一致性。",
+      "测试 AI 模型以确保其准确性与有效性。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Hugging Face Diffusion Models Course, Units 1–2",
+       "u": "https://huggingface.co/learn/diffusion-course/unit0/1"
+      },
+      {
+       "t": "A Complete Guide to Data Augmentation,",
+       "u": "https://www.datacamp.com/tutorial/complete-guide-data-augmentation"
+      },
+      {
+       "t": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+       "u": "https://arxiv.org/pdf/1706.08500.pdf"
+      },
+      {
+       "t": "Fine-Tuning a Masked Language Model — Hugging Face",
+       "u": "https://huggingface.co/learn/llm-course/en/chapter7/3"
+      },
+      {
+       "t": "Interpretable Machine Learning — Molnar",
+       "u": "https://christophm.github.io/interpretable-ml-book/"
+      },
+      {
+       "t": "Hugging Face LLM Course, Chapter 7 — Fine-Tuning",
+       "u": "https://huggingface.co/learn/llm-course/en/chapter7/1"
+      },
+      {
+       "t": "Dive into Deep Learning — Transformers",
+       "u": "https://d2l.ai/chapter_attention-and-transformers/transformer.html"
+      },
+      {
+       "t": "Hugging Face Evaluate Documentation",
+       "u": "https://huggingface.co/docs/evaluate/index"
+      }
+     ]
+    },
+    {
+     "name": "多模态数据",
+     "weight": 15,
+     "desc": "多模态数据涉及文本、图像、音频、时间序列、地理空间信息等多种数据类型的整合、整理与质量评估，同时需要应对不同模态间信息缺失或不完整的挑战。",
+     "points": [
+      "在资深团队成员指导下，协助部署并评估模型的可扩展性、性能与可靠性。",
+      "构建检索增强生成 (RAG)、聊天机器人、摘要器等 LLM 用例。",
+      "熟悉 Python 自然语言处理包（spaCy、NumPy、向量数据库等）的能力。",
+      "识别满足用户需求所需的系统数据、硬件或软件组件。",
+      "监控数据采集、实验及其他软件流程的运行。",
+      "使用 Python 包（spaCy、NumPy、Keras 等）实现特定的传统机器学习分析。",
+      "在资深团队成员指导下编写软件组件或脚本。"
+     ],
+     "training": [
+      {
+       "t": "使用多模态模型构建 AI 智能体",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-17+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "ASR Overview — NVIDIA Riva",
+       "u": "https://docs.nvidia.com/deeplearning/riva/user-guide/docs/asr/asr-overview.html"
+      },
+      {
+       "t": "Early Fusion vs. Late Fusion in Multimodal Data Processing — GeeksforGeeks",
+       "u": "https://www.geeksforgeeks.org/deep-learning/early-fusion-vs-late-fusion-in-multimodal-data-processing/"
+      },
+      {
+       "t": "CLIP: Connecting Text and Images",
+       "u": "https://openai.com/index/clip/"
+      },
+      {
+       "t": "Multimodal Machine Learning: Data Fusion,",
+       "u": "https://pub.towardsai.net/multimodal-machine-learning-data-fusion-d1d8776e2cb0"
+      },
+      {
+       "t": "Prompt Engineering Guide — RAG",
+       "u": "https://www.promptingguide.ai/techniques/rag"
+      },
+      {
+       "t": "Advanced NLP with spaCy",
+       "u": "https://course.spacy.io/en/"
+      },
+      {
+       "t": "What Is Retrieval-Augmented Generation aka RAG",
+       "u": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/"
+      },
+      {
+       "t": "NumPy — The Absolute Basics for Beginners",
+       "u": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+      },
+      {
+       "t": "Keras Developer Guides",
+       "u": "https://keras.io/guides/"
+      },
+      {
+       "t": "MLflow Documentation",
+       "u": "https://mlflow.org/docs/latest/"
+      },
+      {
+       "t": "NVIDIA Triton Inference Server",
+       "u": "https://github.com/triton-inference-server/server"
+      }
+     ]
+    },
+    {
+     "name": "性能优化",
+     "weight": 10,
+     "desc": "AI 性能优化指通过参与设计、编写迁移学习内容、改进监督训练、超参数调优、严格测试与算力改进，使多模态 AI 模型在能效、可信度与准确性方面持续精进。",
+     "points": [
+      "提升 AI 模型的计算效率并改善输出准确性。",
+      "优化 AI 模型性能，包括超参数调优。",
+      "编写面向多模态的迁移学习内容。",
+      "在资深团队成员指导下协助模型训练与训练优化。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Mixed Precision Training",
+       "u": "https://arxiv.org/abs/1710.03740"
+      },
+      {
+       "t": "Basics of Quantization in Machine Learning (ML) for Beginners",
+       "u": "https://iq.opengenus.org/basics-of-quantization-in-ml/"
+      },
+      {
+       "t": "Neural Network Pruning With Combinatorial Optimization",
+       "u": "https://blog.research.google/2023/08/neural-network-pruning-with.html"
+      },
+      {
+       "t": "Dive into Deep Learning — Hyperparameter Optimization",
+       "u": "https://d2l.ai/chapter_hyperparameter-optimization/"
+      }
+     ]
+    },
+    {
+     "name": "软件开发",
+     "weight": 15,
+     "desc": "设计并实现神经网络架构（如用于生成式图像任务的 U-Net），集成 CLIP 等文本到图像 AI 模型，并运用提示工程来打磨和引导这些系统的生成能力。需熟悉 NVIDIA NeMo、NVIDIA Triton 推理服务器等 NVIDIA SDK。",
+     "points": [
+      "在需求获取、数据收集、进度汇报、部署与集成过程中与客户协作。",
+      "确保遵循最佳实践，保持高标准的软件质量与可靠性。",
+      "运用提示工程更好地引导生成式 AI 模型的输出。",
+      "构建 U-Net，从纯噪声生成图像，并将其用作一类自编码器。",
+      "使用 CLIP 根据英文文本提示生成图像，并用 CLIP 训练文本到图像的扩散模型。"
+     ],
+     "training": [
+      {
+       "t": "深度学习基础 —— 开源课程材料",
+       "u": "https://github.com/NVDLI/fundamentals-of-deep-learning"
+      },
+      {
+       "t": "使用多模态模型构建 AI 智能体",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-17+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Prompt Engineering Guide",
+       "u": "https://www.promptingguide.ai/"
+      },
+      {
+       "t": "NVIDIA NeMo",
+       "u": "https://github.com/NVIDIA/NeMo"
+      },
+      {
+       "t": "NVIDIA Triton Inference Server",
+       "u": "https://github.com/triton-inference-server/server"
+      },
+      {
+       "t": "Hugging Face Diffusion Models Course",
+       "u": "https://huggingface.co/learn/diffusion-course/unit0/1"
+      },
+      {
+       "t": "Zero-Shot Image Classification With OpenAI’s CLIP",
+       "u": "https://www.pinecone.io/learn/series/image-search/zero-shot-image-classification-clip/"
+      },
+      {
+       "t": "CLIP: Connecting Text and Images",
+       "u": "https://openai.com/index/clip/"
+      },
+      {
+       "t": "Introduction to Diffusion Models for Machine Learning",
+       "u": "https://www.assemblyai.com/blog/diffusion-models-for-machine-learning-introduction/"
+      },
+      {
+       "t": "Made With ML — MLOps Course",
+       "u": "https://madewithml.com/"
+      }
+     ]
+    },
+    {
+     "name": "可信 AI",
+     "weight": 5,
+     "desc": "创建并评估合乎伦理、注重能耗、可靠的人工智能系统，使其能够解读并整合多种形式的数据，并确保其设计与应用方式透明、公平、可验证。",
+     "points": [
+      "阐述可信 AI 的伦理原则。",
+      "阐述数据隐私与数据知情同意重要性之间的平衡。",
+      "阐述如何利用 NVIDIA 及其他技术提升 AI 可信度。",
+      "阐述如何最小化 AI 系统中的偏见。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Trustworthy AI for a Better World",
+       "u": "https://www.nvidia.com/en-us/ai-data-science/trustworthy-ai/"
+      },
+      {
+       "t": "What Is Trustworthy AI?",
+       "u": "https://blogs.nvidia.com/blog/what-is-trustworthy-ai/"
+      },
+      {
+       "t": "NIST AI Risk Management Framework 1.0",
+       "u": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      {
+       "t": "Law Professor Explores Racial Bias Implications in Facial Recognition Technology",
+       "u": "https://ucalgary.ca/news/law-professor-explores-racial-bias-implications-facial-recognition-technology"
+      },
+      {
+       "t": "NIST AI RMF Generative AI Profile (NIST.AI.600-1)",
+       "u": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      },
+      {
+       "t": "Generative AI for Beginners — Responsible AI",
+       "u": "https://github.com/microsoft/generative-ai-for-beginners"
+      }
+     ]
+    }
+   ]
+  },
+  "NCA-AMAD": {
+   "name": "NVIDIA 认证助理——AI 模型与应用开发",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
+   "updated": "2026-12-07",
+   "desc": "验证在 NVIDIA 平台上构建、定制和部署 AI 模型与应用所需的基础技能，覆盖 AI 应用全生命周期：选择与定制模型、构建检索与数据管线、优化推理、使用 NVIDIA AI 软件部署，以及在生产环境中评估和改进系统；还涵盖代理式系统（智能体如何规划、使用工具与协调）以及部署所需的规模估算与配置决策。",
+   "audience": "面向入门级 AI 开发者：理解 AI 模型如何被定制、服务化并作为应用消费；能为具体用例选择与评估预训练模型，通过微调或提示工程定制模型，使用推理服务框架部署，并集成到企业应用中。",
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50–60 道选择题",
+    "language": "多语言（官网标注 Multiple，未列明具体语种）",
+    "lab": "无动手实验",
+    "scoring": "通过/不通过（Pass/Fail）"
+   },
+   "topics": [
+    {
+     "name": "智能体 AI（Agentic AI）",
+     "weight": 17,
+     "desc": "考察对智能体 AI 概念的理解，包括推理模式、安全概念与失效模式、多智能体组件、智能体编排、人类监督机制、智能体性能的度量与改进，以及智能体与工具和外部系统的集成。",
+     "points": [
+      "智能体 AI 概念：智能体与生成式 AI、基于规则的系统的区别；核心构建模块；执行框架（harness）与运行时。",
+      "单次 LLM 调用与多步智能体工作流的区别。",
+      "与工具及外部系统的集成，包括 API、工具调用与模型上下文协议 (MCP)。",
+      "通过反馈、模型选择、提示词与工作流打磨来改进性能。",
+      "安全控制：护栏（guardrails）、输出过滤、提示注入防御与幻觉抑制。",
+      "性能度量：任务完成率、准确率、token 用量、延迟、成本，以及多步工作流的资源开销。",
+      "编排与执行顺序，包括工具与 API 集成。",
+      "NVIDIA 智能体构建工具：NVIDIA NeMo、NVIDIA Agent Toolkit、NVIDIA NemoClaw。",
+      "人类监督机制，包括人机协同（human-in-the-loop）工作流。",
+      "状态与上下文管理：无状态/有状态交互与上下文工程。",
+      "多智能体组件、协作模式，以及单智能体与多智能体设计的选型时机。",
+      "安全概念与失效模式，包括追踪（tracing）与 NeMo Guardrails。",
+      "推理模式：ReAct、反思（reflection）、规划器-执行器（planner-executor）。",
+      "智能体的短期与长期记忆及各自适用场景。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "An Easy Introduction to LLM Reasoning, AI Agents, and Test Time Scaling",
+       "u": "https://developer.nvidia.com/blog/an-easy-introduction-to-llm-reasoning-ai-agents-and-test-time-scaling/"
+      },
+      {
+       "t": "Build Efficient AI Agents Through Model Distillation With the NVIDIA Data Flywheel Blueprint",
+       "u": "https://developer.nvidia.com/blog/build-efficient-ai-agents-through-model-distillation-with-nvidias-data-flywheel-blueprint/"
+      },
+      {
+       "t": "Building for the Rising Complexity of Agentic Systems with Extreme Co Design | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/building-for-the-rising-complexity-of-agentic-systems-with-extreme-co-design/"
+      },
+      {
+       "t": "Building NVIDIA Nemotron 3 Agents for Reasoning Multimodal RAG Voice and Safety | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/building-nvidia-nemotron-3-agents-for-reasoning-multimodal-rag-voice-and-safety/"
+      },
+      {
+       "t": "Building your First LLM Agent Application | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/building-your-first-llm-agent-application/"
+      },
+      {
+       "t": "Guardrail Types — NVIDIA NeMo Guardrails Library Developer Guide",
+       "u": "https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/rail-types"
+      },
+      {
+       "t": "Hallucinations & Fact-Checking — NVIDIA NeMo Guardrails Library Developer Guide",
+       "u": "https://docs.nvidia.com/nemo/guardrails/configure-guardrails/guardrail-catalog/fact-checking"
+      },
+      {
+       "t": "Interactive Workflows Guide — NVIDIA NeMo Agent Toolkit",
+       "u": "https://docs.nvidia.com/nemo/agent-toolkit/latest/build-workflows/advanced/interactive-workflows.html"
+      },
+      {
+       "t": "Introduction to LLM Agents",
+       "u": "https://developer.nvidia.com/blog/introduction-to-llm-agents/"
+      },
+      {
+       "t": "Mastering Agentic Techniques AI Agent Customization | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-customization/"
+      },
+      {
+       "t": "Mastering Agentic Techniques AI Agent Evaluation | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-evaluation/"
+      },
+      {
+       "t": "NVIDIA NeMo Agent Toolkit as an MCP Client",
+       "u": "https://docs.nvidia.com/nemo/agent-toolkit/latest/build-workflows/mcp-client.html"
+      },
+      {
+       "t": "Route AI Agents Across Models with NVIDIA NeMo Switchyard",
+       "u": "https://developer.nvidia.com/blog/route-ai-agent-workloads-across-models-with-nvidia-nemo-switchyard/"
+      },
+      {
+       "t": "What are Autonomous AI Agents? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/ai-agents/"
+      },
+      {
+       "t": "What Is Data Flywheel? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/data-flywheel/"
+      },
+      {
+       "t": "What are Multi Agent Systems? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/multi-agent-systems/"
+      }
+     ]
+    },
+    {
+     "name": "数据处理与数据飞轮",
+     "weight": 17,
+     "desc": "采集原始数据并去除噪声、个人身份信息 (PII) 及有毒有害内容，将其转化为有意义的结构化信息，构建高质量数据集，并形成自我改进的闭环（数据飞轮），持续优化 AI 模型、产出更好结果。",
+     "points": [
+      "特征工程、特征存储（feature store）与探索性数据分析。",
+      "数据治理标准、可审计的数据血缘与溯源、模型风险管理。",
+      "数据摄取与 ETL 组件，包括使用 Spark、Databricks、Kafka、NVIDIA RAPIDS 的分布式处理。",
+      "数据预处理与清洗，包括数据标注与文本预处理。",
+      "隐私要求：PII 处理、数据保留、数据主权、偏见与滥用风险。",
+      "结构化、半结构化与非结构化数据。",
+      "AI 评估指标与数据集，包括为何面向具体应用的评估可能比通用基准更有用。",
+      "数据质量问题：缺失值、重复、过期。",
+      "数据飞轮：反馈收集、利用生产数据持续改进及其相关挑战。",
+      "训练、推理与检索数据流；批处理与流式处理。",
+      "数据就绪度、质量与可靠性对模型性能的影响。",
+      "生产质量监控：准确率、事实依据性（groundedness）、幻觉率与任务完成情况。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "7 Drop in Replacements to Instantly Speed up your Python Data Science Workflows | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/7-drop-in-replacements-to-instantly-speed-up-your-python-data-science-workflows/"
+      },
+      {
+       "t": "Agent Evaluation in NVIDIA NeMo Agent Toolkit",
+       "u": "https://docs.nvidia.com/nemo/agent-toolkit/latest/improve-workflows/evaluate.html"
+      },
+      {
+       "t": "Amazon SageMaker ML Lineage Tracking",
+       "u": "https://docs.aws.amazon.com/sagemaker/latest/dg/lineage-tracking.html"
+      },
+      {
+       "t": "Canada Goes All In on AI",
+       "u": "https://blogs.nvidia.com/blog/canada-all-in/"
+      },
+      {
+       "t": "Enhance your AI Agent with Data Flywheels Using NVIDIA NeMo Microservices | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/enhance-your-ai-agent-with-data-flywheels-using-nvidia-nemo-microservices/"
+      },
+      {
+       "t": "Evaluation Benchmarks — NVIDIA NeMo Platform Documentation",
+       "u": "https://docs.nvidia.com/nemo/microservices/26.3.1/evaluator/benchmarks/index.html"
+      },
+      {
+       "t": "GPUs for ETL? Optimizing ETL Architecture for Apache Spark SQL Operations",
+       "u": "https://developer.nvidia.com/blog/gpus-for-etl-optimizing-etl-architecture-for-apache-spark-sql-operations/"
+      },
+      {
+       "t": "GPUs for ETL? Run Faster, Less Costly Workloads with NVIDIA RAPIDS Accelerator for Apache Spark and Databricks",
+       "u": "https://developer.nvidia.com/blog/gpus-for-etl-run-faster-less-costly-workloads-with-nvidia-rapids-accelerator-for-apache-spark-and-databricks/"
+      },
+      {
+       "t": "Grandmaster Pro Tip: Winning First Place in Kaggle Competition with Feature Engineering Using cuDF pandas",
+       "u": "https://developer.nvidia.com/blog/grandmaster-pro-tip-winning-first-place-in-kaggle-competition-with-feature-engineering-using-nvidia-cudf-pandas/"
+      },
+      {
+       "t": "How AI Query Engines Unlock Enterprise Data",
+       "u": "https://blogs.nvidia.com/blog/ai-query-engines-agentic-ai/"
+      },
+      {
+       "t": "Mastering Agentic Techniques AI Agent Evaluation | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-evaluation/"
+      },
+      {
+       "t": "Mastering LLM Techniques Evaluation | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/mastering-llm-techniques-evaluation/"
+      },
+      {
+       "t": "Mastering LLM Techniques: Text Data Processing",
+       "u": "https://developer.nvidia.com/blog/mastering-llm-techniques-data-preprocessing/"
+      },
+      {
+       "t": "Maximize AI Agent Performance with Data Flywheels Using NVIDIA NeMo Microservices",
+       "u": "https://developer.nvidia.com/blog/maximize-ai-agent-performance-with-data-flywheels-using-nvidia-nemo-microservices"
+      },
+      {
+       "t": "New NVIDIA AI Blueprint Detects Fraudulent Credit Card Transactions",
+       "u": "https://blogs.nvidia.com/blog/ai-blueprint-fraud-detection/"
+      },
+      {
+       "t": "What Is Data Flywheel? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/data-flywheel/"
+      },
+      {
+       "t": "What Is Retrieval-Augmented Generation, aka RAG?",
+       "u": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/"
+      }
+     ]
+    },
+    {
+     "name": "推理概念",
+     "weight": 15,
+     "desc": "AI 推理的基础知识，包括推理服务基础设施、推理管线的阶段与模式、优化技术、吞吐量/延迟/性能的提升，以及推理成本的理解。",
+     "points": [
+      "推理服务基础设施：模型服务器、网关与路由、供应商抽象、Dynamo、自动扩缩容、请求排队、冷启动与扩展策略。",
+      "推理管线阶段与模式：prefill 与 decode、实时推理与批量推理。",
+      "优化技术：量化与精度权衡、KV 与前缀缓存、投机解码、张量并行、分离式服务（disaggregated serving），以及上下文长度对 GPU 显存的影响。",
+      "批量、实时与流式服务的服务化最佳实践。",
+      "通过批处理、token 流式输出、TensorRT-LLM、量化设置与缓存提升吞吐与延迟表现。",
+      "延迟与吞吐量的权衡。",
+      "性能度量：延迟、吞吐量、首 token 时间 (TTFT) 与负载测试。",
+      "推理成本驱动因素：模型规模、token 量、流量、硬件与延迟目标。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "API Reference — NVIDIA NIM for Large Language Models and Vision Language Models",
+       "u": "https://docs.nvidia.com/nim/large-language-models/latest/api-reference.html"
+      },
+      {
+       "t": "Batchers — NVIDIA Triton Inference Server",
+       "u": "https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html"
+      },
+      {
+       "t": "Caching NIM Models — NVIDIA NIM Operator",
+       "u": "https://docs.nvidia.com/nim-operator/latest/cache.html"
+      },
+      {
+       "t": "Introducing New KV Cache Reuse Optimizations in NVIDIA TensorRT LLM | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/introducing-new-kv-cache-reuse-optimizations-in-nvidia-tensorrt-llm/"
+      },
+      {
+       "t": "LLM Inference Benchmarking: Fundamental Concepts",
+       "u": "https://developer.nvidia.com/blog/llm-benchmarking-fundamental-concepts/"
+      },
+      {
+       "t": "Mastering LLM Techniques: Inference Optimization",
+       "u": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/"
+      },
+      {
+       "t": "Metrics — NVIDIA NIM LLMs Benchmarking",
+       "u": "https://docs.nvidia.com/nim/benchmarking/llm/latest/metrics.html"
+      },
+      {
+       "t": "NVIDIA NIM Operator",
+       "u": "https://docs.nvidia.com/nim-operator/latest/index.html"
+      },
+      {
+       "t": "NVIDIA TensorRT LLM Now Accelerates Encoder Decoder Models with in Flight Batching | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-now-accelerates-encoder-decoder-models-with-in-flight-batching/"
+      },
+      {
+       "t": "Optimizing LLMs for Performance and Accuracy with Post Training Quantization | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/optimizing-llms-for-performance-and-accuracy-with-post-training-quantization/"
+      },
+      {
+       "t": "Overview — NVIDIA NIM LLMs Benchmarking",
+       "u": "https://docs.nvidia.com/nim/benchmarking/llm/latest/overview.html"
+      },
+      {
+       "t": "Overview — TensorRT LLM",
+       "u": "https://nvidia.github.io/TensorRT-LLM/latest/overview.html"
+      },
+      {
+       "t": "Paged Attention, IFB and Request Scheduling — TensorRT LLM",
+       "u": "https://nvidia.github.io/TensorRT-LLM/latest/features/paged-attention-ifb-scheduler.html"
+      },
+      {
+       "t": "Parameters and Best Practices — NVIDIA NIM LLMs Benchmarking",
+       "u": "https://docs.nvidia.com/nim/benchmarking/llm/latest/parameters.html"
+      },
+      {
+       "t": "Sparse Attention — TensorRT LLM",
+       "u": "https://nvidia.github.io/TensorRT-LLM/latest/features/sparse-attention.html"
+      },
+      {
+       "t": "Troubleshooting GPU Memory Out-of-Memory Errors — NVIDIA NIM for Large Language Models",
+       "u": "https://docs.nvidia.com/nim/large-language-models/latest/troubleshooting/memory.html"
+      }
+     ]
+    },
+    {
+     "name": "模型定制与微调概念",
+     "weight": 14,
+     "desc": "将通用预训练 AI 模型或大语言模型 (LLM) 适配到特定任务或用例的关键概念，包括微调类型与方法、数据要求、风险、部署前测试与验证，以及微调模型的部署。",
+     "points": [
+      "通过适配器服务（adapter serving）或模型合并部署微调模型。",
+      "在部署前用 A/B 测试与离线实验验证 AI 模型的效果。",
+      "微调方法：SFT、PEFT、LoRA、QLoRA、RLHF、偏好优化（DPO、KTO、GRPO）、蒸馏与指令微调。",
+      "微调风险：灾难性遗忘与过拟合。",
+      "选择微调方案并准备带标注的训练数据。",
+      "什么是微调、何时使用微调及其数据要求。",
+      "RAG 与检索最佳实践：文档摄取、分块、嵌入、向量索引、查询与检索工作流、混合搜索与重排序。",
+      "面向文本、代码与多模态数据的 RAG 管线组件；语义搜索与混合搜索。",
+      "提示工程、RAG 与微调之间的权衡，包括数据需求与成本/工作量。",
+      "提示工程与优化：系统提示词、零样本/少样本提示、思维链提示、结构化输出与提示词优化。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Announcing NVIDIA Merlin: An Application Framework for Deep Recommender Systems",
+       "u": "https://developer.nvidia.com/blog/announcing-nvidia-merlin-application-framework-for-deep-recommender-systems/"
+      },
+      {
+       "t": "Customize Prompts in NVIDIA RAG Blueprint",
+       "u": "https://docs.nvidia.com/rag/latest/prompt-customization.html"
+      },
+      {
+       "t": "Develop Multilingual and Cross-Lingual Information Retrieval Systems with Efficient Data Storage (NVIDIA Developer Blog)",
+       "u": "https://developer.nvidia.com/blog/develop-multilingual-and-cross-lingual-information-retrieval-systems-with-efficient-data-storage/"
+      },
+      {
+       "t": "Enable Hybrid Search Support for NVIDIA RAG Blueprint",
+       "u": "https://docs.nvidia.com/rag/latest/hybrid_search.html"
+      },
+      {
+       "t": "Enable Reasoning for NVIDIA RAG Blueprint",
+       "u": "https://docs.nvidia.com/rag/latest/enable-nemotron-thinking.html"
+      },
+      {
+       "t": "End-to-End Workflow for Guided Decoding with TensorRT-LLM Backend — NVIDIA Triton Inference Server",
+       "u": "https://docs.nvidia.com/deeplearning/triton-inference-server/archives/triton-inference-server-2600/user-guide/docs/tensorrtllm_backend/docs/guided_decoding.html"
+      },
+      {
+       "t": "Enhancing RAG Applications with NVIDIA NIM | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/enhancing-rag-applications-with-nvidia-nim/"
+      },
+      {
+       "t": "Finding the Best Chunking Strategy for Accurate AI Responses",
+       "u": "https://developer.nvidia.com/blog/finding-the-best-chunking-strategy-for-accurate-ai-responses/"
+      },
+      {
+       "t": "Fine Tune and Align LLMs Easily with NVIDIA NeMo Customizer | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/fine-tune-and-align-llms-easily-with-nvidia-nemo-customizer/"
+      },
+      {
+       "t": "Guided Decoding — TensorRT LLM",
+       "u": "https://nvidia.github.io/TensorRT-LLM/latest/features/guided-decoding.html"
+      },
+      {
+       "t": "Mastering LLM Techniques: Customization",
+       "u": "https://developer.nvidia.com/blog/selecting-large-language-model-customization-techniques/"
+      },
+      {
+       "t": "NVIDIA Glossary - What Is a Vector Database?",
+       "u": "https://www.nvidia.com/en-us/glossary/vector-database/"
+      },
+      {
+       "t": "NVIDIA NeMo Retriever Delivers Accurate Multimodal PDF Data Extraction 15x Faster | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/nvidia-nemo-retriever-delivers-accurate-multimodal-pdf-data-extraction-15x-faster/"
+      },
+      {
+       "t": "RAG 101: Demystifying Retrieval-Augmented Generation Pipelines (NVIDIA Developer Blog)",
+       "u": "https://developer.nvidia.com/blog/rag-101-demystifying-retrieval-augmented-generation-pipelines/"
+      },
+      {
+       "t": "RAG 101: Retrieval-Augmented Generation Questions Answered",
+       "u": "https://developer.nvidia.com/blog/rag-101-retrieval-augmented-generation-questions-answered/"
+      },
+      {
+       "t": "Seamlessly Deploying a Swarm of LoRA Adapters with NVIDIA NIM",
+       "u": "https://developer.nvidia.com/blog/seamlessly-deploying-a-swarm-of-lora-adapters-with-nvidia-nim/"
+      },
+      {
+       "t": "Tune and Deploy LoRA LLMs with NVIDIA TensorRT-LLM",
+       "u": "https://developer.nvidia.com/blog/tune-and-deploy-lora-llms-with-nvidia-tensorrt-llm/"
+      }
+     ]
+    },
+    {
+     "name": "模型与模型类型",
+     "weight": 11,
+     "desc": "了解计算机视觉、非语言与语言模型等各类模型及类型，理解模型选型标准与约束，并评估模型的有效性与可解释性。",
+     "points": [
+      "神经网络与经典机器学习模型的对比。",
+      "计算机视觉任务与模型类型：图像分类、目标检测、分割与 OCR。",
+      "为何并行计算适合神经网络训练与推理。",
+      "非语言模型类型：嵌入、重排序、多模态、全模态（omni）、视觉-语言与世界基础模型；生成式与判别式模型。",
+      "NVIDIA 模型家族及其用例，包括 Nemotron。",
+      "评估模型的有效性、鲁棒性与可解释性。",
+      "语言模型类型：LLM、小语言模型、推理模型、基座与指令微调模型、开源与专有模型、稠密与混合专家 (MoE) 模型、基础模型与任务专用模型。",
+      "模型选型标准：工作负载匹配度与规模、成本、性能约束。",
+      "LLM 核心机制：token、上下文窗口、自回归生成、潜空间/嵌入空间。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Build Agentic AI with Multimodal Foundation Models | NVIDIA Nemotron",
+       "u": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"
+      },
+      {
+       "t": "Demystifying AI Inference Deployments for Trillion Parameter Large Language Models | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/demystifying-ai-inference-deployments-for-trillion-parameter-large-language-models/"
+      },
+      {
+       "t": "How Small Language Models Are Key to Scalable Agentic AI",
+       "u": "https://developer.nvidia.com/blog/how-small-language-models-are-key-to-scalable-agentic-ai/"
+      },
+      {
+       "t": "Inside NVIDIA Blackwell Ultra: The Chip Powering the AI Factory Era",
+       "u": "https://developer.nvidia.com/blog/inside-nvidia-blackwell-ultra-the-chip-powering-the-ai-factory-era/"
+      },
+      {
+       "t": "Multi-Turn Conversation Support for NVIDIA RAG Blueprint",
+       "u": "https://docs.nvidia.com/rag/latest/multiturn.html"
+      },
+      {
+       "t": "NVIDIA Launches Open Models and Data to Accelerate AI Innovation",
+       "u": "https://blogs.nvidia.com/blog/open-models-data-ai/"
+      },
+      {
+       "t": "Overview of NVIDIA NeMo Retriever Reranking NIM",
+       "u": "https://docs.nvidia.com/nim/nemo-retriever/text-reranking/latest/overview.html"
+      },
+      {
+       "t": "Overview — TAO Toolkit",
+       "u": "https://docs.nvidia.com/tao/tao-toolkit/latest/text/overview.html"
+      },
+      {
+       "t": "Paged Attention, IFB and Request Scheduling — TensorRT LLM",
+       "u": "https://nvidia.github.io/TensorRT-LLM/latest/features/paged-attention-ifb-scheduler.html"
+      },
+      {
+       "t": "Parallelisms Guide — Megatron Bridge",
+       "u": "https://docs.nvidia.com/nemo/megatron-bridge/latest/parallelisms.html"
+      },
+      {
+       "t": "Streamline Evaluation of LLMs for Accuracy with NVIDIA NeMo Evaluator",
+       "u": "https://developer.nvidia.com/blog/streamline-evaluation-of-llms-for-accuracy-with-nvidia-nemo-evaluator/"
+      },
+      {
+       "t": "The Kaggle Grandmasters Playbook 7 Battle Tested Modeling Techniques for Tabular Data | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/the-kaggle-grandmasters-playbook-7-battle-tested-modeling-techniques-for-tabular-data/"
+      },
+      {
+       "t": "Training Instance Segmentation Models Using Mask R-CNN on the NVIDIA TAO Toolkit",
+       "u": "https://developer.nvidia.com/blog/training-instance-segmentation-models-using-maskrcnn-on-tao-toolkit/"
+      },
+      {
+       "t": "Vision Language Model Prompt Engineering Guide for Image and Video Understanding | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/vision-language-model-prompt-engineering-guide-for-image-and-video-understanding/"
+      },
+      {
+       "t": "What Are AI Tokens? The Language and Currency Powering Modern AI",
+       "u": "https://blogs.nvidia.com/blog/ai-tokens-explained/"
+      },
+      {
+       "t": "What Is Computer Vision and Why Does It Matter? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/computer-vision/"
+      },
+      {
+       "t": "What Is Deep Learning and Why Does It Matter? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/deep-learning/"
+      }
+     ]
+    },
+    {
+     "name": "NVIDIA AI Enterprise 与 Blueprints 概览",
+     "weight": 10,
+     "desc": "如何使用受支持的 NVIDIA 库、微服务与框架构建企业 AI 工作流，从原型走向生产，简化 AI 应用开发并优化硬件利用率。",
+     "points": [
+      "在基础设施上部署与编排 AI 服务：容器、Kubernetes、模型与微服务部署、基础设施即代码、服务网格。",
+      "NVIDIA AI Enterprise：定位、解决的企业问题与部署环境。",
+      "NVIDIA Blueprints 作为参考架构：将蓝图匹配到业务场景，并基于 NVIDIA NIM 构建。",
+      "在本地、云、边缘与混合环境中保持一致的 AI 部署，包括为掌控数据而自托管。",
+      "LLM 驱动应用的生产力用例。",
+      "NVIDIA NIM 微服务：模型打包、加速推理、感知算力的选型，以及与传统模型服务的区别。",
+      "NVIDIA AI Factory 架构：技术栈分层、各层职能，以及基础设施、平台、模型、应用与工作负载画像之间的关系。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "A Simple Guide to Deploying Generative AI with NVIDIA NIM",
+       "u": "https://developer.nvidia.com/blog/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/"
+      },
+      {
+       "t": "Air-Gapped Environments — NVIDIA NIM Operator",
+       "u": "https://docs.nvidia.com/nim-operator/latest/air-gap.html"
+      },
+      {
+       "t": "Enterprise AI Factory Overview — NVIDIA Enterprise AI Factory Design Guide",
+       "u": "https://docs.nvidia.com/ai-enterprise/planning-resource/ai-factory-white-paper/latest/ai-factory-overview.html"
+      },
+      {
+       "t": "Horizontal Autoscaling of NVIDIA NIM Microservices on Kubernetes,",
+       "u": "https://developer.nvidia.com/blog/horizontal-autoscaling-of-nvidia-nim-microservices-on-kubernetes/"
+      },
+      {
+       "t": "NVIDIA AI Enterprise | Cloud-Native Software Platform",
+       "u": "https://www.nvidia.com/en-us/data-center/products/ai-enterprise/"
+      },
+      {
+       "t": "NVIDIA NIM Agent Blueprints Fast-Forward Next Wave of Enterprise Generative AI",
+       "u": "https://blogs.nvidia.com/blog/nim-agent-blueprints/"
+      },
+      {
+       "t": "NVIDIA NIM Offers Optimized Inference Microservices for Deploying AI Models at Scale",
+       "u": "https://developer.nvidia.com/blog/nvidia-nim-offers-optimized-inference-microservices-for-deploying-ai-models-at-scale/"
+      },
+      {
+       "t": "What Is Retrieval-Augmented Generation, aka RAG?",
+       "u": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/"
+      }
+     ]
+    },
+    {
+     "name": "物理 AI（Physical AI）",
+     "weight": 6,
+     "desc": "物理 AI 概念，理解面向机器人的仿真与数字孪生，识别 NVIDIA 物理 AI 模型家族及用例。",
+     "points": [
+      "物理 AI 与数字 AI 的区别：三计算机模式、机器人与自主机器用例、边缘推理。",
+      "面向机器人的仿真与数字孪生：NVIDIA Omniverse、NVIDIA Isaac Sim、合成数据、域随机化、仿真到现实 (sim-to-real) 差距与 sim-to-real 飞轮。",
+      "NVIDIA 物理 AI 模型家族及用例，包括 NVIDIA Cosmos 与 NVIDIA Isaac GR00T。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Closing the Sim2Real Gap with NVIDIA Isaac Sim and NVIDIA Isaac Replicator",
+       "u": "https://developer.nvidia.com/blog/closing-the-sim2real-gap-with-nvidia-isaac-sim-and-nvidia-isaac-replicator/"
+      },
+      {
+       "t": "Perception Data Generation (Replicator) — Isaac Sim Documentation",
+       "u": "https://docs.isaacsim.omniverse.nvidia.com/6.0.0/replicator_tutorials/index.html"
+      },
+      {
+       "t": "Physical AI Accelerated by Three NVIDIA Computers for Robot Training, Simulation and Inference",
+       "u": "https://blogs.nvidia.com/blog/three-computers-robotics/"
+      },
+      {
+       "t": "Physical AI Learning",
+       "u": "https://docs.nvidia.com/learning/physical-ai/"
+      },
+      {
+       "t": "What Is Physical AI? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/generative-physical-ai/"
+      },
+      {
+       "t": "What Is Synthetic Data Generation? | NVIDIA Glossary",
+       "u": "https://www.nvidia.com/en-us/glossary/synthetic-data-generation/"
+      }
+     ]
+    },
+    {
+     "name": "容量规划与配置",
+     "weight": 10,
+     "desc": "模型生命周期管理、AI 监控概念与指标、AI Factory 运维、AI 工作负载的算力参数与容量规划，以及已部署系统的可观测性组件。",
+     "points": [
+      "模型生命周期管理：生命周期与发布管理、重训练触发条件、版本管理。",
+      "AI 监控概念与指标：可观测性、训练后漂移、延迟、吞吐量、健康指标、SLA 违约检测、MTTD 与 MTTR。",
+      "AI 工作负载算力规划：GPU 显存、副本数、水平/垂直扩展、并发用户数、吞吐量与延迟 SLA。",
+      "AI Factory 运维：工具链集成、运行手册 (runbook) 与操作预案 (playbook)。",
+      "影响工作负载性能的算力参数：批大小、最大序列长度、精度设置、硬件利用率与成本权衡、Run:AI 算力管理。",
+      "已部署系统的可观测性组件：仪表盘、提示词/智能体/检索追踪、日志与告警、遥测、漂移检测与异常检测。"
+     ],
+     "training": [
+      {
+       "t": "AI 模型与应用开发基础",
+       "u": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-30+V1"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Advancing Anomaly Detection for Industry Applications with NVIDIA NV-Tesseract-AD",
+       "u": "https://developer.nvidia.com/blog/advancing-anomaly-detection-for-industry-applications-with-nvidia-nv-tesseract-ad/"
+      },
+      {
+       "t": "Control Plane Operations — NVIDIA Cloud Functions",
+       "u": "https://docs.nvidia.com/nvcf/runbooks"
+      },
+      {
+       "t": "Mastering LLM Techniques: Inference Optimization",
+       "u": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/"
+      },
+      {
+       "t": "Maximize AI Agent Performance with Data Flywheels Using NVIDIA NeMo Microservices",
+       "u": "https://developer.nvidia.com/blog/maximize-ai-agent-performance-with-data-flywheels-using-nvidia-nemo-microservices/"
+      },
+      {
+       "t": "Maximizing GPU Utilization with NVIDIA Run:ai and NVIDIA NIM",
+       "u": "https://developer.nvidia.com/blog/maximizing-gpu-utilization-with-nvidia-runai-and-nvidia-nim/"
+      },
+      {
+       "t": "NVIDIA DSX Gives Infrastructure Builders the Playbook for AI Factories",
+       "u": "https://nvidianews.nvidia.com/news/dsx-infrastructure-ai-factory"
+      },
+      {
+       "t": "Observability — NVIDIA AI Factory for Government Reference Design",
+       "u": "https://docs.nvidia.com/ai-enterprise/planning-resource/ai-factory-reference-design-for-government-white-paper/latest/observability.html"
+      },
+      {
+       "t": "Optimizing Inference Efficiency for LLMs at Scale with NVIDIA NIM Microservices | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/optimizing-inference-efficiency-for-llms-at-scale-with-nvidia-nim-microservices/"
+      },
+      {
+       "t": "Telemetry and Observability — NVIDIA Cloud Accelerator Documentation",
+       "u": "https://docs.nvidia.com/ncx/ncp-software-reference-guide/latest/telemetry-observability.html"
+      }
+     ]
+    }
+   ]
+  },
+  "NCA-AIIO": {
+   "name": "NVIDIA 认证助理——AI 基础设施与运维",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
+   "updated": "2026-11-03",
+   "desc": "入门级认证，验证与基础设施和运维相关的 AI 计算基础概念。考试为在线远程监考，共 50 题，限时 60 分钟。",
+   "audience": "面向刚进入 AI 基础设施与运维领域的 IT 专业人员，覆盖从技术售前到数据中心运维的广泛角色。",
+   "prereq": "对数据中心基础设施有基础理解。",
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "AI 核心知识",
+     "weight": 38,
+     "desc": "聚焦 NVIDIA AI 生态：软件栈、AI/ML/DL 核心概念、架构对比（GPU/CPU、训练/推理），以及 AI 的落地与用例。",
+     "points": [
+      "描述 AI 环境中使用的 NVIDIA 软件栈。",
+      "比较训练与推理架构的需求与考量。",
+      "区分 AI、机器学习与深度学习的概念。",
+      "解释近年来 AI 快速进步与普及的驱动因素。",
+      "解释关键 AI 用例与行业。",
+      "解释各类 NVIDIA 解决方案的用途与适用场景。",
+      "描述 AI 开发与部署生命周期相关的软件组件。",
+      "比较 GPU 与 CPU 架构。"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施与运维基础",
+       "u": "https://academy.nvidia.com/en/course/ai-infrastructure-operations-fundamentals/?cm=64727"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA® TensorRT™, NVIDIA Developer",
+       "u": "https://developer.nvidia.com/tensorrt"
+      },
+      {
+       "t": "Deep Learning Training vs. Inference: Do You Know the Difference?, by AI TutorMaster, Medium",
+       "u": "https://medium.com/@AITutorMaster/deep-learning-training-vs-inference-do-you-know-the-difference-72e136a0a070"
+      },
+      {
+       "t": "Understanding Machine Learning Inference, Run:ai",
+       "u": "https://developer.nvidia.com/topics/ai/ai-inference"
+      },
+      {
+       "t": "Tips on Scaling Storage for AI Training and Inferencing, NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/tips-on-scaling-storage-for-ai-training-and-inferencing/"
+      },
+      {
+       "t": "What Is Machine Learning (ML)?, IBM",
+       "u": "https://www.ibm.com/topics/machine-learning"
+      },
+      {
+       "t": "Machine Learning: What It Is and Why It Matters, SAS",
+       "u": "https://www.sas.com/en_us/insights/analytics/machine-learning.html"
+      },
+      {
+       "t": "What Are Large Language Models Used For?, NVIDIA Blog",
+       "u": "https://blogs.nvidia.com/blog/what-are-large-language-models-used-for/"
+      },
+      {
+       "t": "NVIDIA GPU Operator: Simplifying GPU Management in Kubernetes, NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/nvidia-gpu-operator-simplifying-gpu-management-in-kubernetes"
+      },
+      {
+       "t": "CPU vs. GPU: What’s the Difference?, Intel",
+       "u": "https://www.intel.com/content/www/us/en/products/docs/processors/cpu-vs-gpu.html"
+      }
+     ]
+    },
+    {
+     "name": "AI 基础设施",
+     "weight": 40,
+     "desc": "聚焦硬件识别、GPU 基础设施扩展、供电与散热、本地与云的对比、集群组件、机房需求、AI 网络、数据中心协议、高速网络选型，以及 DPU 在数据中心中的价值。",
+     "points": [
+      "识别特定 AI 训练任务用例的硬件需求。",
+      "针对不同用例扩展 GPU 基础设施。",
+      "识别数据中心供电与散热需求的关键概念与高层规格。",
+      "阐述本地与云基础设施的关键优势、挑战与考量。",
+      "识别加速计算基础设施集群的关键组件与考量。",
+      "识别机房设施需求。",
+      "确定 AI 工作负载的网络需求。",
+      "识别并描述数据中心网络协议与关键概念。",
+      "识别高速数据中心网络选项及其用例。",
+      "解释 DPU 在数据中心中的用途与收益。"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施与运维基础",
+       "u": "https://academy.nvidia.com/en/course/ai-infrastructure-operations-fundamentals/?cm=64727"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Offloading and Isolating Data Center Workloads With NVIDIA Bluefield® DPU, NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/offloading-and-isolating-data-center-workloads-with-bluefield-dpu"
+      },
+      {
+       "t": "NVIDIA DGX SuperPOD™ Reference Architecture, NVIDIA Docs Hub",
+       "u": "https://docs.nvidia.com/dgx-superpod/reference-architecture-scalable-infrastructure-b200/latest/index.html"
+      },
+      {
+       "t": "Power Constraints and AI Workloads: The Hidden Challenges of High-Density Data Centers, by Jeff Barber, NetZero News, LinkedIn",
+       "u": "https://www.linkedin.com/pulse/power-constraints-ai-workloads-hidden-challenges-data-jeff-barber"
+      },
+      {
+       "t": "High-Density Servers: Maximizing Efficiency and Performance in Data Centers, FS",
+       "u": "https://community.fs.com/article/highdensity-servers-maximizing-efficiency-and-performance-in-data-centers.html"
+      },
+      {
+       "t": "Introduction to the NVIDIA DGX™ H100 System, NVIDIA Docs Hub",
+       "u": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html#dgx-h100-component-descriptions"
+      },
+      {
+       "t": "InfiniBand Key Features, NVIDIA Academy Vimeo",
+       "u": "https://vimeo.com/524936974"
+      },
+      {
+       "t": "Modernizing GPU Network Data Transfer With NVIDIA NVSwitch™, AMAX",
+       "u": "https://www.nvidia.com/en-us/data-center/nvlink/"
+      },
+      {
+       "t": "Accelerating IO in the Modern Data Center: Network IO, NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/accelerating-io-in-the-modern-data-center-network-io/"
+      }
+     ]
+    },
+    {
+     "name": "AI 运维",
+     "weight": 22,
+     "desc": "聚焦管理与监控 AI 数据中心的核心技能：集群编排与作业调度、GPU 监控指标，以及加速 AI 基础设施的虚拟化考量。",
+     "points": [
+      "描述 AI 数据中心管理与监控要点。",
+      "描述 AI 集群编排与作业调度要点。",
+      "阐述 GPU 监控的关键度量与标准。",
+      "识别加速基础设施虚拟化的关键考量。"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施与运维基础",
+       "u": "https://academy.nvidia.com/en/course/ai-infrastructure-operations-fundamentals/?cm=64727"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Baseboard Management Controller, NVIDIA Docs Hub",
+       "u": "https://docs.nvidia.com/igx-orin/bmc/latest/introduction.html"
+      },
+      {
+       "t": "NVIDIA Base Command™, NVIDIA",
+       "u": "https://www.nvidia.com/en-us/data-center/base-command/"
+      },
+      {
+       "t": "NVIDIA DCGM, NVIDIA Developer",
+       "u": "https://developer.nvidia.com/dcgm"
+      },
+      {
+       "t": "Out-of-Band Management Networks, Management Networks for Dell EMC Networking Configuration Guide, Dell Technologies",
+       "u": "https://infohub.delltechnologies.com/en-us/l/management-networks-for-dell-emc-networking-configuration-guide/out-of-band-management-networks/"
+      },
+      {
+       "t": "Kubernetes Documentation, Kubernetes",
+       "u": "https://kubernetes.io/docs/home/"
+      },
+      {
+       "t": "Let’s Explore the Importance of Job Scheduling in a Cloud Environment, by Changju Lee, Samsung SDS",
+       "u": "https://www.samsungsds.com/en/techreport/job-scheduling.html"
+      },
+      {
+       "t": "What Is a Container?, Docker",
+       "u": "https://www.docker.com/resources/what-container/"
+      },
+      {
+       "t": "Slurm Workload Manager—Overview, SchedMD",
+       "u": "https://slurm.schedmd.com/overview.html"
+      },
+      {
+       "t": "6 Reasons for Low GPU Utilization and How to Improve It, Run:ai",
+       "u": "https://developer.nvidia.com/blog/maximizing-gpu-utilization-with-nvidia-runai-and-nvidia-nim/"
+      },
+      {
+       "t": "NVIDIA Multi-Instance GPU (MIG), NVIDIA",
+       "u": "https://www.nvidia.com/en-us/technologies/multi-instance-gpu/"
+      }
+     ]
+    }
+   ]
+  },
+  "NCA-ADS": {
+   "name": "NVIDIA 认证助理——加速数据科学",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/",
+   "updated": "2026-10-30",
+   "desc": "入门级认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，50–60 题，限时 60 分钟。",
+   "roles": [
+    "数据科学家",
+    "数据分析师",
+    "数据工程师",
+    "机器学习工程师",
+    "AI DevOps 工程师",
+    "软件工程师",
+    "解决方案架构师",
+    "深度学习性能工程师",
+    "研究人员"
+   ],
+   "prereq": "1–2 年加速数据科学经验，使用 GPU 工具高效处理和分析大型数据集，提升机器学习、ETL 与分析工作负载的性能。",
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50–60 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "数据操作与准备",
+     "weight": 23,
+     "desc": "使用 NVIDIA cuDF 与 pandas 进行数据集成、连接与操作；数据清洗、质量处理与治理合规；基于 RAPIDS、Dask 或 Spark 的 GPU 加速 ETL 工作流；数值与类别变量的特征工程；类别不平衡处理与合成数据生成；降维与数据采样；使用 Parquet 及现代框架高效处理与存储数据。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "基于 RAPIDS 的机器学习",
+     "weight": 16,
+     "desc": "使用 NVIDIA cuML 与 XGBoost 进行 GPU 加速模型训练；回归、分类与聚类技术；模型评估、比较与泛化能力评估；超参数调优与优化；交叉验证方法；性能指标与混淆矩阵解读。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "数据科学管线与工作流自动化",
+     "weight": 13,
+     "desc": "端到端数据科学管线设计；通过特征工程、特征选择与变换改进模型；通过模型与特征调整缓解欠拟合与过拟合；数据集增强与整合以改善训练数据；数据科学工作流的自动化与可扩展性；使用 RAPIDS 与 Dask 构建可复现管线。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "描述性分析与可视化",
+     "weight": 13,
+     "desc": "探索性数据分析 (EDA) 与描述性统计；可视化；针对不同分析目标选择合适的图表；假设检验与统计显著性评估；解读数据中的模式、趋势与关系。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "加速数据科学基础",
+     "weight": 12,
+     "desc": "面向数据分析的 Python 基础（NumPy、pandas、Jupyter）；GPU 加速的核心概念及其对数据科学的价值；CPU 与 GPU 工作负载及内存传输优化；端到端数据科学工作流（摄取、ETL、清洗、变换）；分布式与 GPU 加速计算框架；模型参数、调优，以及过拟合与欠拟合概念。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "MLOps 入门实践",
+     "weight": 10,
+     "desc": "监控并优化机器学习 (ML) 管线的性能与可靠性；使用 MLflow、Weights & Biases 及自定义工具管理和跟踪实验；模型保存、加载与预测生成；监控生产模型的漂移与性能退化；管理模型工件与配置以保证可复现性；工作流基准测试与最优硬件选型。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "高级数据结构",
+     "weight": 7,
+     "desc": "时间序列数据的处理、切分与预测评估；使用 cuDF 插值处理缺失或不规则时间戳；时序分析中 CPU 与 GPU 的性能对比；基于图的数据表示与分析；节点重要性评估与网络关系可视化。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "软件与环境管理",
+     "weight": 6,
+     "desc": "通过维护环境文件保障数据科学项目的可复现性；使用 Conda、PIP 或 Docker 配置可复现的 Python 环境；高效管理软件依赖并在多用户数据科学环境中协作；执行 GPU 环境检查（驱动/CUDA/RAPIDS 兼容性、nvidia-smi、设备可见性）并解决依赖冲突；理解使用 git 进行版本控制的基础。",
+     "points": [],
+     "training": [],
+     "reading": []
+    }
+   ]
+  },
+  "NCA-OFW": {
+   "name": "NVIDIA 认证助理——OpenUSD 基础与工作流",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
+   "updated": "2026-11-26",
+   "desc": "助理级认证，验证对 OpenUSD 概念的理解，以及将其应用于工作流设计与管线规划的能力；面向与技术团队协作设计 OpenUSD 解决方案的领域专家和工作流专员。",
+   "audience": "不限行业，覆盖机器人、工业工程、动画、视觉特效、游戏、制造与 AECO（建筑、工程、施工与运维）等领域；对影响组织工作流的资深、主管或经理级角色尤为有价值，也适合任何希望理解 OpenUSD 的从业者。",
+   "roles": [
+    "机器人开发者",
+    "机械工程师",
+    "工业工程师",
+    "3D 艺术家",
+    "制作经理",
+    "技术项目经理",
+    "架构师"
+   ],
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50–60 道选择题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "OpenUSD 基础",
+     "weight": 27,
+     "desc": "理解 OpenUSD 的核心构建模块，包括数据如何组织、存储与表示。考生应能解释 USD 的数据模型、区分关键概念，并识别 USD 原生可编码的内容。",
+     "points": [
+      "Stage、Layer、Prim 与 Property",
+      "属性（Attribute）与关系（Relationship）",
+      "文件格式的选择",
+      "表示数据与执行行为的区别",
+      "Schema（模式）",
+      "默认值与时间采样",
+      "元数据"
+     ],
+     "training": [
+      {
+       "t": "学习 OpenUSD",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/index.html"
+      },
+      {
+       "t": "搭建舞台（Setting the Stage）",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/index.html"
+      },
+      {
+       "t": "场景描述蓝图（Scene Description Blueprints）",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/scene-description-blueprints/index.html"
+      },
+      {
+       "t": "值解析（Value Resolution）",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/beyond-basics/value-resolution.html"
+      }
+     ],
+     "reading": [
+      {
+       "t": "R01 — Stage",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/stage.html"
+      },
+      {
+       "t": "R02 — Attributes",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/properties/attributes.html"
+      },
+      {
+       "t": "R03 — Relationships",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/properties/relationships.html"
+      },
+      {
+       "t": "R04 — OpenUSD File Formats",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/usd-file-formats.html"
+      },
+      {
+       "t": "R05 — Schemas",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/scene-description-blueprints/schemas.html"
+      },
+      {
+       "t": "R06 — Time Codes and Time Samples",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/timecodes-timesamples.html"
+      },
+      {
+       "t": "R07 — Metadata",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/stage-setting/metadata.html"
+      },
+      {
+       "t": "R13 — Value Resolution",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/beyond-basics/value-resolution.html"
+      },
+      {
+       "t": "R21 — Introduction to USD; Supplemental video (YouTube)",
+       "u": "https://openusd.org/release/intro.html"
+      },
+      {
+       "t": "R27 — USD Physics Schema",
+       "u": "https://openusd.org/release/api/usd_physics_page_front.html"
+      },
+      {
+       "t": "R28 — Relationships and restrictions",
+       "u": "https://openusd.org/release/api/class_usd_relationship.html"
+      },
+      {
+       "t": "R30 — Attribute values and interpolation",
+       "u": "https://openusd.org/release/api/class_usd_attribute.html"
+      },
+      {
+       "t": "R31 — OpenUSD schema hierarchy",
+       "u": "https://openusd.org/release/api/hierarchy.html"
+      },
+      {
+       "t": "R32 — CollisionAPI",
+       "u": "https://openusd.org/release/api/class_usd_physics_collision_a_p_i.html"
+      },
+      {
+       "t": "R33 — USDZ File Format Specification",
+       "u": "https://openusd.org/release/spec_usdz.html"
+      }
+     ]
+    },
+    {
+     "name": "合成与场景组装",
+     "weight": 26,
+     "desc": "理解 USD 如何合并多来源数据以形成合成后的场景。考生应掌握各合成弧的作用，从概念上理解意见（opinion）如何被解析，并运用分层策略支持协作。",
+     "points": [
+      "主要合成机制的作用",
+      "合成强度排序（LIVERPS）",
+      "根据需求选择合成弧",
+      "Reference 与 Payload 的区别",
+      "非破坏性协作",
+      "Variant Set（变体集）",
+      "已编写的意见为何可能不生效"
+     ],
+     "training": [
+      {
+       "t": "学习 OpenUSD",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/index.html"
+      },
+      {
+       "t": "合成（Composition）基础",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/composition-basics/index.html"
+      },
+      {
+       "t": "创建合成弧（Composition Arcs）",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/creating-composition-arcs/index.html"
+      }
+     ],
+     "reading": [
+      {
+       "t": "R08 — Sublayers",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/creating-composition-arcs/sublayers/what-are-sublayers.html"
+      },
+      {
+       "t": "R09 — References",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/creating-composition-arcs/references-payloads/what-are-references.html"
+      },
+      {
+       "t": "R10 — Payloads",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/creating-composition-arcs/references-payloads/what-are-payloads.html"
+      },
+      {
+       "t": "R11 — Variant Sets",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/creating-composition-arcs/variant-sets/what-are-variant-sets.html"
+      },
+      {
+       "t": "R12 — What Is LIVERPS?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/creating-composition-arcs/strength-ordering/what-is-liverps.html"
+      },
+      {
+       "t": "R13 — Value Resolution",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/beyond-basics/value-resolution.html"
+      },
+      {
+       "t": "R14 — Modeling Workstreams With Layer Stacks",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/asset-structure/workstreams/modeling-workstreams.html"
+      },
+      {
+       "t": "R29 — Stage flattening",
+       "u": "https://openusd.org/release/api/class_usd_stage.html"
+      }
+     ]
+    },
+    {
+     "name": "工作流架构",
+     "weight": 24,
+     "desc": "设计并记录基于 USD 的工作流，使团队与应用之间高效协作。考生应能规划工作流策略、绘制数据流图，并识别何时需要扩展 USD 以满足工作流需求。",
+     "points": [
+      "使用 sublayer 划分工作流",
+      "工作流图",
+      "命名约定",
+      "版本管理",
+      "自定义属性或自定义 Schema",
+      "依赖与交接",
+      "资产规范",
+      "将特性匹配到瓶颈"
+     ],
+     "training": [
+      {
+       "t": "学习 OpenUSD",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/index.html"
+      },
+      {
+       "t": "资产结构原则与内容聚合",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/asset-structure/index.html"
+      },
+      {
+       "t": "开发数据交换管线",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/data-exchange/index.html"
+      }
+     ],
+     "reading": [
+      {
+       "t": "R14 — Modeling Workstreams With Layer Stacks",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/asset-structure/workstreams/modeling-workstreams.html"
+      },
+      {
+       "t": "R15 — What Is an Asset Interface?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/asset-structure/asset-structure-principles/asset-interface-pt1.html"
+      },
+      {
+       "t": "R16 — What Is Data Exchange?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/data-exchange/data-exchange/what-is-data-exchange.html"
+      },
+      {
+       "t": "R17 — What Is Asset Validation?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/data-exchange/asset-validation/what-is-asset-validation.html"
+      },
+      {
+       "t": "R20 — Custom Properties",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/beyond-basics/custom-properties.html"
+      },
+      {
+       "t": "R24 — Encoding Stage Linear Units",
+       "u": "https://openusd.org/release/api/group___usd_geom_linear_units__group.html"
+      },
+      {
+       "t": "R25 — Conceptual Data Mapping",
+       "u": "https://docs.omniverse.nvidia.com/usd/latest/technical_reference/conceptual_data_mapping/index.html"
+      }
+     ]
+    },
+    {
+     "name": "OpenUSD 价值与生态",
+     "weight": 23,
+     "desc": "阐述 OpenUSD 的战略价值并理解其更广泛的生态。考生应能推动 USD 落地、解释 Hydra 在可视化中的作用，并评估工具与工作流的 USD 兼容性。",
+     "points": [
+      "向利益相关方解释收益",
+      "Hydra 与渲染器集成",
+      "交互式与离线可视化",
+      "评估工具兼容性",
+      "互操作机会",
+      "大场景可扩展性",
+      "落地案例与组织目标",
+      "AOUSD 与社区"
+     ],
+     "training": [
+      {
+       "t": "学习 OpenUSD",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/index.html"
+      },
+      {
+       "t": "什么是 OpenUSD？",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/what-openusd/index.html"
+      },
+      {
+       "t": "Hydra（渲染代理）",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/beyond-basics/hydra.html"
+      },
+      {
+       "t": "资产模块化与实例化",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/asset-modularity-instancing/index.html"
+      },
+      {
+       "t": "USD 入门",
+       "u": "https://openusd.org/release/intro.html"
+      },
+      {
+       "t": "Alliance for OpenUSD（OpenUSD 联盟）",
+       "u": "https://aousd.org/"
+      }
+     ],
+     "reading": [
+      {
+       "t": "R16 — What Is Data Exchange?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/data-exchange/data-exchange/what-is-data-exchange.html"
+      },
+      {
+       "t": "R17 — What Is Asset Validation?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/data-exchange/asset-validation/what-is-asset-validation.html"
+      },
+      {
+       "t": "R18 — Hydra",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/beyond-basics/hydra.html"
+      },
+      {
+       "t": "R19 — What Is Instancing?",
+       "u": "https://docs.nvidia.com/learn-openusd/latest/asset-modularity-instancing/what-is-instancing.html"
+      },
+      {
+       "t": "R21 — Introduction to USD; Supplemental video (YouTube)",
+       "u": "https://openusd.org/release/intro.html"
+      },
+      {
+       "t": "R22 — Alliance for OpenUSD",
+       "u": "https://aousd.org/"
+      },
+      {
+       "t": "R26 — Scenegraph Instancing",
+       "u": "https://openusd.org/release/api/_usd__page__scenegraph_instancing.html"
+      }
+     ]
+    }
+   ]
+  },
+  "NCA-APC": {
+   "name": "NVIDIA 认证助理——AI 电力与散热",
+   "level": "助理级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
+   "updated": "2026-11-26",
+   "desc": "入门级认证，验证对支撑 AI 数据中心与 AI 工厂的电力、散热和机械系统的基础理解，特别强调安全、有效的跨工种协作。",
+   "audience": "面向入门及有经验的工种人员、学徒、助手、安装工、技师、设施员工、承包商、调试支持与项目人员，以及任何需要物理基础设施入门认知的人；适合需要识别主要基础设施系统、理解电力与散热如何支撑 AI 设备、并与相关负责团队有效沟通的从业者。",
+   "roles": [
+    "电气系统与配电",
+    "机械系统、暖通空调、管道与管工",
+    "控制与监控",
+    "安装与调试支持",
+    "设施运营与维护",
+    "施工与项目协调"
+   ],
+   "prereq": "无需 AI 数据中心经验；具备一般技术或现场常识、了解主要电力与散热部件及基本电气/热流路径即可；应能读懂简单图示、标签与状态指示，遵守现场规程，沟通观察到的状况并向授权人员上报。本认证验证基础认知，不替代工种资质、岗位培训或现场作业授权。",
+   "exam": {
+    "duration": "1 小时",
+    "price": "$125",
+    "questions": "50 题",
+    "language": "英文",
+    "scoring": "通过/不通过（Pass/Fail）"
+   },
+   "topics": [
+    {
+     "name": "AI 工厂基础",
+     "weight": 14,
+     "desc": "用通俗语言建立对 AI 工厂的心智模型：配套的设施系统、协同工作的人员，以及 Associate 级认证的职责边界。",
+     "points": [
+      "认识 AI 工厂的基本用途及配套基础设施的作用。",
+      "识别支撑 AI 设备的主要设施系统：供电、散热、机械、控制、监控与排热。",
+      "用简单语言解释为何高密度 AI 设备使容量、散热、协同、监控与可用性更加重要。",
+      "识别常见工种与项目角色，并能将基本问题匹配到合适的负责人。",
+      "认识该认证的边界，区分“认知了解”“工种能力”“作业授权”与“设计权限”。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "NVIDIA Glossary — What Is an AI Factory?",
+       "u": "https://www.nvidia.com/en-us/glossary/ai-factory/"
+      },
+      {
+       "t": "NVIDIA DSX Facilities Infrastructure Reference Design Overview",
+       "u": "https://docs.nvidia.com/dsx/facilities-infra/reference-design-overview"
+      },
+      {
+       "t": "NVIDIA DGX GB Rack Scale Systems — Hardware",
+       "u": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html"
+      }
+     ]
+    },
+    {
+     "name": "供电基础设施认知",
+     "weight": 18,
+     "desc": "认识为 AI 设备供电的电气路径的主要组成与基本用途。考核重点是读懂给定信息并安全上报，而非计算或选择设计方案。",
+     "points": [
+      "在简单示意图或场景中识别主要供电路径组件：电源、开关柜、备用发电、UPS/BESS、配电、PDU 或母线槽、机柜接入。",
+      "解释备用电源、冗余、隔离与监控的基本用途，无需计算或选型设计。",
+      "认识高密度设备对可用容量、走线路由、空间、检修通道、支撑及与散热/机械作业协同的影响。",
+      "读懂给定的基础电气信息：标签、简化单线图、状态指示、容量说明或运行限值。",
+      "识别基本的电气警告、告警、异常状态、损坏情况或职责边界，并选择正确的安全沟通或上报步骤。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "NVIDIA Dynamic Power Software — One-Line Diagrams and PDN Topology",
+       "u": "https://docs.nvidia.com/datacenter/dps/versions/latest/sdk/administrator/operations/pdn_diagrams.html"
+      },
+      {
+       "t": "NVIDIA DGX SuperPOD — Electrical Specifications",
+       "u": "https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/electrical.html"
+      },
+      {
+       "t": "NVIDIA DPS Sample Dashboards",
+       "u": "https://docs.nvidia.com/datacenter/dps/versions/latest/guides/concepts/telemetry-sdk-dashboards.html"
+      },
+      {
+       "t": "NVIDIA DSX Facilities Infrastructure Reference Design Overview",
+       "u": "https://docs.nvidia.com/dsx/facilities-infra/reference-design-overview"
+      }
+     ]
+    },
+    {
+     "name": "散热与机械基础设施认知",
+     "weight": 17,
+     "desc": "认识风冷与液冷系统如何收集、输送并排出热量。学习系统关系与给定限值，不要把单一产品的数值当作通用要求来记忆。",
+     "points": [
+      "借助简单示意图，梳理热量从 AI 设备到机房、液冷回路、设施系统与排热设备的基本路径。",
+      "在概念层面区分风冷、直接液冷与设施级排热。",
+      "在具体情境中识别常见机械与散热组件的基本用途：风扇、泵、管路、阀门、分液器（manifold）、冷量分配单元 (CDU)、换热器、冷水机组与冷却塔。",
+      "认识温度、流量、压力、清洁度/水质、漏液检测、冷凝控制与排水为何重要，无需计算系统数值。",
+      "读懂给定的基础散热信息：标签、简化流程图、状态指示、温度或压力限值、漏液告警或维护通知。",
+      "识别基本的散热/机械警告、漏液、异常状态、损坏情况或职责边界，并选择正确的安全沟通或上报步骤。"
+     ],
+     "training": [
+      {
+       "t": "电气与液冷安装自主课程（即将上线）",
+       "u": null
+      },
+      {
+       "t": "MGX 物理安装自主课程（即将上线）",
+       "u": null
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA DSX Facilities Infrastructure Reference Design Overview",
+       "u": "https://docs.nvidia.com/dsx/facilities-infra/reference-design-overview"
+      },
+      {
+       "t": "NVIDIA DGX GB Rack Scale Systems — Hardware",
+       "u": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html"
+      },
+      {
+       "t": "ASHRAE — Water-Cooled Servers: Common Designs, Components, and Processes",
+       "u": "https://www.ashrae.org/File%20Library/Technical%20Resources/Bookstore/WhitePaper_TC099-WaterCooledServers.pdf"
+      },
+      {
+       "t": "NVIDIA Mission Control — BMS Integration and Leak Detection",
+       "u": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/2.0.0/integration-of-bms-with-bcm.html"
+      },
+      {
+       "t": "NVIDIA DGX SuperPOD — Cooling and Airflow Optimization",
+       "u": "https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/cooling.html"
+      }
+     ]
+    },
+    {
+     "name": "安装、集成与调试认知",
+     "weight": 21,
+     "desc": "理解各工种为何要在系统投运前协调路由、接口、就绪条件、测试、证据、缺陷与交接。",
+     "points": [
+      "识别常见的跨工种协调点：路由、支撑、间距、检修通道、封闭隔离、排水、标识、清洁度、传感器与施工顺序。",
+      "认识设备上电、充液、启动、测试或交接前的基本就绪前提。",
+      "解释目视检查、预功能检查、功能测试与联合测试的入门级目的。",
+      "识别哪些客观证据可表明工作已完成或未完成：检查清单、读数、标签、照片、测试记录、缺陷与审批。",
+      "认识运维交接前点位命名、传感器、告警、控制可见性与通信路径的作用。",
+      "当前提条件、文档、测试结果、标签、责任归属或审批缺失时，选择恰当的应对方式。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "ASHRAE AI Data Center Framework — Commissioning & Performance Validation",
+       "u": "https://www.ashrae.org/technical-resources/ai-data-center-framework/commissioning-performance-validation"
+      },
+      {
+       "t": "NVIDIA DGX SuperPOD — White Space Infrastructure",
+       "u": "https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/infrastructure.html"
+      },
+      {
+       "t": "NVIDIA Mission Control — BMS Integration",
+       "u": "https://docs.nvidia.com/mission-control/docs/nmc-software-installation-guide/2.0.0/integration-of-bms-with-bcm.html"
+      }
+     ]
+    },
+    {
+     "name": "运维认知",
+     "weight": 15,
+     "desc": "利用给定的状态、范围、趋势、规程与记录，支撑日常认知、受控响应、资源效率与维护，而非复杂故障诊断。",
+     "points": [
+      "识别仪表盘、告警、趋势、日志、巡检与设备状态指示的基本用途。",
+      "将给定读数或状态与正常范围、限值、基线或规程比较，判断是否需要上报。",
+      "解释维护、隔离、停机、重启与配置变更为何需要计划、授权、干系人沟通与回滚准备。",
+      "描述 SOP 与 MOP 在保障安全、可靠、受控执行中的作用。",
+      "描述供电、散热、机械、控制与算力基础设施之间的基本依赖关系，能在运行事件中识别常见跨系统症状，但不进行详细排障。",
+      "识别撰写清晰事故报告、工作记录、交接班或上报所需的信息。",
+      "描述日常运行决策对能耗与水耗效率的影响，在维持必要运行条件的同时识别资源利用优化机会。",
+      "描述预防性维护对数据中心持续运行的作用，识别可能影响可靠性或性能的设备状况、趋势与维护需求。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "ASHRAE AI Data Center Framework — Operations and Maintenance",
+       "u": "https://www.ashrae.org/technical-resources/ai-data-center-framework/operations-and-maintenance"
+      },
+      {
+       "t": "ASHRAE AI Data Center Framework — Energy and Thermal Efficiency",
+       "u": "https://www.ashrae.org/technical-resources/ai-data-center-framework/energy-and-thermal-efficiency"
+      },
+      {
+       "t": "NVIDIA Mission Control — Observability Software",
+       "u": "https://docs.nvidia.com/mission-control/docs/systems-administration-guide/2.2.0/observability.html"
+      },
+      {
+       "t": "NVIDIA DPS Sample Dashboards",
+       "u": "https://docs.nvidia.com/datacenter/dps/versions/latest/guides/concepts/telemetry-sdk-dashboards.html"
+      },
+      {
+       "t": "NIST SP 800-53 Rev. 5 — Configuration and Audit Controls",
+       "u": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      }
+     ]
+    },
+    {
+     "name": "安全、作业边界与团队沟通",
+     "weight": 15,
+     "desc": "在复杂的多专业现场展现职业素养与情境意识。当地法律、主管部门、雇主规定与现场规程始终优先。",
+     "points": [
+      "解释遵守现场安全要求、作业许可、个人防护装备 (PPE)、隔离措施与获批规程的重要性。",
+      "识别需要停下、保护现场、不做调整并联系授权角色的情形。",
+      "用清晰的基础术语沟通受影响系统、位置、观察到的状况、时间、状态与当前隐患。",
+      "解释文档时效、版本状态、标签、变更控制与准确记录的重要性。",
+      "按现场与项目的保密及安全要求处理设施、客户、系统与考核信息。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "OSHA 29 CFR 1910.147 — Control of Hazardous Energy",
+       "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+      },
+      {
+       "t": "OSHA 29 CFR 1910.335 — Safeguards for Personnel Protection",
+       "u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.335"
+      },
+      {
+       "t": "NIST SP 800-53 Rev. 5 — Security and Privacy Controls",
+       "u": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      }
+     ]
+    }
+   ]
+  },
+  "NCP-GENL": {
+   "name": "NVIDIA 认证专业人士——生成式 AI 大语言模型",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
+   "updated": "2026-10-30",
+   "desc": "专业级（中级）认证，验证设计、训练和微调前沿 LLM 的能力，运用高级分布式训练技术与优化策略交付高性能 AI 解决方案。考试为在线远程监考，60–70 题，限时 120 分钟。",
+   "roles": [
+    "软件开发人员",
+    "软件工程师",
+    "解决方案架构师",
+    "机器学习工程师",
+    "数据科学家",
+    "AI 战略师",
+    "生成式 AI 专员"
+   ],
+   "prereq": "2–3 年 LLM 相关 AI/ML 实践经验，扎实掌握 Transformer 架构、提示工程、分布式并行与参数高效微调；熟悉高级采样、幻觉缓解、检索增强生成（RAG）、模型评估指标与性能剖析；具备高效编码能力（Python，优化场景用 C++）、容器化与编排工具经验，了解 NVIDIA AI 平台更佳但非硬性要求。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$200",
+    "questions": "60–70 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "LLM 架构",
+     "weight": 6,
+     "desc": "理解并应用 LLM 的基础结构与机制。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "提示工程",
+     "weight": 13,
+     "desc": "通过提示工程、思维链 (CoT)、领域适配、零样本/单样本/少样本学习与输出控制，使 LLM 适配新领域、新任务或新数据分布。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "数据准备",
+     "weight": 9,
+     "desc": "为预训练、微调或推理准备数据：清洗、整理、分析与组织数据集，分词及词表管理。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "模型优化",
+     "weight": 17,
+     "desc": "在生产环境部署 LLM：构建容器化推理管线，配置模型服务与编排（如 Kubernetes、NVIDIA Triton），实施实时监控，针对延迟与吞吐量优化部署，并管理模型更新。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "微调",
+     "weight": 13,
+     "desc": "（官网原文如此）创建概念性数据映射文档、自定义导入器、导出器与脚本，用于与 OpenUSD 交换数据。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "评估",
+     "weight": 7,
+     "desc": "通过定量与定性指标、评估框架设计、基准测试、错误分析与可扩展评估来考察 LLM。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "GPU 加速与优化",
+     "weight": 14,
+     "desc": "在 GPU 硬件上扩展并优化 LLM 训练/推理：多 GPU/分布式配置、并行技术、故障排查、显存与批处理优化、性能剖析。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "模型部署",
+     "weight": 9,
+     "desc": "通过容器化管线、可扩展编排、高效批处理/模型服务与实时监控，将 LLM 部署到生产环境。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "生产监控与可靠性",
+     "weight": 7,
+     "desc": "建立监控仪表盘与可靠性指标，跟踪日志与异常以做根因分析，并将智能体与历史版本做基准对比；实施自动调优、重训练与版本管理，确保生产部署持续在线、透明、可信。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "安全、伦理与合规",
+     "weight": 5,
+     "desc": "在 LLM 全生命周期践行负责任的 AI：审计偏见与公平性、实施护栏、配置伦理合规监控，并运用偏见检测与缓解策略，确保 LLM 的负责任部署与使用。",
+     "points": [],
+     "training": [],
+     "reading": []
+    }
+   ],
+   "topics_note": "注：官网“Fine-Tuning（微调）”一栏的描述文字疑似误贴了 OpenUSD 数据交换的内容，此处按官网原文忠实翻译。"
+  },
+  "NCP-AAI": {
+   "name": "NVIDIA 认证专业人士——代理式 AI",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
+   "updated": "2026-10-30",
+   "desc": "专业级（中级）认证，验证架构、开发、部署和治理高级代理式 AI 解决方案的能力，重点关注多智能体交互、分布式推理、可扩展性与伦理保障。考试为在线远程监考，60–70 题，限时 120 分钟。",
+   "roles": [
+    "软件开发人员",
+    "软件工程师",
+    "解决方案架构师",
+    "机器学习工程师",
+    "数据科学家",
+    "AI 战略师",
+    "AI 专员"
+   ],
+   "prereq": "1–2 年 AI/ML 岗位经验并有生产级代理式 AI 项目实战；扎实掌握智能体开发、架构、编排、多智能体框架及跨平台工具与模型集成；具备评估、可观测性、部署、用户界面设计、可靠性护栏与快速原型平台经验。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$200",
+    "questions": "60–70 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "智能体架构与设计",
+     "weight": 15,
+     "desc": "智能体 AI 系统的基础结构与设计，聚焦智能体如何在环境中交互、推理与通信。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "智能体开发",
+     "weight": 15,
+     "desc": "智能体的实际构建、集成与增强。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "评估与调优",
+     "weight": 13,
+     "desc": "度量、比较并优化智能体性能。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "部署与扩展",
+     "weight": 13,
+     "desc": "智能体系统的运维化与规模化。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "认知、规划与记忆",
+     "weight": 10,
+     "desc": "支撑智能体行为的核心认知过程：推理策略、决策与记忆管理。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "知识集成与数据处理",
+     "weight": 10,
+     "desc": "外部知识的集成与多种数据类型的管理。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "NVIDIA 平台实现",
+     "weight": 7,
+     "desc": "利用 NVIDIA 的 AI 硬件与软件平台构建智能体 AI 系统。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "运行、监控与维护",
+     "weight": 5,
+     "desc": "智能体系统部署后的持续运行、监控与维护。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "安全、伦理与合规",
+     "weight": 5,
+     "desc": "确保智能体 AI 系统负责任运行、恪守伦理标准并符合法律法规的原则与实践。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "人机交互与监督",
+     "weight": 5,
+     "desc": "设计与实现支持人类有效监督智能体、并与之交互的系统。",
+     "points": [],
+     "training": [],
+     "reading": []
+    }
+   ],
+   "topics_note": "官方页面权重合计为 98%，以官网为准。"
+  },
+  "NCP-AII": {
+   "name": "NVIDIA 认证专业人士——AI 基础设施",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/",
+   "updated": "2026-12-09",
+   "desc": "专业级（中级）认证，验证部署、配置和验证高级 NVIDIA AI 基础设施的能力。",
+   "audience": "面向在复杂 GPU 环境中部署、配置、验证和维护高级 AI 基础设施的专业人员，适合负责在 AI 系统全生命周期中进行管理、排障与优化的角色。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$400",
+    "questions": "70–75 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "系统与服务器上架启用",
+     "weight": 31,
+     "desc": "考察对端到端硬件部署的理解：机柜、供电、BMC、安全、固件、物理安装、服务器与网络初始配置、线缆验证，以及面向 AI 工作负载的硬件验证，确保在扩展 AI 业务前所有组件均已正确部署、配置并可用。",
+     "points": [
+      "描述部署与验证的事件顺序",
+      "描述 AI 工厂的网络拓扑",
+      "执行 BMC、OOB（带外管理）与 TPM 的初始配置",
+      "执行固件升级（包括 NVIDIA HGX 系统）与故障检测",
+      "验证供电与散热参数",
+      "安装 GPU 服务器 (SMI)",
+      "验证已安装的硬件",
+      "描述并验证线缆类型与光模块",
+      "物理安装 GPU",
+      "验证硬件在工作负载下的运行",
+      "配置第三方存储的初始参数"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施专业工作坊",
+       "u": "https://academy.nvidia.com/en/ai-infrastructure-public-training/"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA System Management Interface",
+       "u": "https://docs.nvidia.com/deploy/nvidia-smi/index.html"
+      },
+      {
+       "t": "NVIDIA System Management User Guide",
+       "u": "https://docs.nvidia.com/datacenter/nvsm/nvsm-user-guide/latest/"
+      },
+      {
+       "t": "NVIDIA CUDA® Compiler Driver NVCC",
+       "u": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html"
+      },
+      {
+       "t": "NVIDIA Virtual GPU Software",
+       "u": "https://docs.nvidia.com/vgpu/16.0/index.html"
+      },
+      {
+       "t": "InfiniBand Fabric Utilities",
+       "u": "https://networking-docs.nvidia.com/mlnxofedswum/24.10-5.1.6.1lts/infiniband-fabric-utilities"
+      },
+      {
+       "t": "Getting Started With the NGC Command-Line Interface (CLI)",
+       "u": "https://docs.ngc.nvidia.com/cli/cmd.html"
+      },
+      {
+       "t": "NVIDIA LinkX® Cables and Transceivers",
+       "u": "https://www.nvidia.com/en-us/networking/interconnect/"
+      },
+      {
+       "t": "DGX Basepod Deployment Guide",
+       "u": "https://docs.nvidia.com/dgx-basepod/deployment-guide-dgx-basepod/latest/gpu-health.html"
+      },
+      {
+       "t": "NVIDIA DGX H100/H200 User Guide: Quickstart and Basic Operation",
+       "u": "https://docs.nvidia.com/dgx/dgxh100-user-guide/quickstart-basics.html"
+      },
+      {
+       "t": "AI Factory Whitepaper",
+       "u": "https://docs.nvidia.com/ai-enterprise/planning-resource/ai-factory-white-paper/latest/deployment-strategies.html"
+      },
+      {
+       "t": "DGX Superpod Deployment Guide",
+       "u": "https://docs.nvidia.com/dgx-superpod/deployment-guide-dgx-superpod/latest/validation.html"
+      },
+      {
+       "t": "DGX Superpod Administration Guide",
+       "u": "https://docs.nvidia.com/dgx-superpod/administration-guide-dgx-superpod/latest/system-health.html"
+      },
+      {
+       "t": "DGX CentOS Install Guide",
+       "u": "https://docs.nvidia.com/dgx/dgx-centos8-install-guide/introduction-rhel-dgx.html"
+      },
+      {
+       "t": "Choosing the Right Storage: Blog",
+       "u": "https://developer.nvidia.com/blog/choosing-the-right-storage-for-enterprise-ai-workloads/"
+      },
+      {
+       "t": "Protecting Sensitive Data and AI Models: Blog",
+       "u": "https://developer.nvidia.com/blog/protecting-sensitive-data-and-ai-models-with-confidential-computing/"
+      },
+      {
+       "t": "Choosing the Right Storage for Enterprise AI Workloads: Blog",
+       "u": "https://developer.nvidia.com/blog/choosing-the-right-storage-for-enterprise-ai-workloads/"
+      },
+      {
+       "t": "DGX Superpod Data Center Design",
+       "u": "https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/cooling.html"
+      },
+      {
+       "t": "Datacenter Efficiency Metrics",
+       "u": "https://blogs.nvidia.com/blog/datacenter-efficiency-metrics-isc/"
+      },
+      {
+       "t": "DGXOS User Guide",
+       "u": "https://docs.nvidia.com/dgx/dgx-os-6-user-guide/index.html"
+      },
+      {
+       "t": "CUDACuda Compiler Driver",
+       "u": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html"
+      },
+      {
+       "t": "Using NVSM",
+       "u": "https://docs.nvidia.com/datacenter/nvsm/nvsm-user-guide/latest/using-nvsm-cli.html#examining-system-health"
+      },
+      {
+       "t": "NVIDIA Networking",
+       "u": "https://www.nvidia.com/en-us/networking/interconnect/"
+      },
+      {
+       "t": "DGX Superpod Design Guide",
+       "u": "https://docs.nvidia.com/dgx-superpod/design-guide-cabling-data-centers/latest/switch-ports.html"
+      },
+      {
+       "t": "Cabling Data Centers",
+       "u": "https://docs.nvidia.com/cabling-data-centers.pdf"
+      },
+      {
+       "t": "DGX H100 User Guide",
+       "u": "https://docs.nvidia.com/dgx/dgxh100-user-guide/dgxh100-user-guide.pdf"
+      },
+      {
+       "t": "DGX A100 Service Manual",
+       "u": "https://docs.nvidia.com/dgx/pdf/dgxa100-service-manual.pdf"
+      }
+     ]
+    },
+    {
+     "name": "物理层管理",
+     "weight": 5,
+     "desc": "聚焦物理资源的配置与维护：GPU/BlueField DPU 网络、线缆与光模块管理，以及使用 MIG 进行 GPU 切分，确保所有物理组件支撑安全、可扩展、高性能的 AI 数据中心运行。",
+     "points": [
+      "配置并管理 BlueField 网络平台。",
+      "配置 MIG（AI 与 HPC）"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施专业工作坊",
+       "u": "https://academy.nvidia.com/en/ai-infrastructure-public-training/"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA System Management User Guide",
+       "u": "https://docs.nvidia.com/datacenter/nvsm/latest/nvsm-user-guide/index.html"
+      },
+      {
+       "t": "NVIDIA RAPIDS™ cuDF Accelerates pandas Nearly 150x With Zero Code Changes | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/rapids-cudf-accelerates-pandas-nearly-150x-with-zero-code-changes"
+      },
+      {
+       "t": "Choosing the Right Storage for Enterprise AI Workloads",
+       "u": "https://developer.nvidia.com/blog/choosing-the-right-storage-for-enterprise-ai-workloads"
+      },
+      {
+       "t": "NVIDIA ConnectX® Card Replacement",
+       "u": "https://networking-docs.nvidia.com/connectx7hw"
+      },
+      {
+       "t": "NVIDIA DCGM",
+       "u": "https://developer.nvidia.com/dcgm"
+      },
+      {
+       "t": "Data Center GPU Manager Guide",
+       "u": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html"
+      },
+      {
+       "t": "Introduction to NVIDIA DGX™ H100/H200 Systems",
+       "u": "https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html"
+      },
+      {
+       "t": "Spotlight: NVIDIA BlueField DPUs Power the VAST Data Platform for AI Workload Optimization",
+       "u": "https://developer.nvidia.com/blog/spotlight-nvidia-bluefield-dpus-power-the-vast-data-platform-for-ai-workload-optimization/"
+      },
+      {
+       "t": "NVIDIA-Certified Systems™",
+       "u": "https://docs.nvidia.com/certification-programs/nvidia-certified-systems/index.html"
+      },
+      {
+       "t": "Deploying DPU OS Using BFB From BMC",
+       "u": "https://networking-docs.nvidia.com/bluefieldbmc/2504/deploying-bluefield-software-using-bfb-from-bmc"
+      },
+      {
+       "t": "DPU Modes of Operation",
+       "u": "https://docs.nvidia.com/doca/archive/doca-v2.2.1/pdf/modes-of-operation.pdf"
+      },
+      {
+       "t": "Using mlxconfig - NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mftv422/using+mlxconfig#Usingmlxconfig-UsingmlxconfigtoSetIB/ETHParameters"
+      },
+      {
+       "t": "Installing NVIDIA DOCA™ on a DPU",
+       "u": "https://docs.nvidia.com/doca/archive/doca-v1.4/pdf/installation-guide.pdf"
+      },
+      {
+       "t": "Advanced GPU Configuration (Optional) — NVIDIA AI Enterprise: VMware Deployment Guide",
+       "u": "https://docs.nvidia.com/ai-enterprise/deployment-guide-vmware/0.1.0/advance-gpu.html"
+      },
+      {
+       "t": "MIG User Guide — NVIDIA Multi-Instance GPU User Guide",
+       "u": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/index.html#enable-mig-mode"
+      },
+      {
+       "t": "User Guide: NVIDIA AI Enterprise Documentation",
+       "u": "https://docs.nvidia.com/ai-enterprise/1.3/user-guide/index.html#changing-vgpu-scheduling-policy-all-gpus"
+      }
+     ]
+    },
+    {
+     "name": "控制平面安装与配置",
+     "weight": 19,
+     "desc": "涵盖操作系统、集群管理器、驱动、容器工具与管理软件的安装配置，为 NVIDIA AI 集群实现编排化部署、资源分组、安全访问与可靠的系统软件集成。",
+     "points": [
+      "安装 BCM、完成配置并验证高可用 (HA)",
+      "安装操作系统",
+      "安装集群（配置 category、配置接口、安装 Slurm/Enroot/Pyxis）",
+      "安装/更新/卸载 NVIDIA GPU 与 DOCA 驱动",
+      "安装 NVIDIA container toolkit",
+      "演示如何在 Docker 中使用 NVIDIA GPU",
+      "在主机上安装 NGC CLI"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施专业工作坊",
+       "u": "https://academy.nvidia.com/en/ai-infrastructure-public-training/"
+      }
+     ],
+     "reading": [
+      {
+       "t": "BCM Administrator Manual",
+       "u": "https://support.brightcomputing.com/manuals/11/admin-manual.pdf"
+      },
+      {
+       "t": "Initial Cluster Setup — NVIDIA DGX SuperPOD™",
+       "u": "https://docs.nvidia.com/dgx-superpod/deployment-guide-dgx-superpod/latest/cluster-setup.html"
+      },
+      {
+       "t": "DOCA-Host Installation and Upgrade",
+       "u": "https://docs.nvidia.com/doca/sdk/doca-host-installation-and-upgrade.pdf"
+      },
+      {
+       "t": "NVIDIA-Certified Systems Configuration Guide",
+       "u": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-configuration-guide.html"
+      },
+      {
+       "t": "Virtual GPU Client Licensing User Guide",
+       "u": "https://docs.nvidia.com/grid/16.0/grid-licensing-user-guide/index.html#license-editions-nvidia-grid"
+      },
+      {
+       "t": "Installing the NVIDIA Container Toolkit",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html"
+      },
+      {
+       "t": "Specialized Configurations With Docker — NVIDIA Container Toolkit",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/docker-specialized.html"
+      },
+      {
+       "t": "Running a Sample Workload — NVIDIA Container Toolkit",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/sample-workload.html"
+      },
+      {
+       "t": "Getting Started With the NGC CLI",
+       "u": "https://docs.ngc.nvidia.com/cli/cmd.html"
+      }
+     ]
+    },
+    {
+     "name": "集群测试与验证",
+     "weight": 33,
+     "desc": "聚焦通过压力测试、基准测试、线缆完整性检查、固件验证与带宽验证来确认集群健康与就绪状态，包括端到端诊断与烤机 (burn-in)，确保高可靠性与最佳 AI 工作负载性能。",
+     "points": [
+      "执行单节点压力测试",
+      "执行 HPL（高性能 Linpack）",
+      "执行单节点 NCCL 测试（包括验证 NVIDIA NVLink Switch）",
+      "通过信号质量验证线缆",
+      "确认布线正确",
+      "确认交换机固件/软件版本",
+      "确认 BlueField-3 固件/软件版本",
+      "确认光模块固件",
+      "运行 ClusterKit 做多维度节点评估",
+      "运行 NCCL 验证东西向 (E/W) 网络带宽",
+      "执行 NCCL 烤机",
+      "执行 HPL 烤机",
+      "执行 NeMo 烤机",
+      "测试存储"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施专业工作坊",
+       "u": "https://academy.nvidia.com/en/ai-infrastructure-public-training/"
+      }
+     ],
+     "reading": [
+      {
+       "t": "ib_write_lat",
+       "u": "https://enterprise-support.nvidia.com/s/article/ib-write-lat"
+      },
+      {
+       "t": "AI Fabric Resiliency and Why Network Convergence Matters | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/ai-fabric-resiliency-and-why-network-convergence-matters/"
+      },
+      {
+       "t": "Overview of NCCL — NCCL 2.27.5 Documentation",
+       "u": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html"
+      },
+      {
+       "t": "NVIDIA Collective Communications Library (NCCL).",
+       "u": "https://developer.nvidia.com/nccl#:~:text=NCCL%20provides%20fast%20collectives%20over%20multiple%20GPUs%20both%20within%20and%20across%20nodes"
+      },
+      {
+       "t": "Overview — NVIDIA NeMo Framework User Guide",
+       "u": "https://docs.nvidia.com/nemo-framework/user-guide/latest/overview.html"
+      },
+      {
+       "t": "Train a Reasoning-Capable LLM in One Weekend With NVIDIA NeMo",
+       "u": "https://developer.nvidia.com/blog/train-a-reasoning-capable-llm-in-one-weekend-with-nvidia-nemo/"
+      },
+      {
+       "t": "Storage - DGX",
+       "u": "https://docs.nvidia.com/dgx/bp-dgx/storage.html"
+      },
+      {
+       "t": "Best Practices for DGX",
+       "u": "https://docs.nvidia.com/dgx/pdf/Best-Practices-DGX.pdf"
+      },
+      {
+       "t": "InfiniBand Port Counters - NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/ufmsdnappumv4184/infiniband+port+counters"
+      },
+      {
+       "t": "UFM Supported Counter and Events",
+       "u": "https://networking-docs.nvidia.com/ufmenterpriseum/6.26.1/supported-port-counters-and-events"
+      },
+      {
+       "t": "Cabling Data Centers",
+       "u": "https://docs.nvidia.com/cabling-data-centers.pdf"
+      },
+      {
+       "t": "NVIDIA Cable Management Guidelines and FAQ",
+       "u": "https://docs.nvidia.com/nvidia-cable-management-guidelines-and-faq.pdf"
+      },
+      {
+       "t": "Cable Validation - NVIDIA Docs",
+       "u": "https://docs.nvidia.com/switch-infrastructure/config-manager/user-guides/validation/cable-validation"
+      },
+      {
+       "t": "NVIDIA DGX B200 Firmware Update Guide",
+       "u": "https://docs.nvidia.com/dgx/dgxb200-fw-update-guide/"
+      },
+      {
+       "t": "System Management Interface SMI | NVIDIA Developer",
+       "u": "https://developer.nvidia.com/nvidia-system-management-interface"
+      }
+     ]
+    },
+    {
+     "name": "故障排查与优化",
+     "weight": 12,
+     "desc": "聚焦硬件故障与性能瓶颈的发现、分析与解决：根因分析、部件更换、服务器/存储调优，以及 NVIDIA AI 工厂中多厂商硬件的持续优化。",
+     "points": [
+      "识别并排查硬件故障（如 GPU/风扇/网卡）",
+      "识别故障板卡/GPU/电源",
+      "更换故障板卡/GPU/电源",
+      "对 AMD 与 Intel 服务器执行性能优化",
+      "存储优化"
+     ],
+     "training": [
+      {
+       "t": "AI 基础设施专业工作坊",
+       "u": "https://academy.nvidia.com/en/ai-infrastructure-public-training/"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA SMI",
+       "u": "https://developer.download.nvidia.com/compute/DCGM/docs/nvidia-smi-367.38.pdf"
+      },
+      {
+       "t": "DGX-2 Service Manual: DGX Systems Documentation",
+       "u": "https://docs.nvidia.com/dgx-systems/index.html"
+      },
+      {
+       "t": "NVIDIA DCGM",
+       "u": "https://developer.nvidia.com/dcgm"
+      },
+      {
+       "t": "Debugging and Troubleshooting — NVIDIA DCGM Documentation",
+       "u": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/debugging-and-troubleshooting.html"
+      },
+      {
+       "t": "NVIDIA System Management (NVSM)",
+       "u": "https://docs.nvidia.com/nvidia-system-management-nvsm/index.html"
+      },
+      {
+       "t": "NVIDIA-Certified Systems",
+       "u": "https://docs.nvidia.com/certification-programs/nvidia-certified-systems/index.html"
+      },
+      {
+       "t": "Overview — NVIDIA DCGM Documentation",
+       "u": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html"
+      },
+      {
+       "t": "NVIDIA System Management User Guide",
+       "u": "https://docs.nvidia.com/datacenter/nvsm/latest/nvsm-user-guide/index.html"
+      },
+      {
+       "t": "Using the NVSM CLI — NVIDIA System Management User Guide",
+       "u": "https://docs.nvidia.com/datacenter/nvsm/nvsm-user-guide/latest/using-nvsm-cli.html#list-of-basic-commands"
+      },
+      {
+       "t": "Introduction to the NVIDIA DGX A100 System",
+       "u": "https://docs.nvidia.com/dgx/dgxa100-user-guide/introduction-to-dgxa100.html"
+      },
+      {
+       "t": "RAPIDS cuDF Accelerates pandas Nearly 150x With Zero Code Changes | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/rapids-cudf-accelerates-pandas-nearly-150x-with-zero-code-changes/"
+      },
+      {
+       "t": "Choose the Right Storage for Enterprise AI Workloads | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/choosing-the-right-storage-for-enterprise-ai-workloads/"
+      },
+      {
+       "t": "Spotlight: NVIDIA BlueField DPUs Power the VAST Data Platform for AI Workload Optimization",
+       "u": "https://developer.nvidia.com/blog/spotlight-nvidia-bluefield-dpus-power-the-vast-data-platform-for-ai-workload-optimization/"
+      }
+     ]
+    }
+   ]
+  },
+  "NCP-AIO": {
+   "name": "NVIDIA 认证专业人士——AI 运维",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
+   "updated": "2026-10-16",
+   "desc": "专业级（中级）认证，验证监控、排障和优化 NVIDIA AI 基础设施的能力。考试为在线远程监考，含 30 道选择题与 3 个动手实验，限时 120 分钟。",
+   "audience": "面向管理和维护数据中心 AI 基础设施的专业人员，尤其适合管理 AI 集群、调度工作负载，并使用 Slurm、Kubernetes 与 NVIDIA Base Command Manager 排查性能问题的角色。",
+   "prereq": "2–3 年使用 NVIDIA 硬件解决方案的数据中心运维经验；能够监控和管理支撑 AI 工作负载的数据中心基础设施的各个部分。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$500",
+    "questions": "30 道选择题 + 3 个动手实验",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "安装与部署",
+     "weight": 31,
+     "desc": "聚焦软硬件的安装与配置。核心职责是安装配置 BCM，并用 BCM 在 NVIDIA 主机上安装 Kubernetes；还需从 NGC 部署容器及云端虚拟机镜像 (VMI) 容器。理解 AI 数据中心的存储需求、在 DPU-Arm 上部署 NVIDIA DOCA 服务也是该岗位的关键内容。",
+     "points": [
+      "安装并配置 BCM。",
+      "使用 BCM 在 NVIDIA 主机上安装并初始化 Kubernetes。",
+      "从 NGC 部署容器。",
+      "部署云端 VMI 容器。",
+      "理解 AI 数据中心的存储需求。",
+      "在 DPU-Arm 上部署 DOCA 服务。"
+     ],
+     "training": [
+      {
+       "t": "AI 运维专业工作坊",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15932192"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA DOCA Software Framework",
+       "u": "https://developer.nvidia.com/networking/doca"
+      },
+      {
+       "t": "Base Command Platform User Guide",
+       "u": "https://docs.nvidia.com/base-command-platform/user-guide/index.html"
+      },
+      {
+       "t": "NVIDIA Cloud-Native Technologies",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/"
+      },
+      {
+       "t": "DOCA Documentation",
+       "u": "https://docs.nvidia.com/doca/archive/2-5-2/nvidia+bluefield+dpu+container+deployment+guide/index.html"
+      },
+      {
+       "t": "NVIDIA DOCA BlueMan Service Guide",
+       "u": "https://networking-docs.nvidia.com/doca/archive/3-5-0/doca-blueman-service-guide"
+      },
+      {
+       "t": "NVIDIA DOCA Installation Guide for Linux",
+       "u": "https://docs.nvidia.com/doca/sdk/installation-guide-for-linux/index.html#manual-bluefield-image-installation"
+      },
+      {
+       "t": "NGC User Guide",
+       "u": "https://docs.nvidia.com/ngc/gpu-cloud/ngc-user-guide/index.html"
+      },
+      {
+       "t": "Docker Swarm vs. Kubernetes: Which Is Better in 2025?",
+       "u": "https://www.knowledgehut.com/blog/devops/docker-swarm-vs-kubernetes"
+      }
+     ]
+    },
+    {
+     "name": "系统管理",
+     "weight": 23,
+     "desc": "管理职责包括：管理 NVIDIA Fleet Command 与 Slurm 集群、面向 AI 工作负载设计数据中心架构、管理 NVIDIA Run:ai，以及为 AI 与高性能计算 (HPC) 应用配置 NVIDIA MIG（多实例 GPU）。",
+     "points": [
+      "管理 Fleet Command。",
+      "管理 Slurm 集群。",
+      "面向 AI 工作负载设计数据中心架构。",
+      "管理 Run:ai。",
+      "为 AI 与 HPC 配置 MIG。"
+     ],
+     "training": [
+      {
+       "t": "AI 运维专业工作坊",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15932192"
+      }
+     ],
+     "reading": [
+      {
+       "t": "New Features for NVIDIA Fleet Command Deliver All-in-One Edge AI Management",
+       "u": "https://blogs.nvidia.com/blog/fleet-command-all-in-one-edge-ai-management/"
+      },
+      {
+       "t": "Accelerated Edge AI With Metropolis and Fleet Command | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/accelerated-edge-ai-with-metropolis-and-fleet-command/"
+      },
+      {
+       "t": "New Features and Applications Make Deploying Edge AI Easy With NVIDIA Fleet Command",
+       "u": "https://developer.nvidia.com/blog/fleet-command-momentum-blog/"
+      },
+      {
+       "t": "NVIDIA Base Command™ Manager",
+       "u": "https://docs.nvidia.com/base-command-manager/release-notes-10-23-10.pdf"
+      },
+      {
+       "t": "Troubleshooting—NVIDIA Container Toolkit 1.17.3 Documentation",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/troubleshooting.html"
+      },
+      {
+       "t": "NVIDIA Multi-Instance GPU User Guide r560",
+       "u": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/"
+      },
+      {
+       "t": "Product Overview—NVIDIA DGX™ Cloud Run:ai Documentation",
+       "u": "https://docs.nvidia.com/dgx-cloud/run-ai/latest/overview.html"
+      },
+      {
+       "t": "Developer Guide—NVIDIA Docs",
+       "u": "https://docs.nvidia.com/doca/archive/doca-v2.2.0/developer-guide/index.html"
+      },
+      {
+       "t": "Open an Interactive Remote Console—NVIDIA Docs",
+       "u": "https://docs.nvidia.com/launchpad/ai/fleet-command/latest/fc-step-08.html"
+      },
+      {
+       "t": "Install Administrator CLI—Run:ai Documentation Library",
+       "u": "https://docs.run.ai/latest/home/documentation-library/"
+      },
+      {
+       "t": "NVIDIA Fleet Command Scales Edge AI Services for Enterprises",
+       "u": "https://nvidianews.nvidia.com/news/nvidia-fleet-command-scales-edge-ai-services-for-enterprises"
+      },
+      {
+       "t": "Slurm Documentation",
+       "u": "https://slurm.schedmd.com/"
+      },
+      {
+       "t": "NVIDIA Fleet Command",
+       "u": "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcf20/fleet-command/gtcf20-nvidia-fleet-command-datasheet-us-1433255-r5-web.pdf"
+      }
+     ]
+    },
+    {
+     "name": "工作负载管理",
+     "weight": 23,
+     "desc": "工作负载管理职责包括：管理 Kubernetes 集群，使用 DCGM、NVSM、nvidia-smi 等系统管理工具排查问题，以及管理 NVIDIA Base Command Manager (BCM) 与集群供给。这些任务是高效分配资源、监控并维护 AI 基础设施的关键。",
+     "points": [
+      "管理 Kubernetes 集群。",
+      "使用 DCGM、NVSM、nvidia-smi 等系统管理工具排查问题。",
+      "管理 BCM 与集群供给。"
+     ],
+     "training": [
+      {
+       "t": "AI 运维专业工作坊",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15932192"
+      }
+     ],
+     "reading": [
+      {
+       "t": "NVIDIA System Management Interface",
+       "u": "https://docs.nvidia.com/deploy/nvidia-smi/index.html"
+      },
+      {
+       "t": "Manage Builders | Docker Docs",
+       "u": "https://docs.docker.com/build/builders/manage/"
+      },
+      {
+       "t": "NVIDIA Bright Cluster Manager",
+       "u": "https://docs.nvidia.com/bright-cluster-manager/"
+      },
+      {
+       "t": "NVIDIA Container Toolkit",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/"
+      },
+      {
+       "t": "DCGM Diagnostics",
+       "u": "https://docs.nvidia.com/datacenter/dcgm/2.4/user-guide/dcgm-diagnostics.html"
+      },
+      {
+       "t": "Provisioning Nodes—NVIDIA DGX SuperPOD™",
+       "u": "https://docs.nvidia.com/dgx-superpod/administration-guide-dgx-superpod/latest/provisioning-nodes.html"
+      },
+      {
+       "t": "DGX Superpod User Guide",
+       "u": "https://docs.nvidia.com/dgx-superpod/user-guide-dgx-superpod/latest/index.html"
+      },
+      {
+       "t": "Concepts | Kubernetes",
+       "u": "https://kubernetes.io/docs/concepts/"
+      },
+      {
+       "t": "kubectl Quick Reference",
+       "u": "https://kubernetes.io/docs/reference/kubectl/cheatsheet/#scaling-resources"
+      }
+     ]
+    },
+    {
+     "name": "故障排查与优化",
+     "weight": 23,
+     "desc": "排障是维持最佳性能的关键。职责包括解决 Docker、NVLink/NVSwitch 系统的 fabric manager 服务、BCM、NVIDIA Magnum IO 组件及存储性能方面的问题，确保这些环节顺畅运转，支撑 AI 工作负载高效稳定运行。",
+     "points": [
+      "排查 Docker 问题。",
+      "排查 NVLink 与 NVSwitch 系统的 fabric manager 服务问题。",
+      "排查 Base Command Manager 问题。",
+      "排查 Magnum IO 组件问题。",
+      "排查存储性能问题。"
+     ],
+     "training": [
+      {
+       "t": "AI 运维专业工作坊",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15932192"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Top Five Most Common Issues With Docker (and How to Solve Them) | Packagecloud Blog",
+       "u": "https://blog.packagecloud.io/top-five-most-common-issues-with-docker-and-how-to-solve-them/"
+      },
+      {
+       "t": "Optimizing Data Movement in GPU Applications With the NVIDIA Magnum IO Developer Environment",
+       "u": "https://developer.nvidia.com/blog/optimizing-data-movement-in-gpu-apps-with-magnum-io-developer-environment/"
+      },
+      {
+       "t": "Docker Container Logs",
+       "u": "https://docs.docker.com/engine/reference/commandline/logs/"
+      },
+      {
+       "t": "Installing Docker and the Docker Utility Engine for NVIDIA GPUs—NVIDIA AI Enterprise: VMware Deployment Guide",
+       "u": "https://docs.nvidia.com/ai-enterprise/deployment-guide-vmware/0.1.0/docker.html"
+      },
+      {
+       "t": "NVIDIA Base Command Manager",
+       "u": "https://docs.nvidia.com/base-command-manager/index.html"
+      },
+      {
+       "t": "Troubleshooting—NVIDIA Container Toolkit 1.17.3 Documentation",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/troubleshooting.html"
+      },
+      {
+       "t": "Getting Started—NVIDIA DCGM Documentation",
+       "u": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/getting-started.html"
+      },
+      {
+       "t": "Fabric Manager for NVIDIA NVSwitch Systems",
+       "u": "https://docs.nvidia.com/datacenter/tesla/pdf/fabric-manager-user-guide.pdf"
+      },
+      {
+       "t": "Containers for Deep Learning Frameworks User Guide—NVIDIA Docs",
+       "u": "https://docs.nvidia.com/deeplearning/frameworks/user-guide/index.html"
+      },
+      {
+       "t": "NVIDIA Magnum IO GPUDirect® Storage",
+       "u": "https://docs.nvidia.com/gpudirect-storage/pdf/troubleshooting-guide.pdf"
+      },
+      {
+       "t": "NVIDIA UFM Enterprise User Manual",
+       "u": "https://docs.nvidia.com/networking/display/ufmenterpriseumv6196"
+      },
+      {
+       "t": "NVIDIA Magnum IO",
+       "u": "https://www.nvidia.com/en-us/data-center/magnum-io/"
+      }
+     ]
+    }
+   ]
+  },
+  "NCP-AIN": {
+   "name": "NVIDIA 认证专业人士——AI 网络",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
+   "updated": "2026-12-07",
+   "desc": "专业级（中级）认证，验证部署和配置基于 NVIDIA 先进网络技术环境的专业能力。",
+   "audience": "面向为 AI 工作负载部署、配置、管理和排查 NVIDIA 网络基础设施的资深网络与数据中心专业人员，适合网络工程师、网络与基础设施管理员、系统与存储管理员、数据中心管理员及解决方案架构师，通常具备 2–3 年 NVIDIA 硬件方案的数据中心实战经验。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$500",
+    "questions": "20 题 + 动手实验",
+    "language": "英文",
+    "scoring": "通过/不通过（Pass/Fail）"
+   },
+   "topics": [
+    {
+     "name": "AI 数据中心设计与优化",
+     "weight": 5,
+     "desc": "考察分析与设计稳健 AI 数据中心架构的能力：选择合适的网络技术（以太网、InfiniBand）、区分面向 AI 吞吐的存储选项，并在 NVIDIA 环境中针对性能、可扩展性与冗余优化拓扑。",
+     "points": [
+      "描述 AI 工厂网络架构及其组件（如 GPU、NVIDIA BlueField、可扩展单元 (SU)、交换机）。",
+      "描述面向高性能 AI 工作负载的 rail-optimized（轨道优化）拓扑。",
+      "描述 GPU 到 GPU 的通信。"
+     ],
+     "training": [
+      {
+       "t": "InfiniBand 基础（NVIDIA Academy 自主课程）",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139827"
+      },
+      {
+       "t": "Cumulus Linux 基础",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139853"
+      }
+     ],
+     "reading": [
+      {
+       "t": "BlueField-3 Administrator Quick-Start Guide | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/bf3dpu/bluefield-3+administrator+quick+start+guide"
+      },
+      {
+       "t": "NVIDIA DGX SuperPOD™: AI Infrastructure for Enterprise Deployments",
+       "u": "https://www.nvidia.com/en-us/data-center/dgx-superpod/"
+      },
+      {
+       "t": "Doubling all2all Performance With NVIDIA Collective Communication Library 2.12 | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/doubling-all2all-performance-with-nvidia-collective-communication-library-2-12/"
+      },
+      {
+       "t": "Key Components of the DGX SuperPOD | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/dgx-superpod/reference-architecture-scalable-infrastructure-b200/latest/dgx-superpod-components.html"
+      },
+      {
+       "t": "Networking for Data Centers and the Era of AI | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/networking-for-data-centers-and-the-era-of-ai/"
+      },
+      {
+       "t": "NVIDIA BlueField Networking Platform",
+       "u": "https://www.nvidia.com/en-us/networking/products/data-processing-unit/"
+      },
+      {
+       "t": "NVIDIA BlueField Reset and Reboot Procedures | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/doca/archive/3-5-0/nvidia-bluefield-reset-and-reboot-procedures#src-2799458725_id-.NVIDIABlueFieldResetandRebootProceduresv2.7.0-BlueFieldSystemRebootBlueFieldSystemReboot"
+      },
+      {
+       "t": "NVIDIA DGX SuperPOD: Scalable Infrastructure for AI Leadership",
+       "u": "https://images.nvidia.com/aem-dam/Solutions/Data-Center/gated-resources/nvidia-dgx-superpod-a100.pdf"
+      },
+      {
+       "t": "NVIDIA GB200 NVL72 Delivers Trillion-Parameter LLM Training and Real-Time Inference | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/nvidia-gb200-nvl72-delivers-trillion-parameter-llm-training-and-real-time-inference/"
+      },
+      {
+       "t": "NVIDIA Spectrum-X Whitepaper",
+       "u": "https://resources.nvidia.com/en-us-accelerated-networking-resource-library/nvidia-spectrum-x"
+      },
+      {
+       "t": "NVIDIA Unveils Reference Architecture for AI Cloud Providers | NVIDIA Blog",
+       "u": "https://blogs.nvidia.com/blog/ai-cloud-providers-reference-architecture/"
+      },
+      {
+       "t": "NVIDIA NVLink™ and NVSwitch™: Fastest HPC Data Center Platform",
+       "u": "https://www.nvidia.com/en-us/data-center/nvlink/"
+      },
+      {
+       "t": "Overview of NCCL | NCCL 2.28.3 Documentation",
+       "u": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html"
+      },
+      {
+       "t": "Rail-Optimised Networking: How NVIDIA Is Rethinking AI Network Design in the Data Centre | Vespertec",
+       "u": "https://docs.nvidia.com/enterprise-reference-architectures/white-paper/latest/reference-architectures-deep-dive.html"
+      },
+      {
+       "t": "SONiC Wiki",
+       "u": "https://github.com/sonic-net/SONiC/wiki/"
+      },
+      {
+       "t": "Turbocharging Generative AI Workloads With NVIDIA Spectrum-X Networking Platform | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/turbocharging-ai-workloads-with-nvidia-spectrum-x-networking-platform/"
+      }
+     ]
+    },
+    {
+     "name": "NVIDIA Spectrum 网络",
+     "weight": 30,
+     "desc": "任务聚焦 NVIDIA Spectrum-X 交换机的配置、优化、加固与排障。考生须展示使用 NVIDIA NetQ、CloudAI Benchmark 与 DPU 等工具的技能，定义高级 QoS 与遥测，监控并调优网络性能，并解决以太网 AI 网络中复杂的真实连通性与微分段场景。",
+     "points": [
+      "为 RoCE（RDMA over Converged Ethernet）配置 NVIDIA Spectrum-X 交换机，实现高速低延迟通信。",
+      "启用并验证 QoS、显式拥塞通知 (ECN)、优先级流控 (PFC)，以及自适应路由与遥测等高级特性。",
+      "配置多租户 BGP-EVPN 以隔离租户工作负载。",
+      "使用 NVIDIA DSX Air 仿真网络环境并识别潜在问题。",
+      "利用带内遥测与 NVIDIA What Just Happened (WJH) 服务诊断拥塞或丢包。",
+      "使用 NetQ 做实时网络监控，包括拥塞检测与延迟测量。",
+      "安装 NVIDIA DOCA。",
+      "配置 NVIDIA SuperNIC 功能，实现高级报文处理与拥塞控制。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Adaptive Routing: Cumulus NetQ 4.8 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/"
+      },
+      {
+       "t": "Automating Data Center Networks With NVIDIA NVUE and Ansible | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/automating-data-center-networks-with-nvidia-nvue-and-ansible/"
+      },
+      {
+       "t": "Basic Configuration: Cumulus Linux 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Network-Virtualization/Ethernet-Virtual-Private-Network-EVPN/Basic-Configuration/"
+      },
+      {
+       "t": "BGP Weighted Equal Cost Multipath: Cumulus Linux 5.7 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Layer-3/Routing/BGP-Weighted-Equal-Cost-Multipath/"
+      },
+      {
+       "t": "CloudAI Benchmark Framework | GitHub",
+       "u": "https://github.com/NVIDIA/cloudai"
+      },
+      {
+       "t": "Configure and Monitor Threshold-Crossing Events | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-411/Manage-Events-and-Notifications/Config-TCA-Event-Notif/#create-multiple-rules-for-a-single-event"
+      },
+      {
+       "t": "Custom Topology | NVIDIA DSX Air",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/nvidia-air/Custom-Topology/"
+      },
+      {
+       "t": "Diagnosing Network Issues Faster With NVIDIA WJH | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/diagnosing-network-issues-faster-with-wjh/"
+      },
+      {
+       "t": "DOCA Installation Guide for Linux | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/doca/archive/3-5-0/doca-installation-guide-for-linux"
+      },
+      {
+       "t": "DOCA Profiles | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/doca/sdk/nvidia+doca+profiles/index.html"
+      },
+      {
+       "t": "Ethernet SuperNICs: Networking for Next Wave of AI",
+       "u": "https://www.nvidia.com/en-us/networking/products/ethernet/supernic/"
+      },
+      {
+       "t": "EVPN Multihoming: Cumulus Linux 5.10 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Network-Virtualization/Ethernet-Virtual-Private-Network-EVPN/EVPN-Multihoming/"
+      },
+      {
+       "t": "Flow Analysis: Cumulus NetQ 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/Flow-Analysis/"
+      },
+      {
+       "t": "Get Started With NVIDIA DOCA",
+       "u": "https://developer.nvidia.com/networking/doca/getting-started"
+      },
+      {
+       "t": "Layer 3 Extensions With VRF Route Leaking | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/guides/Data-Center-Interconnect-Reference-Design-Guide/Layer-3-Extensions-with-VRF-Route-Leaking/"
+      },
+      {
+       "t": "Maximize Network Automation Efficiency With Digital Twins on NVIDIA DSX Air | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/maximize-network-automation-efficiency-with-digital-twins/"
+      },
+      {
+       "t": "Network Operations and Cumulus NetQ",
+       "u": "https://www.nvidia.com/en-us/networking/ethernet-switching/netq/"
+      },
+      {
+       "t": "Networking for Data Centers and the Era of AI | Blog",
+       "u": "https://developer.nvidia.com/blog/networking-for-data-centers-and-the-era-of-ai/"
+      },
+      {
+       "t": "NVIDIA DSX Air Platform",
+       "u": "https://www.nvidia.com/en-us/networking/ethernet-switching/air/"
+      },
+      {
+       "t": "NVIDIA ConnectX-8 SuperNIC User Manual | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/connectx8SuperNIC"
+      },
+      {
+       "t": "NVIDIA DOCA Developer Guide | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/doca/archive/doca-v2.2.0/developer-guide/index.html"
+      },
+      {
+       "t": "NVIDIA DOCA Profiles | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/doca/archive/2-9-0/NVIDIA+DOCA+Profiles/index.html"
+      },
+      {
+       "t": "NVIDIA Launches Accelerated Ethernet Platform for Hyperscale Generative AI",
+       "u": "https://nvidianews.nvidia.com/news/nvidia-launches-accelerated-ethernet-platform-for-hyperscale-generative-ai"
+      },
+      {
+       "t": "NVIDIA Spectrum-X Ethernet Network Platform Architecture | White Paper",
+       "u": "https://resources.nvidia.com/en-us-accelerated-networking-resource-library/nvidia-spectrum-x"
+      },
+      {
+       "t": "QoS NVUE 5.x | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/nvue-reference/Set-and-Unset-Commands/QoS/"
+      },
+      {
+       "t": "RDMA over Converged Ethernet (RoCE): Cumulus Linux 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Layer-1-and-Switch-Ports/Quality-of-Service/RDMA-over-Converged-Ethernet-RoCE/"
+      },
+      {
+       "t": "Resource Diagnostics Using cl-resource-query: Cumulus Linux 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/"
+      },
+      {
+       "t": "Set Up Your KVM Virtual Machine for a Single On-Premises Server: Cumulus NetQ 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/"
+      },
+      {
+       "t": "Spectrum-X Datasheet",
+       "u": "https://resources.nvidia.com/en-us-accelerated-networking-resource-library/networking-ethernet-1?ncid=no-ncid"
+      },
+      {
+       "t": "Troubleshooting | NCCL 2.28.3 Documentation",
+       "u": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/troubleshooting.html"
+      },
+      {
+       "t": "Turbocharging Generative AI Workloads With NVIDIA Spectrum-X Networking Platform | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/turbocharging-ai-workloads-with-nvidia-spectrum-x-networking-platform/"
+      },
+      {
+       "t": "Using VXLAN Routing With EVPN Through Asymmetric or Symmetric Models | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/using-vxlan-routing-with-evpn-through-asymmetric-or-symmetric-models/"
+      },
+      {
+       "t": "Virtual Routing and Forwarding (VRF): Cumulus Linux 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Layer-3/VRFs/Virtual-Routing-and-Forwarding-VRF/"
+      },
+      {
+       "t": "What Is a SuperNIC? | NVIDIA Blog",
+       "u": "https://blogs.nvidia.com/blog/what-is-a-supernic/"
+      },
+      {
+       "t": "What Is ISER? | NVIDIA Enterprise Support Portal",
+       "u": "https://enterprise-support.nvidia.com/s/article/what-is-iser-x"
+      },
+      {
+       "t": "What Just Happened (WJH): Cumulus Linux 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Monitoring-and-Troubleshooting/Network-Troubleshooting/Mellanox-WJH/"
+      }
+     ]
+    },
+    {
+     "name": "NVIDIA InfiniBand 网络",
+     "weight": 30,
+     "desc": "任务涵盖 InfiniBand 交换机的搭建与维护、可靠多租户网络的配置、子网管理器与网络分区管理、使用 NVIDIA UFM 等工具监控性能、解决拥塞或拓扑问题，并验证面向可扩展性与低延迟的 rail-optimized AI 数据中心高级设计。",
+     "points": [
+      "执行初始配置与供给，包括高可用 (HA)。",
+      "配置分区键 (PKey)，确保 InfiniBand 网络的安全多租户。",
+      "配置 QoS 与自适应路由，根据拥塞动态调整路径。",
+      "使用 UFM 监控 InfiniBand 链路状态与带宽利用率。"
+     ],
+     "training": [
+      {
+       "t": "InfiniBand 基础（NVIDIA Academy 自主课程）",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139827"
+      },
+      {
+       "t": "InfiniBand 网络管理（NVIDIA Academy 自主课程）",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139854"
+      }
+     ],
+     "reading": [
+      {
+       "t": "How to Configure Adaptive Routing and Self-Healing Networking (New) | NVIDIA Enterprise Support Portal",
+       "u": "https://enterprise-support.nvidia.com/s/article/How-To-Configure-Adaptive-Routing-and-Self-Healing-Networking-New"
+      },
+      {
+       "t": "IB Router | NVIDIA Docs",
+       "u": "https://enterprise-support.nvidia.com/s/article/ib-router-architecture-and-functionality"
+      },
+      {
+       "t": "InfiniBand | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mlnxofedv23102131201lts/infiniband-network.pdf"
+      },
+      {
+       "t": "InfiniBand Fabric Managed by UFM | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/ufmenterprisearum/61517/infiniband-fabric-managed-by-ufm"
+      },
+      {
+       "t": "InfiniBand Fabric Utilities | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mlnxofedv23102131201lts/infiniband-fabric-utilities.pdf"
+      },
+      {
+       "t": "InfiniBand Network | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mlnxofedv23102131201lts/infiniband-network.pdf"
+      },
+      {
+       "t": "InfiniBand QoS | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/doca/sdk/InfiniBand+QoS/index.html"
+      },
+      {
+       "t": "InfiniBand-Related Troubleshooting | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/winofdocumentation/55054000/infiniband-related-troubleshooting"
+      },
+      {
+       "t": "InfiniBand Switching | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/NVIDIAMLNXOSUserManualv3122002/infiniband-switching.pdf"
+      },
+      {
+       "t": "Installation Notes | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/ufmenterpriseumv6180/installation+notes"
+      },
+      {
+       "t": "Introduction to InfiniBand Whitepaper",
+       "u": "https://network.nvidia.com/pdf/whitepapers/IB_Intro_WP_190.pdf"
+      },
+      {
+       "t": "Managing Data Centers Securely and Intelligently With NVIDIA UFM Cyber-AI | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/managing-data-centers-securely-intelligently-ufm-cyber-ai/"
+      },
+      {
+       "t": "Memory Efficiency, Faster Initialization, and Cost Estimation With NVIDIA Collective Communications Library 2.22 | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/memory-efficiency-faster-initialization-and-cost-estimation-with-nvidia-collective-communications-library-2-22/"
+      },
+      {
+       "t": "NVIDIA MLNX-OS User Manual | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/mlnxosum/3113006/overview"
+      },
+      {
+       "t": "NVIDIA SM | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mlnxofedv24040700/nvidia+sm#src-2958624037_NVIDIASM-Partitions."
+      },
+      {
+       "t": "NVIDIA UFM Enterprise User Manual v6.17.0 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/nvidia-ufm-enterprise-user-manual-v6-17-0.0.pdf"
+      },
+      {
+       "t": "NVIDIA Unified Fabric Manager (UFM)",
+       "u": "https://www.nvidia.com/en-us/networking/infiniband/ufm/"
+      },
+      {
+       "t": "Operations Procedures | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/IBClusterOpMainGuide/Operations+Procedures"
+      },
+      {
+       "t": "Subnet Manager: NVIDIA MLNX-OS User Manual | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/mlnxosum/3126200lts/subnet-manager"
+      },
+      {
+       "t": "About GPU Telemetry | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/datacenter/cloud-native/gpu-telemetry/latest/about-telemetry.html"
+      },
+      {
+       "t": "Using mlxconfig | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mftv4250/using+mlxconfig"
+      },
+      {
+       "t": "Using NVIDIA Scalable Hierarchical Aggregation Reduction Protocol (SHARP)™ With NVIDIA NCCL | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/sharpum/3.16.0/using-nvidia-sharp-with-nvidia-nccl"
+      }
+     ]
+    },
+    {
+     "name": "Kubernetes 集成",
+     "weight": 5,
+     "desc": "考察在 Kubernetes 集群中部署与管理 NVIDIA Network Operator 及设备插件以启用 RDMA/InfiniBand、验证 GPU 资源，并确保与 AI 工作负载无缝集成。任务包括排查集群网络接口、部署驱动，以及在异构基础设施上调度资源。",
+     "points": [
+      "部署 NVIDIA Network Operator，在 Kubernetes 集群内管理 RDMA 接口与 InfiniBand 网络。",
+      "验证 NVIDIA Network Operator 功能。"
+     ],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "排障工具",
+     "weight": 20,
+     "desc": "考核使用诊断命令行工具与遥测（如 cl-resource-query、WJH、ib_write_lat、NetQ、UFM）对 AI 网络中的延迟、拥塞或连通性问题做根因分析。考生须在复杂环境中快速定位故障，并给出有效、可用于生产的修复策略。",
+     "points": [
+      "使用 cl-resource-query 等工具检查 NVIDIA Spectrum-X 环境的资源分配。",
+      "使用 WJH 服务做实时事件分析。",
+      "验证 GPU、CPU 与存储系统之间的低延迟互连。",
+      "使用 UFM 系统健康功能诊断 InfiniBand 问题。",
+      "使用 ib_write_lat、ib_write_bw、ibping、ibstat、ibdiagnet、ibnodes、iblinkinfo 等命令诊断连通性问题。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Benchmark NVIDIA GPUDirect RDMA With InfiniBand Write Bandwidth | Oracle Help Center",
+       "u": "https://docs.oracle.com/en/learn/gpudirect-rdma-ib-write-bw/index.html"
+      },
+      {
+       "t": "Doubling all2all Performance With NVIDIA Collective Communication Library 2.12 | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/doubling-all2all-performance-with-nvidia-collective-communication-library-2-12/"
+      },
+      {
+       "t": "Forwarding Table Size and Profiles: Cumulus Linux | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-57/Layer-3/Routing/Forwarding-Table-Size-and-Profiles/"
+      },
+      {
+       "t": "linux-rdma/perftest: Infiniband Verbs Performance Tests | GitHub",
+       "u": "https://github.com/linux-rdma/perftest"
+      },
+      {
+       "t": "Ib_write_lat | NVIDIA Enterprise Support Portal",
+       "u": "https://enterprise-support.nvidia.com/s/article/ib-write-lat"
+      },
+      {
+       "t": "ibnetdiscover Command: Sun Datacenter InfiniBand Switch 72 | Oracle Help Center",
+       "u": "https://docs.oracle.com/cd/E19654-01/820-7752-12/z400014c1567844.html#scrolltoc"
+      },
+      {
+       "t": "InfiniBand Fabric Diagnostic Utilities | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/WINOFv55054000/InfiniBand+Fabric+Diagnostic+Utilities"
+      },
+      {
+       "t": "InfiniBand Fabric Utilities: MLNX_OFED Documentation | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/nvidia-mlnx-ofed-documentation-v23-07.pdf"
+      },
+      {
+       "t": "IP over InfiniBand (IPoIB) | NVIDIA Docs",
+       "u": "https://networking-docs.nvidia.com/doca/archive/3-5-0/ip-over-infiniband"
+      },
+      {
+       "t": "Linux InfiniBand Drivers",
+       "u": "https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/"
+      },
+      {
+       "t": "Network Operator: NVIDIA DGX BasePOD on RHEL | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/dgx-basepod/deployment-guide-basepod-rhel/latest/network-operator.html"
+      },
+      {
+       "t": "NVIDIA Collective Communications Library (NCCL)",
+       "u": "https://developer.nvidia.com/nccl"
+      },
+      {
+       "t": "NVIDIA MLNX_OFED Documentation v23.10-1.1.9.0 LTS | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/mlnxofedv23101190lts"
+      },
+      {
+       "t": "NVIDIA Unified Fabric Manager (UFM)",
+       "u": "https://www.nvidia.com/en-us/networking/infiniband/ufm/"
+      },
+      {
+       "t": "Resource Diagnostics: Cumulus Linux 5.12 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Layer-3/Routing/Forwarding-Table-Size-and-Profiles/"
+      },
+      {
+       "t": "Resource Diagnostics Using cl-resource-query: Cumulus Linux | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/"
+      },
+      {
+       "t": "Switches: Cumulus NetQ 4.12 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-netq-53/Monitor-Operations/Monitor-Switches/"
+      },
+      {
+       "t": "System Health | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/UFMEnterpriseUMv6221/System+Health"
+      },
+      {
+       "t": "UFM Health Tab | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/UFMEnterpriseUMv6171/ufm-health-tab.pdf"
+      },
+      {
+       "t": "UFM Server Health Monitoring | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/UFMEnterpriseUMv6154/UFM+Server+Health+Monitoring"
+      },
+      {
+       "t": "UFM System Dump Tab | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/UFMEnterpriseUMv6151/UFM+System+Dump+Tab"
+      },
+      {
+       "t": "What Just Happened (WJH): Cumulus Linux 4.4 | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-510/Monitoring-and-Troubleshooting/Network-Troubleshooting/Mellanox-WJH/"
+      }
+     ]
+    },
+    {
+     "name": "自动化与配置",
+     "weight": 10,
+     "desc": "考核使用 NVUE 模板与自定义 Ansible playbook 自动化部署 NVIDIA Spectrum-X 与 InfiniBand 交换机、测试零接触运维，并在多厂商、多设备的 AI 网络环境中保持配置一致性，包括自动化 RoCE、VLAN 与高可用设置。",
+     "points": [
+      "通过 NVUE 模板管理 NVIDIA Spectrum-X 交换机配置。",
+      "编写 Ansible playbook，自动化 VLAN 创建、RoCE 配置等网络搭建任务。"
+     ],
+     "training": [
+      {
+       "t": "Cumulus Linux 基础（Academy 自主课程）",
+       "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139853"
+      }
+     ],
+     "reading": [
+      {
+       "t": "Automating Data Center Networks With NVIDIA NVUE and Ansible | NVIDIA Technical Blog",
+       "u": "https://developer.nvidia.com/blog/automating-data-center-networks-with-nvidia-nvue-and-ansible/"
+      },
+      {
+       "t": "Automation With Cumulus Linux | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/guides/Data-Center-Network-Automation-Quick-Start-Guide/Automation-with-Cumulus-Linux/"
+      },
+      {
+       "t": "Command-Line Reference | Open Network Install Environment (ONIE) Documentation",
+       "u": "https://opencomputeproject.github.io/onie/cli/index.html"
+      },
+      {
+       "t": "Interface: NVUE 5.x | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/nvue-reference/Set-and-Unset-Commands/Interface/"
+      },
+      {
+       "t": "Introduction to Automation and Ansible | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/guides/Data-Center-Network-Automation-Ansible-Deployment-Guide/Introduction-to-Automation-and-Ansible/"
+      },
+      {
+       "t": "NVIDIA User Experience (NVUE) Cheat Sheet | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/knowledge-base/Setup-and-Getting-Started/NVUE-Cheat-Sheet/"
+      },
+      {
+       "t": "NVUE Automation With Ansible | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/guides/Data-Center-Network-Automation-Ansible-Deployment-Guide/NVUE-Automation-with-Ansible/"
+      },
+      {
+       "t": "NVUE CLI: Cumulus Linux | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/System-Configuration/NVIDIA-User-Experience-NVUE/NVUE-CLI/"
+      },
+      {
+       "t": "NVUE Command Reference | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/nvue-reference/"
+      },
+      {
+       "t": "Running the Playbooks | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/guides/Data-Center-Network-Automation-Ansible-Deployment-Guide/Running-the-Playbooks/"
+      },
+      {
+       "t": "Upgrading Cumulus Linux | NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-518/Installation-Management/Upgrading-Cumulus-Linux/"
+      }
+     ]
+    }
+   ]
+  },
+  "NCP-ARI": {
+   "name": "NVIDIA 认证专业人士——AI 机架与互连",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
+   "updated": "2026-12-10",
+   "desc": "专业级（中级）认证，验证部署高密度 AI 基础设施的专业能力，覆盖高密度布线、机架准备、液冷互连/歧管与直流母线供电、安全标准及安装排障，确保数据中心环境为 NVIDIA 平台的峰值性能做好优化。",
+   "audience": "面向专注高密度 AI 集群部署的数据中心基础设施技师：负责前沿 NVIDIA AI 系统的物理就位、部署与验证，衔接设施工程（电力/散热）与网络工程，确保大规模计算集群安全上架、供电并以绝对精度互连。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$400",
+    "questions": "70 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "AI 基础设施基础",
+     "weight": 20,
+     "desc": "涵盖 AI 基础设施基础：核验数据中心供电与散热容量、区分交流/直流机柜、平衡 rPDU 负载、检查供电冗余与接地，以及理解各类散热系统。",
+     "points": [
+      "核验数据中心的供电与散热容量。",
+      "描述交流供电与直流供电机柜的区别。",
+      "为交流供电机柜平衡 rPDU（机柜式 PDU）负载。",
+      "核验每机柜的供电冗余。",
+      "按 PDU 类型核验供电容量。",
+      "描述液冷机柜使用的 CDU（冷量分配单元）。",
+      "核验接地。",
+      "区分热通道与冷通道散热。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Improving Data Center Cooling With Cold Aisle Containment",
+       "u": "https://cool-shield.com/improving-data-center-cooling-with-cold-aisle-containment/"
+      },
+      {
+       "t": "380 Vdc Architectures for the Modern Data Center",
+       "u": "https://datacenters.lbl.gov/sites/default/files/380VdcArchitecturesfortheModernDataCenter.pdf"
+      },
+      {
+       "t": "What Is an Intelligent PDU?",
+       "u": "https://www.vertiv.com/en-cn/about/news-and-events/articles/educational-articles/what-is-an-intelligent-pdu/"
+      },
+      {
+       "t": "3-Phase Power Explained",
+       "u": "https://synaccess.com/resources/3-phase-power-explained"
+      },
+      {
+       "t": "Alternating Phase",
+       "u": "https://cdn10.servertech.com/assets/documents/documents/823/original/Alternating_Phase_New_Look.pdf?1565385050"
+      },
+      {
+       "t": "Coolant Distribution Units (CDUs) for Data Center Cooling | nVent",
+       "u": "https://www.nvent.com/en-us/data-solutions/coolant-distribution-unit"
+      },
+      {
+       "t": "How to Properly Ground Your Server Rack",
+       "u": "https://www.racksolutions.com/news/blog/how-to-properly-ground-your-server-rack/"
+      },
+      {
+       "t": "National Electric Code",
+       "u": "https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards?page=1&amp;sort=code&amp;dir=asc"
+      },
+      {
+       "t": "Delay and Power Calculation Standards",
+       "u": "https://standards.ieee.org/ieee/1100/3644/"
+      },
+      {
+       "t": "TC 9.9 Data Center Environmental Guidelines",
+       "u": "https://www.ashrae.org/news/hvacrindustry/tc-9-9-data-center-environmental-guidelines-incorporated-in-eu-regulation"
+      },
+      {
+       "t": "CRAC With Aisle Containment: Traditional Data Center Cooling Guide",
+       "u": "https://www.legrand.com/datacenter/tr-en/news/crac-with-aisle-containment-classic-still-in-use"
+      }
+     ]
+    },
+    {
+     "name": "部署前规划与现场评估",
+     "weight": 11,
+     "desc": "涵盖部署前规划：物理网络文档、承重能力现场勘察，以及核验 AI 基础设施的环境就绪度（供电、散热、热区）。",
+     "points": [
+      "描述物理网络设计文档。",
+      "对线缆管理基础设施做现场勘察（承重、间距）。",
+      "核验环境就绪度（机柜间距、供电、散热、热区）。",
+      "描述库存清点流程。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "ANSI/TIA-606-B Explained: The Data Center Cable Labeling Standard That Keeps Chaos in Check",
+       "u": "https://andcable.com/cable-management/data-center-cable-labeling-standard/"
+      },
+      {
+       "t": "Enhanced Efficiency in Data Center With Elevated Return Air Temperature",
+       "u": "https://www.vertiv.com/499702/globalassets/products/thermal-management/in-row-cooling/vertiv_ap__elevated_return_air_temperature__-_en_-_asia_302442_0.pdf"
+      },
+      {
+       "t": "392.18(F) Cable Tray Access",
+       "u": "https://www.electricallicenserenewal.com/Electrical-Continuing-Education-Courses/NEC-Content.php?sectionID=1927"
+      },
+      {
+       "t": "What Is the Difference Between an 80% Rated Breaker and a 100% Rated Breaker?",
+       "u": "https://www.se.com/us/en/faqs/FA104355/"
+      },
+      {
+       "t": "Manage Airflow for Cooling Efficiency | ENERGY STAR",
+       "u": "https://www.energystar.gov/products/data_center_equipment/16-more-ways-cut-energy-waste-data-center/manage-airflow-cooling-efficiency"
+      },
+      {
+       "t": "Implementing Data Center Cooling Best Practices",
+       "u": "https://journal.uptimeinstitute.com/implementing-data-center-cooling-best-practices/"
+      },
+      {
+       "t": "Move to a Hot Aisle/Cold Aisle Layout | ENERGY STAR",
+       "u": "https://www.energystar.gov/products/data_center_equipment/16-more-ways-cut-energy-waste-data-center/move-hot-aislecold-aisle-layout"
+      },
+      {
+       "t": "Networking Solutions for the Era of AI | NVIDIA",
+       "u": "https://www.nvidia.com/en-us/networking/"
+      }
+     ]
+    },
+    {
+     "name": "机柜基础设施准备",
+     "weight": 10,
+     "desc": "涵盖面向 AI 平台的机柜基础设施准备：超宽机柜规格、线缆管理、电源/数据走线的 EMI 抑制，以及核验封闭通道间距。",
+     "points": [
+      "描述面向 AI 平台的超宽机柜。",
+      "安装线缆管理附件（垂直/水平走线槽、弯曲半径管理器）。",
+      "协调电源与数据线缆路径（EMI 抑制）。",
+      "核验机柜封闭间距（前立柱到前门、前立柱到后立柱或相邻机柜立柱）。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Best Practices Guide for Energy-Efficient Data Center Design",
+       "u": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design_0.pdf"
+      },
+      {
+       "t": "NVIDIA DGX™ H100/H200 System User Guide",
+       "u": "https://docs.nvidia.com/dgx/dgxh100-user-guide/"
+      },
+      {
+       "t": "InfiniBand Cables Explained: HDR vs NDR, QSFP56 vs OSFP, DAC vs AOC",
+       "u": "https://network-switch.com/blogs/networking/infiniband-cables-types-speeds-connectors"
+      },
+      {
+       "t": "Wyr-Grid Overhead Cable Tray Routing System",
+       "u": "https://www.panduit.com/content/dam/panduit/en/products/media/8/98/898/6898/109816898.pdf"
+      },
+      {
+       "t": "NFPA 70 (NEC) Code Development",
+       "u": "https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=70"
+      },
+      {
+       "t": "Cisco Nexus Installation Guide",
+       "u": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus9000/hw/n93180ycfx_hig/guide/b_n93180ycFX_nxos_hardware_installation_guide/b_n93180ycFX_nxos_hardware_installation_guide_chapter_010.pdf"
+      },
+      {
+       "t": "Rack Cooling Systems | Vertiv Thermal Management",
+       "u": "https://www.vertiv.com/en-us/products-catalog/thermal-management/rack-cooling/"
+      },
+      {
+       "t": "Server Rack Cabinet Compatibility Guide",
+       "u": "http://www.intel.com/content/dam/support/us/en/documents/motherboards/server/sb/server_rack_cabinet_compatibility_guide_24.pdf"
+      }
+     ]
+    },
+    {
+     "name": "高密度布线安装",
+     "weight": 30,
+     "desc": "详述高密度线缆的实际部署：区分 NVIDIA 与其他线缆、理解光模块封装（OSFP/QSFP）与光纤类型（MMF/SMF）、部署 InfiniBand 铜缆与 MPO/APC 光缆、实施 50/50 左右分侧走线策略，并执行专业线缆管理规范（含连接器清洁）。",
+     "points": [
+      "描述 NVIDIA 线缆与其他线缆的区别。",
+      "描述不同光模块封装（OSFP 与 QSFP）。",
+      "描述多模光纤 (MMF) 与单模光纤 (SMF) 的区别。",
+      "描述不同 SMF 传输距离下的光模块要求。",
+      "部署 InfiniBand NDR/XDR 铜缆。",
+      "安装 MPO/APC 光缆。",
+      "实施 50/50 左右分侧走线策略。",
+      "专业地捆扎与整理线缆（魔术贴、软扎带、颜色编码）。",
+      "安装光模块并清洁连接器。"
+     ],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "线缆支撑系统与承重管理",
+     "weight": 7,
+     "desc": "涵盖为布线工作流制定团队定向计划、面向超高密度载荷设计线缆支撑系统、安装顶部走线支撑基础设施，以及实施线缆余量管理。",
+     "points": [
+      "为布线工作流制定团队定向计划。",
+      "面向超高密度载荷设计线缆支撑系统。",
+      "安装顶部走线支撑基础设施。",
+      "实施线缆余量（slack）管理。",
+      "（官网原文如此）理解意外视觉结果的成因。",
+      "（官网原文如此）在更新 mesh 的顶点后更新其 extent 属性。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Networking—NVIDIA DGX SuperPOD: Data Center Design Featuring NVIDIA DGX H100 Systems",
+       "u": "https://docs.nvidia.com/dgx-superpod/design-guides/dgx-superpod-data-center-design-h100/latest/networking.html"
+      },
+      {
+       "t": "Cable Installation and Management Guidelines—NVIDIA Docs",
+       "u": "https://docs.nvidia.com/networking/display/cablemanagfaq/cable+installation+and+management+guidelines"
+      },
+      {
+       "t": "The Fiber Optic Association, Inc.",
+       "u": "https://www.foa.org/tech/guides/INSTL.pdf"
+      },
+      {
+       "t": "The FOA Reference for Fiber Optics-Installing Fiber Optic Cable",
+       "u": "https://www.foa.org/tech/ref/install/installcbl.html"
+      }
+     ]
+    },
+    {
+     "name": "测试、验证与文档",
+     "weight": 12,
+     "desc": "涵盖线缆导通/链路测试、最终质量检查（弯曲半径、标签、气流）、以图纸和照片留存文档，以及排查误码率 (BER) 等信号完整性问题。",
+     "points": [
+      "执行线缆导通与链路测试（光功率计、链路状态、区分 NVIDIA 与非 NVIDIA 布线）。",
+      "执行最终部署质量检查（弯曲半径、标签、气流）。",
+      "以照片与竣工图记录线缆部署。",
+      "排查信号完整性问题（连接器脏污、过度弯折、BER、链路断开与高误码率问题的区分）。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Diagnosing OTDR Test Failures—DTX Compact OTDR Module | Fluke Networks",
+       "u": "https://www.flukenetworks.com/knowledge-base/dtx-compact-otdr/diagnosing-otdr-test-failures-dtx-compact-otdr-module"
+      },
+      {
+       "t": "Contaminants Such as Dust on Fiber Optic Connector End Face Cause Poor IO Performance",
+       "u": "https://www.dell.com/support/kbdoc/en-ca/000246018/dust-or-contamination-on-sfp-or-fiber-optic-cable-lc-connector-can-poor-io-performance"
+      },
+      {
+       "t": "NVIDIA Cumulus™ Linux User Guide",
+       "u": "https://docs.nvidia.com/networking-ethernet-software/cumulus-linux-516/Monitoring-and-Troubleshooting/Troubleshooting-Network-Interfaces/Troubleshoot-Layer-1/"
+      },
+      {
+       "t": "OTDR—Optical Time Domain Reflectometer | Fluke Networks",
+       "u": "https://www.flukenetworks.com/expertise/learn-about/otdr"
+      }
+     ]
+    },
+    {
+     "name": "安全、标准与合规",
+     "weight": 10,
+     "desc": "在高功率数据中心环境中遵守电气安全、上锁挂牌 (LOTO)、消防合规、NVIDIA 安装标准，并落实正确的 ESD 防护。",
+     "points": [
+      "遵守电气安全规范（LOTO、PPE、120 kW 以上环境）。",
+      "符合消防安全与线缆阻燃等级要求（NEC 静压箱要求）。",
+      "遵循 NVIDIA 专属安装标准（DU-10438、保修合规）。",
+      "对敏感组件实施 ESD（静电放电）防护。"
+     ],
+     "training": [],
+     "reading": [
+      {
+       "t": "Lockout-Tagout Procedures in 8 Steps",
+       "u": "https://new.abb.com/news/detail/129861/lockout-tagout-procedures-in-8-steps"
+      },
+      {
+       "t": "The 7 Steps in a LOTO Procedure: What Are They, and How Do They Work?",
+       "u": "https://www.graceport.com/blog/lockout-tagout"
+      },
+      {
+       "t": "The Role of CMP and CMR Cables in Data Centers and Office Buildings",
+       "u": "https://tscables.com/blogs/news/the-role-of-cmp-and-cmr-cables-in-data-centers-and-office-buildings"
+      },
+      {
+       "t": "Fire-Rated Cable Guide: Understanding CM, CMR, and CMP Standards | Wonderful Group",
+       "u": "https://www.wontex.com/en/learning-hub-detail?id=6"
+      },
+      {
+       "t": "Data Center Humidity: ASHRAE Standards, ESD Risks, and System Selection",
+       "u": "https://www.smartfog.com/insights/data-center-humidity-ashrae-standards-esd-risks-and-system-selection/"
+      },
+      {
+       "t": "Cisco Optical Transceiver Handling Guide",
+       "u": "https://www.cisco.com/c/dam/en/us/td/docs/interfaces_modules/transceiver_modules/installation/guide/optical-transceiver-handling-guide.pdf"
+      }
+     ]
+    }
+   ],
+   "topics_note": "注：官网“线缆支撑系统与承重管理”一栏混入了两条 OpenUSD 相关知识点，此处按官网原文忠实翻译并标注。"
+  },
+  "NCP-ADS": {
+   "name": "NVIDIA 认证专业人士——加速数据科学",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/",
+   "updated": "2026-10-30",
+   "desc": "专业级（中级）认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，60–70 题，限时 120 分钟。",
+   "roles": [
+    "数据科学家",
+    "数据工程师",
+    "数据分析师",
+    "机器学习工程师",
+    "AI DevOps 工程师",
+    "应用数据科学家",
+    "软件工程师",
+    "解决方案架构师",
+    "深度学习性能工程师",
+    "研究人员"
+   ],
+   "prereq": "2–3 年加速数据科学实战经验；扎实的机器学习与 GPU 加速计算基础；具备 GPU 优化策略与加速数据操作经验；深入理解从数据准备、清洗到模型开发与部署的端到端数据科学工作流，注重利用 GPU 加速提升性能与效率。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$200",
+    "questions": "60–70 题",
+    "language": "英文",
+    "platform": "在线远程监考（官方页面未注明考试平台）。"
+   },
+   "topics": [
+    {
+     "name": "数据分析",
+     "weight": 14,
+     "desc": "检测时间序列数据中的异常；开展时间序列分析；使用 cuGraph 等工具创建并分析图数据；判断多大规模的数据算大数据（及何时选用哪种加速方法）；执行探索性数据分析 (EDA)；时间序列数据可视化。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "数据操作与软件素养",
+     "weight": 19,
+     "desc": "使用加速 ETL 流程设计并实现 ETL 工作流；实现数据缓存以减少 shuffle；使用分布式数据处理框架处理大数据；使用 Dask 实现数据并行以扩展到多 GPU；使用 DLProf 等工具剖析深度学习模型；针对不同数据集规模确定最优数据处理库。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "数据准备",
+     "weight": 17,
+     "desc": "使用 cuDF 与 pandas 进行数据清洗与预处理；数据变换与标准化；按需标准化数据以保证特征间的一致性；使用 cuDF 与 NVIDIA RAPIDS 生成合成数据以增强数据集；识别并获取数据集；监控数据处理管线以发现瓶颈；数据集的处理、组织与存储。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "GPU 与云计算",
+     "weight": 16,
+     "desc": "使用 cuGraph 等 GPU 加速工具分析图数据；通过 GPU 加速优化数据科学流程性能；描述、遵循并执行 CRISP-DM 流程；使用 Docker、Conda 等依赖管理框架解决软件版本冲突；为每个特征确定最优数据类型；通过设计并实施基准测试比较框架性能。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "机器学习",
+     "weight": 15,
+     "desc": "特征工程；判断多大规模的数据算大数据（及何时选用哪种加速方法）；快速实验以在模型精度与推理性能之间取得平衡；机器学习模型超参数优化；训练机器学习模型并比较单 GPU 与多 GPU 场景；使用批处理、混合精度等 GPU 显存优化技术训练模型。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "MLOps",
+     "weight": 19,
+     "desc": "为每个特征确定最优数据类型；评估并核验数据集的内存占用；比较所需内存与设备可用内存；对不同 GPU 加速工作流做基准测试与优化；在生产环境部署并监控模型。",
+     "points": [],
+     "training": [],
+     "reading": []
+    }
+   ]
+  },
+  "NCP-OUSD": {
+   "name": "NVIDIA 认证专业人士——OpenUSD 开发",
+   "level": "专业级",
+   "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
+   "updated": "2026-10-30",
+   "desc": "专业级（中级）认证，验证使用 OpenUSD 构建、维护和优化 3D 内容创作管线的能力。考试为在线远程监考，60–70 题，限时 120 分钟。",
+   "roles": [
+    "OpenUSD 开发者",
+    "系统集成商",
+    "管线工程师",
+    "数据工程师",
+    "数据架构师"
+   ],
+   "prereq": "2–3 年 OpenUSD 框架与 Python 或 C++ 编程经验，或完成官方学习指南材料；能够创建 3D 内容、解决技术问题、在协作环境中使用版本控制；理解渲染系统并能优化性能。",
+   "exam": {
+    "duration": "2 小时",
+    "price": "$200",
+    "questions": "60–70 题",
+    "language": "英文"
+   },
+   "topics": [
+    {
+     "name": "合成（Composition）",
+     "weight": 23,
+     "desc": "编写、设计并调试合成弧。开发者需要了解全部合成弧、其工作原理，以及各自适用的时机与位置，并能调试复杂的 LIVERPS 场景。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "内容聚合",
+     "weight": 10,
+     "desc": "构建模块化、可复用的组件；利用实例化（原生实例化与 point instancing）优化场景；对实例化资产应用不同的覆盖策略，实现高效、优化、协作式的资产（模型）聚合以构建大场景。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "USD 定制",
+     "weight": 6,
+     "desc": "理解 USD 插件开发以扩展 USD 功能：创建自定义 Schema、文件格式插件、自定义 model kind，以及变体回退选择。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "数据交换",
+     "weight": 15,
+     "desc": "创建概念性数据映射文档、自定义导入器、导出器与脚本，用于与 OpenUSD 交换数据。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "数据建模",
+     "weight": 13,
+     "desc": "理解 Usd 与 Sdf 的数据结构与数据类型：prim、property（attribute/relationship）、primvar、valueType（float、token、matrix4d 等）、timeSamples，以及 USD 内置 Schema。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "调试与排障",
+     "weight": 11,
+     "desc": "内省（introspect）USD stage，修复意外或不期望的合成结果，识别编写不当的数据，并优化加载与渲染时间。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "管线开发",
+     "weight": 14,
+     "desc": "执行全面的 OpenUSD 开发者/架构师所需的高层任务：管线设计、资产管理、版本管理、绘图、文档、UI/UX，编写 USD 导出钩子将数据转换为管线偏好的结构，管理构建配置，以及 flattening（扁平化）并移除资产中的专有依赖。",
+     "points": [],
+     "training": [],
+     "reading": []
+    },
+    {
+     "name": "可视化",
+     "weight": 8,
+     "desc": "执行 UsdGeom、UsdShade、UsdLux 等 USD 域相关任务（如 mesh、相机、材质与灯光）。这些域几乎用于所有 USD 用例，因此开发者应对其更为熟悉。",
+     "points": [],
+     "training": [],
+     "reading": []
+    }
+   ]
   }
+ }
 }

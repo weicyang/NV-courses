@@ -6,7 +6,7 @@
 
 - `index.html` — 首页：DLI 学习路径、课程分类导航、搜索筛选、全部课程、选课路线、目录外课程（按类型子标签切换）、数据说明，并可导出课程清单 Excel
 - `data/learning_paths.json` — NVIDIA 官网认证学习路径（助理级 / 专业级）与按主题划分的培训路径、课程编号清单及 Academy 官方外链，DLI 课程构建时映射到本站课程详情页
-- `data/cert_details.json` — 15 项认证的中文详情（考试时长 / 价格 / 题量 / 语言 / 建议基础 / 适合人群 / 考点权重 / 有效期），整理摘译自 NVIDIA 官方英文认证页；首页点击认证价格按钮弹出
+- `data/cert_details.json` — 15 项认证的中文详情（考试时长 / 价格 / 题量 / 语言 / 建议基础 / 适合人群 / 考点权重与逐考点知识范围 / 推荐培训与延伸阅读链接 / 有效期），整理摘译自 NVIDIA 官方英文认证页；首页点击认证价格按钮弹出可拖拽详情面板
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明），官方目录课程与目录外课程各有一页；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
@@ -14,7 +14,7 @@
 - `data/extra_details.json` — 目录外课程中文正文（课程介绍、目标、主题、大纲、先修要求）
 - `tools/extra_meta.json`、`tools/extra_cache/` — 目录外课程的官方 API 元数据快照
 - `tools/` — 数据抓取、解析与站点生成脚本
-- `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮、目录外类型切换、认证详情弹框）
+- `assets/site.css`、`assets/site.js` — 样式与交互（主题切换、搜索筛选、目录高亮、目录外类型切换、可拖拽认证详情面板）
 - `exam.html` — 在线做题页（练习模式）：1874 题全中文，即时判分 / 解析 / 收藏 / 错题本 / 进度 / 筛选搜索
 - `assets/exam.css`、`assets/exam.js` — 做题页样式（暖纸 + NVIDIA 绿）与原生 JS 练习引擎（localStorage 持久化）
 - `data/exam.json` — 题库完整数据（1874 题，单文件）；`data/exam_index.json` + `data/exam/<cert>.json` — 按认证拆分的懒加载版本（做题页实际加载）

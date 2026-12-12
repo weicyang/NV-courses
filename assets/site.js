@@ -147,7 +147,12 @@
   try { data = JSON.parse(dataEl.textContent); } catch (e) { return; }
   var body = document.getElementById('cert-modal-body');
   var closeBtn = backdrop.querySelector('.modal-close');
+  var panel = backdrop.querySelector('.modal');
+  var bar = document.getElementById('cert-modal-bar');
+  var titleEl = document.getElementById('cert-modal-title');
+  var codeEl = document.getElementById('cert-modal-code');
   var lastFocus = null;
+  var pos = null;
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -166,12 +171,8 @@
     var c = data.certs[code];
     if (!c) return false;
     body.textContent = '';
-    var head = el('div', 'modal-head');
-    var h = el('h3', null, c.name);
-    h.id = 'cert-modal-title';
-    head.appendChild(h);
-    head.appendChild(el('span', 'modal-code', code + ' · ' + c.level));
-    body.appendChild(head);
+    titleEl.textContent = c.name;
+    codeEl.textContent = code + ' · ' + c.level;
     body.appendChild(el('p', 'modal-desc', c.desc));
 
     var grid = el('div', 'modal-grid');
@@ -208,17 +209,66 @@
       body.appendChild(sa);
     }
     if (c.topics && c.topics.length) {
-      var st = section('考点权重');
+      var st = section('考点权重与知识范围');
       var list = el('div', 'modal-topics');
       c.topics.forEach(function (t) {
         var row = el('div', 'modal-topic');
-        row.appendChild(el('span', 'mt-name', t.name));
+        var head = el('button', 'mt-row');
+        head.type = 'button';
+        head.setAttribute('aria-expanded', 'false');
+        head.title = '展开 / 收起该考点的详细范围';
+        head.appendChild(el('span', 'mt-caret', '▸'));
+        head.appendChild(el('span', 'mt-name', t.name));
         var bar = el('span', 'mt-bar');
         var fill = el('i');
         fill.style.width = t.weight + '%';
         bar.appendChild(fill);
-        row.appendChild(bar);
-        row.appendChild(el('span', 'mt-weight', t.weight + '%'));
+        head.appendChild(bar);
+        head.appendChild(el('span', 'mt-weight', t.weight + '%'));
+        row.appendChild(head);
+
+        var detail = el('div', 'mt-detail');
+        detail.hidden = true;
+        if (t.desc) detail.appendChild(el('p', 'mt-desc', t.desc));
+        if (t.points && t.points.length) {
+          var ul = el('ul', 'mt-points');
+          t.points.forEach(function (p) { ul.appendChild(el('li', null, p)); });
+          detail.appendChild(ul);
+        }
+        if (t.training && t.training.length) {
+          var tr = el('div', 'mt-links');
+          tr.appendChild(el('span', 'mt-links-label', '推荐培训'));
+          t.training.forEach(function (l) {
+            var a = el('a', null, l.t);
+            a.href = l.u; a.target = '_blank'; a.rel = 'noopener';
+            tr.appendChild(a);
+          });
+          detail.appendChild(tr);
+        }
+        if (t.reading && t.reading.length) {
+          var rd = el('details', 'mt-read');
+          var sum = el('summary', null, '延伸阅读（' + t.reading.length + ' 篇，英文）');
+          rd.appendChild(sum);
+          var rl = el('div', 'mt-links');
+          t.reading.forEach(function (l) {
+            var a = el('a', null, l.t);
+            a.href = l.u; a.target = '_blank'; a.rel = 'noopener';
+            rl.appendChild(a);
+          });
+          rd.appendChild(rl);
+          detail.appendChild(rd);
+        }
+        if (!t.desc && !(t.points && t.points.length) &&
+            !(t.training && t.training.length) && !(t.reading && t.reading.length)) {
+          detail.appendChild(el('p', 'mt-desc', '官网未提供该考点的进一步说明。'));
+        }
+        row.appendChild(detail);
+        head.addEventListener('click', function () {
+          var openNow = detail.hidden;
+          detail.hidden = !openNow;
+          head.setAttribute('aria-expanded', openNow ? 'true' : 'false');
+          row.classList.toggle('open', openNow);
+        });
         list.appendChild(row);
       });
       st.appendChild(list);
@@ -237,35 +287,76 @@
     a.rel = 'noopener';
     foot.appendChild(a);
     foot.appendChild(el('p', 'modal-note',
-      '信息整理摘译自 NVIDIA 官方英文认证页（页面更新于 ' + c.updated +
+      '信息整理摘译自 NVIDIA 官方英文认证页（官网页面更新于 ' + c.updated +
       '，本站整理于 ' + data.source_date + '）；报名、价格与考试政策以官网为准。'));
     body.appendChild(foot);
     return true;
+  }
+
+  function clampPos(x, y) {
+    var w = panel.offsetWidth, h = panel.offsetHeight;
+    var maxX = Math.max(8, window.innerWidth - w - 8);
+    var maxY = Math.max(8, window.innerHeight - h - 8);
+    return { x: Math.min(Math.max(8, x), maxX), y: Math.min(Math.max(8, y), maxY) };
+  }
+
+  function place() {
+    var p;
+    if (pos) p = clampPos(pos.x, pos.y);
+    else p = clampPos((window.innerWidth - panel.offsetWidth) / 2,
+                      (window.innerHeight - panel.offsetHeight) / 2);
+    panel.style.left = p.x + 'px';
+    panel.style.top = p.y + 'px';
   }
 
   function open(code) {
     if (!render(code)) return;
     lastFocus = document.activeElement;
     backdrop.hidden = false;
-    document.body.style.overflow = 'hidden';
+    place();
     body.scrollTop = 0;
     closeBtn.focus();
   }
 
   function close() {
     backdrop.hidden = true;
-    document.body.style.overflow = '';
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
+
+  var drag = null;
+  bar.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('.modal-close')) return;
+    drag = { dx: e.clientX - panel.offsetLeft, dy: e.clientY - panel.offsetTop };
+    bar.setPointerCapture(e.pointerId);
+    panel.classList.add('dragging');
+    e.preventDefault();
+  });
+  bar.addEventListener('pointermove', function (e) {
+    if (!drag) return;
+    var p = clampPos(e.clientX - drag.dx, e.clientY - drag.dy);
+    panel.style.left = p.x + 'px';
+    panel.style.top = p.y + 'px';
+  });
+  function endDrag(e) {
+    if (!drag) return;
+    drag = null;
+    panel.classList.remove('dragging');
+    pos = { x: panel.offsetLeft, y: panel.offsetTop };
+    if (bar.hasPointerCapture && bar.hasPointerCapture(e.pointerId)) {
+      bar.releasePointerCapture(e.pointerId);
+    }
+  }
+  bar.addEventListener('pointerup', endDrag);
+  bar.addEventListener('pointercancel', endDrag);
+  window.addEventListener('resize', function () {
+    if (!backdrop.hidden) place();
+  });
 
   document.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('[data-cert]') : null;
     if (btn) open(btn.getAttribute('data-cert'));
   });
   closeBtn.addEventListener('click', close);
-  backdrop.addEventListener('click', function (e) {
-    if (e.target === backdrop) close();
-  });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !backdrop.hidden) close();
   });
