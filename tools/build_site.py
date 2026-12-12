@@ -289,7 +289,15 @@ def lp_course_chip(code, entry):
             % (esc(entry['url']), esc(entry['title']), esc(entry['title']), esc(code)))
 
 
-def lp_course_list(codes, index):
+def lp_ext_chip(ext):
+    tag = ext.get('tag', '官网')
+    return ('<a class="lp-course lp-ext" href="%s" target="_blank" rel="noopener" '
+            'title="%s（NVIDIA 官方页面）">'
+            '<span>%s</span><code>%s ↗</code></a>'
+            % (esc(ext['url']), esc(ext['name']), esc(ext['name']), esc(tag)))
+
+
+def lp_course_list(codes, index, external=()):
     chips, missing = [], []
     for code in codes:
         entry = index.get(code.upper())
@@ -297,6 +305,7 @@ def lp_course_list(codes, index):
             chips.append(lp_course_chip(code, entry))
         else:
             missing.append(code)
+    chips.extend(lp_ext_chip(ext) for ext in external)
     html = '<div class="lp-courses">%s</div>' % ''.join(chips) if chips else ''
     if missing:
         html += ('<p class="lp-gap">另有 %d 门未收录：%s</p>'
@@ -309,15 +318,25 @@ def lp_path_html(path, index):
     if path.get('subs'):
         subs = []
         for sub in path['subs']:
-            body, n, miss = lp_course_list(sub['courses'], index)
+            body, n, miss = lp_course_list(
+                sub.get('courses', []), index, sub.get('external', []))
             resolved += n
             missing += miss
+            head = '<h5>%s</h5>' % esc(sub['name'])
+            if sub.get('exam'):
+                head += '<span class="lp-exam">%s</span>' % esc(sub['exam'])
+            head += '<span>%d 门</span>' % n
+            note = ('<p class="lp-gap">%s</p>' % esc(sub['note'])
+                    if sub.get('note') else '')
             subs.append(
-                '<div class="lp-sub"><div class="lp-sub-head"><h5>%s</h5><span>%d 门</span></div>%s</div>'
-                % (esc(sub['name']), n, body))
+                '<div class="lp-sub"><div class="lp-sub-head">%s</div>%s%s</div>'
+                % (head, body, note))
         content = '<div class="lp-subs">%s</div>' % ''.join(subs)
-        unique = {code.upper() for sub in path['subs'] for code in sub['courses']}
+        unique = {code.upper() for sub in path['subs']
+                  for code in sub.get('courses', [])}
         total = sum(1 for code in unique if code in index)
+        total += len({ext['url'] for sub in path['subs']
+                      for ext in sub.get('external', [])})
     else:
         content, resolved, missing = lp_course_list(path['courses'], index)
         total = len(path['courses'])
@@ -476,7 +495,7 @@ def build_index(data, cats, order, by_code, extras, lp):
     dli_head = (
         '<div class="section-head" id="dli-paths"><div><h2>DLI 学习路径</h2>'
         '<p>NVIDIA 官网的认证学习路径（助理级 %d 项、专业级 %d 项）与 %d 条按主题划分的培训路径；'
-        '每个课程均链接到本站详情页。</p></div>'
+        'DLI 课程链接到本站详情页，Academy 课程直链官网。</p></div>'
         '<div class="section-actions"><a class="pdf-link" href="downloads/nvidia-learning-paths-zh.pdf?v=2" target="_blank" rel="noopener">官方路径 PDF</a>'
         '<span class="mono">LEARNING PATHS</span></div></div>'
         % (cert_levels.get('助理级认证', 0), cert_levels.get('专业级认证', 0), training_total)
@@ -895,6 +914,10 @@ def build_readme(data, extras, lp):
         len(path.get('subs', []))
         for group in lp['groups'] if group['id'] == 'certification'
         for path in group['paths'])
+    cert_levels = {
+        path['name']: len(path.get('subs', []))
+        for group in lp['groups'] if group['id'] == 'certification'
+        for path in group['paths']}
     training_total = sum(
         len(group['paths']) for group in lp['groups'] if group['id'] != 'certification')
     return r"""# NVIDIA DLI 课程地图
@@ -904,7 +927,7 @@ def build_readme(data, extras, lp):
 ## 结构
 
 - `index.html` — 首页：DLI 学习路径、课程分类导航、搜索筛选、全部课程、选课路线、目录外课程（按类型子标签切换）、数据说明，并可导出课程清单 Excel
-- `data/learning_paths.json` — NVIDIA 官网认证学习路径（助理级 / 专业级）与按主题划分的培训路径及课程编号清单，构建时映射到本站课程详情页
+- `data/learning_paths.json` — NVIDIA 官网认证学习路径（助理级 / 专业级）与按主题划分的培训路径、课程编号清单及 Academy 官方外链，DLI 课程构建时映射到本站课程详情页
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明），官方目录课程与目录外课程各有一页；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
@@ -959,12 +982,13 @@ GitHub Pages：Settings → Pages → Build and deployment → Deploy from a bra
 - 已下架：1 门课程保留存档页
 - 版本合并：%d 组讲师工作坊（C-）与在线自主（S-）合并为一页对比
 - 目录外课程：%d 门课程未列入官方目录、不进站内搜索索引，仅直链可达，单独列于选课路线之后；每门课程均有站内中文详情页（官方中文或英文摘译）
-- DLI 学习路径：%d 项认证（助理级 3、专业级 2）与 %d 条按主题划分的培训路径；路径中的课程链接至本站详情页，官网有但本站未收录的课程会在路径行标注
+- DLI 学习路径：%d 项认证（助理级 %d、专业级 %d）与 %d 条按主题划分的培训路径；DLI 课程链接至本站详情页，Academy 课程直链官网，官网有但本站未收录的课程会在路径行标注
 
 本站为非官方课程导览，课程版权归 NVIDIA 所有；价格、时长与证书以官方页面为准。
 """ % (stats['courses'], cert_total, training_total, stats['categories'], extra_total, extra_total,
        stats['with_official_zh'], stats['translated'], stats['merged_pairs'], extra_total,
-       cert_total, training_total)
+       cert_total, cert_levels.get('助理级认证', 0), cert_levels.get('专业级认证', 0),
+       training_total)
 
 
 def main():

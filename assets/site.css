@@ -170,10 +170,12 @@ html.dark .pdf-link { color: #12110f; }
 .lp-course code { font-family: var(--mono); font-size: 9.5px; color: var(--ink-3); letter-spacing: .04em; }
 .lp-gap { margin-top: 4px; font-size: 11px; color: var(--ink-3); }
 .lp-subs { display: flex; flex-direction: column; gap: 14px; }
-.lp-sub-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.lp-sub-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
 .lp-sub-head h5 { font-size: 12.5px; font-weight: 650; color: var(--ink-2); }
 .lp-sub-head span { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); }
+.lp-sub-head .lp-exam { font-size: 10px; color: var(--lp-color, var(--accent)); border: 1px solid color-mix(in srgb, var(--lp-color, var(--accent)) 35%, var(--line)); border-radius: 5px; padding: 1px 6px; white-space: nowrap; }
 .lp-sub-head::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+.lp-course.lp-ext code { color: var(--lp-color, var(--accent)); }
 
 .direction-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 18px; }
 .direction { display: flex; gap: 12px; padding: 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-2); box-shadow: var(--shadow); transition: transform .15s, border-color .15s; }
