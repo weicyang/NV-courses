@@ -9,7 +9,7 @@
 - `data/cert_details.json` — 15 项认证的中文详情（考试时长 / 价格 / 题量 / 语言 / 建议基础 / 适合人群 / 考点权重与逐考点知识范围 / 推荐培训与延伸阅读链接 / 有效期），整理摘译自 NVIDIA 官方英文认证页；首页点击认证价格按钮弹出可拖拽详情面板
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明），官方目录课程与目录外课程各有一页；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
-- `downloads/nvidia-training-course-catalog.pdf` — NVIDIA 官方培训课程目录（2026 年 10 月，英文，23 页）
+- `downloads/nvidia-training-course-catalog.pdf` — NVIDIA 官方培训课程目录（2026 年 10 月，英文，23 页；页面不再挂链接，仅作存档与译文依据）
 - `downloads/nvidia-training-course-catalog-zh.pdf` — 上述课程目录的中文译本（24 页，89 个条目全译，含译注；以英文原版为准）
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `data/extra_courses.json` — 目录外课程数据（69 门，含官方中文与英文摘译说明）
