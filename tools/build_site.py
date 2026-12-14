@@ -327,6 +327,20 @@ def lp_soon_chip(item):
             % (esc(item['desc']), esc(item['name'])))
 
 
+PLATFORM_META = {
+    'DLI': ('dli', '备考课程全部为 DLI 课程（learn.nvidia.com），本站有中文详情页'),
+    'Academy': ('academy', '备考课程全部为 NVIDIA Academy 课程，链接直达官网'),
+    '官方教程': ('docs', '备考材料为官方免费文档教程 Learn OpenUSD，不属于 DLI 或 Academy 平台'),
+    '待定': ('tbd', '配套课程尚未上线，所属平台待官方公布；按基础设施主题推测为 Academy'),
+}
+
+
+def platform_badge(plat):
+    cls, tip = PLATFORM_META.get(plat, ('tbd', ''))
+    return ('<span class="lp-platform %s" title="%s">%s</span>'
+            % (cls, esc(tip), esc(plat)))
+
+
 def lp_course_list(codes, index, external=(), upcoming=()):
     chips, missing = [], []
     for code in codes:
@@ -363,6 +377,8 @@ def lp_path_html(path, index):
                 head += ('<button class="lp-exam" type="button" data-cert="%s" '
                          'aria-haspopup="dialog" title="查看 %s 认证详情">%s ⓘ</button>'
                          % (esc(parts[0]), esc(parts[0]), esc(label)))
+            if sub.get('platform'):
+                head += platform_badge(sub['platform'])
             if upcoming:
                 head += ('<span>%d 门（即将上线）</span>' % len(upcoming)
                          if n == 0 else
@@ -544,6 +560,7 @@ def build_index(data, cats, order, by_code, extras, lp):
         'DLI 课程链接到本站详情页，Academy 课程直链官网。</p></div>'
         '<div class="section-actions"><a class="pdf-link" href="downloads/nvidia-learning-paths-zh.pdf?v=2" target="_blank" rel="noopener">官方路径 PDF</a>'
         '<a class="pdf-link" href="downloads/nvidia-training-course-catalog-zh.pdf?v=1" target="_blank" rel="noopener" title="NVIDIA 培训课程目录（2026 年 10 月，中文译本，译自官方英文目录）">官方课程目录PDF</a>'
+        '<a class="pdf-link" href="downloads/nvidia-training-system-overview-zh.pdf?v=1" target="_blank" rel="noopener" title="DLI 与 Academy 课程体系解读：平台背景、课程类型对比、15 条认证路径分类（2026 年 12 月整理）">课程体系 PDF</a>'
         '<span class="mono">LEARNING PATHS</span></div></div>'
         % (cert_levels.get('助理级认证', 0), cert_levels.get('专业级认证', 0), training_total)
     )
@@ -981,6 +998,7 @@ def build_readme(data, extras, lp):
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `downloads/nvidia-training-course-catalog.pdf` — NVIDIA 官方培训课程目录（2026 年 10 月，英文，23 页；页面不再挂链接，仅作存档与译文依据）
 - `downloads/nvidia-training-course-catalog-zh.pdf` — 上述课程目录的中文译本（24 页，89 个条目全译，含译注；以英文原版为准）
+- `downloads/nvidia-training-system-overview-zh.pdf` — 课程体系解读（DLI 与 Academy 的背景与课程类型对比、15 条认证路径按备考课程平台分类；2026-12 整理）
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `data/extra_courses.json` — 目录外课程数据（%d 门，含官方中文与英文摘译说明）
 - `data/extra_details.json` — 目录外课程中文正文（课程介绍、目标、主题、大纲、先修要求）

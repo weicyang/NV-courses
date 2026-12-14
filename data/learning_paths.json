@@ -15,21 +15,25 @@
             {
               "name": "NVIDIA 认证助理——生成式 AI 大语言模型",
               "exam": "NCA-GENL · 1 小时 · $125",
+              "platform": "DLI",
               "courses": ["C-FX-01", "C-FX-09"]
             },
             {
               "name": "NVIDIA 认证助理——生成式 AI 多模态",
               "exam": "NCA-GENM · 1 小时 · $125",
+              "platform": "DLI",
               "courses": ["C-FX-01", "C-FX-17"]
             },
             {
               "name": "NVIDIA 认证助理——AI 模型与应用开发",
               "exam": "NCA-AMAD · 1 小时 · $125",
+              "platform": "DLI",
               "courses": ["C-FX-30"]
             },
             {
               "name": "NVIDIA 认证助理——AI 基础设施与运维",
               "exam": "NCA-AIIO · 1 小时 · $125",
+              "platform": "Academy",
               "courses": [],
               "external": [
                 {"name": "AI Infrastructure and Operations Fundamentals", "url": "https://academy.nvidia.com/en/course/ai-infrastructure-operations-fundamentals/", "tag": "Academy 自学"}
@@ -38,11 +42,13 @@
             {
               "name": "NVIDIA 认证助理——加速数据科学",
               "exam": "NCA-ADS · 1 小时 · $125",
+              "platform": "DLI",
               "courses": ["S-DS-01", "S-DS-10", "S-DS-06"]
             },
             {
               "name": "NVIDIA 认证助理——OpenUSD 基础与工作流",
               "exam": "NCA-OFW · 1 小时 · $125",
+              "platform": "官方教程",
               "courses": [],
               "external": [
                 {"name": "Learn OpenUSD 官方免费教程", "url": "https://docs.nvidia.com/learn-openusd/latest/index.html", "tag": "免费文档"}
@@ -52,6 +58,7 @@
             {
               "name": "NVIDIA 认证助理——AI 电力与散热",
               "exam": "NCA-APC · 1 小时 · $125",
+              "platform": "待定",
               "courses": [],
               "upcoming": [
                 {"name": "Electrical and Liquid Cooling Installation", "desc": "官方简介（摘译）：自学课程，讲解如何安全地安装、连接并启动电气与液冷硬件，重点训练危险识别与判断何时上报问题。"},
@@ -70,16 +77,19 @@
             {
               "name": "NVIDIA 认证专业人士——生成式 AI 大语言模型",
               "exam": "NCP-GENL · 2 小时 · $200",
+              "platform": "DLI",
               "courses": ["C-FX-15", "C-FX-26", "C-FX-09", "C-FX-18", "C-FX-25", "S-AC-03"]
             },
             {
               "name": "NVIDIA 认证专业人士——代理式 AI",
               "exam": "NCP-AAI · 2 小时 · $200",
+              "platform": "DLI",
               "courses": ["C-FX-15", "S-FX-32", "C-FX-25", "C-FX-26", "C-FX-18"]
             },
             {
               "name": "NVIDIA 认证专业人士——AI 基础设施",
               "exam": "NCP-AII · 2 小时 · $400",
+              "platform": "Academy",
               "courses": [],
               "external": [
                 {"name": "AI Infrastructure and Operations Fundamentals", "url": "https://academy.nvidia.com/en/course/ai-infrastructure-operations-fundamentals/", "tag": "Academy 自学"},
@@ -89,6 +99,7 @@
             {
               "name": "NVIDIA 认证专业人士——AI 运维",
               "exam": "NCP-AIO · 2 小时 · $500",
+              "platform": "Academy",
               "courses": [],
               "external": [
                 {"name": "AI Infrastructure and Operations Fundamentals", "url": "https://academy.nvidia.com/en/course/ai-infrastructure-operations-fundamentals/", "tag": "Academy 自学"},
@@ -98,6 +109,7 @@
             {
               "name": "NVIDIA 认证专业人士——AI 网络",
               "exam": "NCP-AIN · 2 小时 · $500",
+              "platform": "Academy",
               "courses": [],
               "external": [
                 {"name": "InfiniBand Essentials", "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139827", "tag": "Academy 自学"},
@@ -108,6 +120,7 @@
             {
               "name": "NVIDIA 认证专业人士——AI 机架与互连",
               "exam": "NCP-ARI · 2 小时 · $400",
+              "platform": "Academy",
               "courses": [],
               "external": [
                 {"name": "Cable Validation Tool (CVT) Fundamentals", "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15853439", "tag": "Academy 免费"}
@@ -117,11 +130,13 @@
             {
               "name": "NVIDIA 认证专业人士——加速数据科学",
               "exam": "NCP-ADS · 2 小时 · $200",
+              "platform": "DLI",
               "courses": ["S-DS-01", "C-DS-02", "C-DS-04"]
             },
             {
               "name": "NVIDIA 认证专业人士——OpenUSD 开发",
               "exam": "NCP-OUSD · 2 小时 · $200",
+              "platform": "DLI",
               "courses": ["S-OV-25", "S-OV-33", "S-OV-26"]
             }
           ]
