@@ -543,7 +543,7 @@ def build_index(data, cats, order, by_code, extras, lp):
         '<p>NVIDIA 官网的认证学习路径（助理级 %d 项、专业级 %d 项）与 %d 条按主题划分的培训路径；'
         'DLI 课程链接到本站详情页，Academy 课程直链官网。</p></div>'
         '<div class="section-actions"><a class="pdf-link" href="downloads/nvidia-learning-paths-zh.pdf?v=2" target="_blank" rel="noopener">官方路径 PDF</a>'
-        '<a class="pdf-link" href="downloads/nvidia-training-course-catalog-zh.pdf?v=1" target="_blank" rel="noopener" title="NVIDIA 培训课程目录（2026 年 10 月，中文译本，译自官方英文目录）">课程目录 PDF</a>'
+        '<a class="pdf-link" href="downloads/nvidia-training-course-catalog-zh.pdf?v=1" target="_blank" rel="noopener" title="NVIDIA 培训课程目录（2026 年 10 月，中文译本，译自官方英文目录）">官方课程目录PDF</a>'
         '<span class="mono">LEARNING PATHS</span></div></div>'
         % (cert_levels.get('助理级认证', 0), cert_levels.get('专业级认证', 0), training_total)
     )
