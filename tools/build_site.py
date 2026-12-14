@@ -560,7 +560,7 @@ def build_index(data, cats, order, by_code, extras, lp):
         'DLI 课程链接到本站详情页，Academy 课程直链官网。</p></div>'
         '<div class="section-actions"><a class="pdf-link" href="downloads/nvidia-learning-paths-zh.pdf?v=2" target="_blank" rel="noopener">官方路径 PDF</a>'
         '<a class="pdf-link" href="downloads/nvidia-training-course-catalog-zh.pdf?v=1" target="_blank" rel="noopener" title="NVIDIA 培训课程目录（2026 年 10 月，中文译本，译自官方英文目录）">官方课程目录PDF</a>'
-        '<a class="pdf-link" href="downloads/nvidia-training-system-overview-zh.pdf?v=1" target="_blank" rel="noopener" title="DLI 与 Academy 课程体系解读：平台背景、课程类型对比、15 条认证路径分类（2026 年 12 月整理）">课程体系 PDF</a>'
+        '<a class="pdf-link" href="downloads/nvidia-training-system-overview-zh.pdf?v=2" target="_blank" rel="noopener" title="DLI 与 Academy 课程体系解读：平台背景、课程类型对比、官方目录分类对应、15 条认证路径分类（2026 年 12 月整理）">课程体系 PDF</a>'
         '<span class="mono">LEARNING PATHS</span></div></div>'
         % (cert_levels.get('助理级认证', 0), cert_levels.get('专业级认证', 0), training_total)
     )
@@ -998,7 +998,7 @@ def build_readme(data, extras, lp):
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `downloads/nvidia-training-course-catalog.pdf` — NVIDIA 官方培训课程目录（2026 年 10 月，英文，23 页；页面不再挂链接，仅作存档与译文依据）
 - `downloads/nvidia-training-course-catalog-zh.pdf` — 上述课程目录的中文译本（24 页，89 个条目全译，含译注；以英文原版为准）
-- `downloads/nvidia-training-system-overview-zh.pdf` — 课程体系解读（DLI 与 Academy 的背景与课程类型对比、15 条认证路径按备考课程平台分类；2026-12 整理）
+- `downloads/nvidia-training-system-overview-zh.pdf` — 课程体系解读（DLI 与 Academy 的背景与课程类型对比、官方课程目录分类与平台对应、15 条认证路径按备考课程平台分类；2026-12 整理）
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `data/extra_courses.json` — 目录外课程数据（%d 门，含官方中文与英文摘译说明）
 - `data/extra_details.json` — 目录外课程中文正文（课程介绍、目标、主题、大纲、先修要求）

@@ -11,7 +11,7 @@
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `downloads/nvidia-training-course-catalog.pdf` — NVIDIA 官方培训课程目录（2026 年 10 月，英文，23 页；页面不再挂链接，仅作存档与译文依据）
 - `downloads/nvidia-training-course-catalog-zh.pdf` — 上述课程目录的中文译本（24 页，89 个条目全译，含译注；以英文原版为准）
-- `downloads/nvidia-training-system-overview-zh.pdf` — 课程体系解读（DLI 与 Academy 的背景与课程类型对比、15 条认证路径按备考课程平台分类；2026-12 整理）
+- `downloads/nvidia-training-system-overview-zh.pdf` — 课程体系解读（DLI 与 Academy 的背景与课程类型对比、官方课程目录分类与平台对应、15 条认证路径按备考课程平台分类；2026-12 整理）
 - `data/courses.json` — 官方目录课程数据（由 `tools/build_data.py` 从官方数据构建）
 - `data/extra_courses.json` — 目录外课程数据（69 门，含官方中文与英文摘译说明）
 - `data/extra_details.json` — 目录外课程中文正文（课程介绍、目标、主题、大纲、先修要求）
