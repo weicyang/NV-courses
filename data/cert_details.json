@@ -9,6 +9,21 @@
   "NCA-GENL": {
    "name": "NVIDIA 认证助理——生成式 AI 大语言模型",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: Generative AI LLMs",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "GENL",
+      "en": "Generative AI LLMs",
+      "zh": "生成式 AI 与大语言模型"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
    "updated": "2026-10-30",
    "desc": "入门级认证，验证使用 NVIDIA 解决方案开发、集成和维护生成式 AI 与大语言模型（LLM）驱动的 AI 应用所需的基础概念。",
@@ -302,6 +317,21 @@
   "NCA-GENM": {
    "name": "NVIDIA 认证助理——生成式 AI 多模态",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: Generative AI Multimodal",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "GENM",
+      "en": "Generative AI Multimodal",
+      "zh": "生成式 AI 多模态"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-multimodal-associate/",
    "updated": "2026-10-30",
    "desc": "入门级认证，验证设计、实现和管理能够跨文本、图像、音频模态合成与解释数据的 AI 系统所需的基础技能。考试为在线远程监考，限时 60 分钟。",
@@ -686,6 +716,21 @@
   "NCA-AMAD": {
    "name": "NVIDIA 认证助理——AI 模型与应用开发",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: AI Model and Application Development",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "AMAD",
+      "en": "AI Model and Application Development",
+      "zh": "AI 模型与应用开发"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-model-application-development-associate/",
    "updated": "2026-12-07",
    "desc": "验证在 NVIDIA 平台上构建、定制和部署 AI 模型与应用所需的基础技能，覆盖 AI 应用全生命周期：选择与定制模型、构建检索与数据管线、优化推理、使用 NVIDIA AI 软件部署，以及在生产环境中评估和改进系统；还涵盖代理式系统（智能体如何规划、使用工具与协调）以及部署所需的规模估算与配置决策。",
@@ -1317,6 +1362,21 @@
   "NCA-AIIO": {
    "name": "NVIDIA 认证助理——AI 基础设施与运维",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: AI Infrastructure and Operations",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "AIIO",
+      "en": "AI Infrastructure and Operations",
+      "zh": "AI 基础设施与运维"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
    "updated": "2026-11-03",
    "desc": "入门级认证，验证与基础设施和运维相关的 AI 计算基础概念。考试为在线远程监考，共 50 题，限时 60 分钟。",
@@ -1509,6 +1569,21 @@
   "NCA-ADS": {
    "name": "NVIDIA 认证助理——加速数据科学",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: Accelerated Data Science",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "ADS",
+      "en": "Accelerated Data Science",
+      "zh": "加速数据科学"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-associate/",
    "updated": "2026-10-30",
    "desc": "入门级认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，50–60 题，限时 60 分钟。",
@@ -1600,6 +1675,21 @@
   "NCA-OFW": {
    "name": "NVIDIA 认证助理——OpenUSD 基础与工作流",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: OpenUSD Foundations and Workflows",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "OFW",
+      "en": "OpenUSD Foundations and Workflows",
+      "zh": "OpenUSD 基础与工作流"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/openusd-foundations-workflows-associate/",
    "updated": "2026-11-26",
    "desc": "助理级认证，验证对 OpenUSD 概念的理解，以及将其应用于工作流设计与管线规划的能力；面向与技术团队协作设计 OpenUSD 解决方案的领域专家和工作流专员。",
@@ -1911,6 +2001,21 @@
   "NCA-APC": {
    "name": "NVIDIA 认证助理——AI 电力与散热",
    "level": "助理级",
+   "en": {
+    "name": "NVIDIA-Certified Associate: AI Power and Cooling",
+    "parts": [
+     {
+      "code": "NCA",
+      "en": "NVIDIA-Certified Associate",
+      "zh": "NVIDIA 认证助理（助理级）"
+     },
+     {
+      "code": "APC",
+      "en": "AI Power and Cooling",
+      "zh": "AI 供电与散热"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-power-and-cooling-associate/",
    "updated": "2026-11-26",
    "desc": "入门级认证，验证对支撑 AI 数据中心与 AI 工厂的电力、散热和机械系统的基础理解，特别强调安全、有效的跨工种协作。",
@@ -2133,6 +2238,21 @@
   "NCP-GENL": {
    "name": "NVIDIA 认证专业人士——生成式 AI 大语言模型",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: Generative AI LLMs",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "GENL",
+      "en": "Generative AI LLMs",
+      "zh": "生成式 AI 与大语言模型"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/",
    "updated": "2026-10-30",
    "desc": "专业级（中级）认证，验证设计、训练和微调前沿 LLM 的能力，运用高级分布式训练技术与优化策略交付高性能 AI 解决方案。考试为在线远程监考，60–70 题，限时 120 分钟。",
@@ -2239,6 +2359,21 @@
   "NCP-AAI": {
    "name": "NVIDIA 认证专业人士——代理式 AI",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: Agentic AI",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "AAI",
+      "en": "Agentic AI",
+      "zh": "代理式 AI（智能体）"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/",
    "updated": "2026-10-30",
    "desc": "专业级（中级）认证，验证架构、开发、部署和治理高级代理式 AI 解决方案的能力，重点关注多智能体交互、分布式推理、可扩展性与伦理保障。考试为在线远程监考，60–70 题，限时 120 分钟。",
@@ -2345,6 +2480,21 @@
   "NCP-AII": {
    "name": "NVIDIA 认证专业人士——AI 基础设施",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: AI Infrastructure",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "AII",
+      "en": "AI Infrastructure",
+      "zh": "AI 基础设施"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-professional/",
    "updated": "2026-12-09",
    "desc": "专业级（中级）认证，验证部署、配置和验证高级 NVIDIA AI 基础设施的能力。",
@@ -2791,6 +2941,21 @@
   "NCP-AIO": {
    "name": "NVIDIA 认证专业人士——AI 运维",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: AI Operations",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "AIO",
+      "en": "AI Operations",
+      "zh": "AI 运维"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
    "updated": "2026-10-16",
    "desc": "专业级（中级）认证，验证监控、排障和优化 NVIDIA AI 基础设施的能力。考试为在线远程监考，含 30 道选择题与 3 个动手实验，限时 120 分钟。",
@@ -3055,6 +3220,21 @@
   "NCP-AIN": {
    "name": "NVIDIA 认证专业人士——AI 网络",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: AI Networking",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "AIN",
+      "en": "AI Networking",
+      "zh": "AI 网络"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-networking-professional/",
    "updated": "2026-12-07",
    "desc": "专业级（中级）认证，验证部署和配置基于 NVIDIA 先进网络技术环境的专业能力。",
@@ -3606,6 +3786,21 @@
   "NCP-ARI": {
    "name": "NVIDIA 认证专业人士——AI 机架与互连",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: AI Rack and Interconnect",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "ARI",
+      "en": "AI Rack and Interconnect",
+      "zh": "AI 机架与互连"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/ai-rack-and-interconnect-professional/",
    "updated": "2026-12-10",
    "desc": "专业级（中级）认证，验证部署高密度 AI 基础设施的专业能力，覆盖高密度布线、机架准备、液冷互连/歧管与直流母线供电、安全标准及安装排障，确保数据中心环境为 NVIDIA 平台的峰值性能做好优化。",
@@ -3895,6 +4090,21 @@
   "NCP-ADS": {
    "name": "NVIDIA 认证专业人士——加速数据科学",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: Accelerated Data Science",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "ADS",
+      "en": "Accelerated Data Science",
+      "zh": "加速数据科学"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/",
    "updated": "2026-10-30",
    "desc": "专业级（中级）认证，验证利用 GPU 加速工具与库开展数据科学工作流的熟练程度。考试为在线远程监考，60–70 题，限时 120 分钟。",
@@ -3972,6 +4182,21 @@
   "NCP-OUSD": {
    "name": "NVIDIA 认证专业人士——OpenUSD 开发",
    "level": "专业级",
+   "en": {
+    "name": "NVIDIA-Certified Professional: OpenUSD Development",
+    "parts": [
+     {
+      "code": "NCP",
+      "en": "NVIDIA-Certified Professional",
+      "zh": "NVIDIA 认证专业人士（专业级）"
+     },
+     {
+      "code": "OUSD",
+      "en": "OpenUSD Development",
+      "zh": "OpenUSD 开发"
+     }
+    ]
+   },
    "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
    "updated": "2026-10-30",
    "desc": "专业级（中级）认证，验证使用 OpenUSD 构建、维护和优化 3D 内容创作管线的能力。考试为在线远程监考，60–70 题，限时 120 分钟。",

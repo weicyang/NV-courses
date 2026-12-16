@@ -193,8 +193,8 @@ def page_shell(title, desc, body, root, body_style=''):
         + EARLY_THEME +
         '\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
         '<title>%s</title>\n<meta name="description" content="%s">\n'
-        '<link rel="icon" href="%s">\n<link rel="stylesheet" href="%s%s/site.css">\n</head>\n'
-        '<body%s>\n%s\n<script src="%s%s/site.js?v=4"></script>\n</body>\n</html>\n'
+        '<link rel="icon" href="%s">\n<link rel="stylesheet" href="%s%s/site.css?v=6">\n</head>\n'
+        '<body%s>\n%s\n<script src="%s%s/site.js?v=6"></script>\n</body>\n</html>\n'
     ) % (esc(title), esc(desc), FAVICON, root, ASSETS, (' style="%s"' % body_style) if body_style else '',
          body, root, ASSETS)
 
@@ -370,13 +370,17 @@ def lp_path_html(path, index):
                 upcoming)
             resolved += n
             missing += miss
-            head = '<h5>%s</h5>' % esc(sub['name'])
             if sub.get('exam'):
                 parts = sub['exam'].split(' · ')
+                head = ('<h5><button class="lp-name" type="button" data-cert="%s" '
+                        'aria-haspopup="dialog" title="查看 %s 认证详情">%s</button></h5>'
+                        % (esc(parts[0]), esc(parts[0]), esc(sub['name'])))
                 label = parts[0] + (' · ' + parts[-1] if len(parts) > 1 else '')
                 head += ('<button class="lp-exam" type="button" data-cert="%s" '
                          'aria-haspopup="dialog" title="查看 %s 认证详情">%s ⓘ</button>'
                          % (esc(parts[0]), esc(parts[0]), esc(label)))
+            else:
+                head = '<h5>%s</h5>' % esc(sub['name'])
             if sub.get('platform'):
                 head += platform_badge(sub['platform'])
             if upcoming:
@@ -993,7 +997,7 @@ def build_readme(data, extras, lp):
 
 - `index.html` — 首页：DLI 学习路径、课程分类导航、搜索筛选、全部课程、选课路线、目录外课程（按类型子标签切换）、数据说明，并可导出课程清单 Excel
 - `data/learning_paths.json` — NVIDIA 官网认证学习路径（助理级 / 专业级）与按主题划分的培训路径、课程编号清单及 Academy 官方外链，DLI 课程构建时映射到本站课程详情页
-- `data/cert_details.json` — 15 项认证的中文详情（考试时长 / 价格 / 题量 / 语言 / 建议基础 / 适合人群 / 考点权重与逐考点知识范围 / 推荐培训与延伸阅读链接 / 有效期），整理摘译自 NVIDIA 官方英文认证页；首页点击认证价格按钮弹出可拖拽详情面板
+- `data/cert_details.json` — 15 项认证的中文详情（英文名释义 / 考试时长 / 价格 / 题量 / 语言 / 建议基础 / 适合人群 / 考点权重与逐考点知识范围 / 推荐培训与延伸阅读链接 / 有效期），整理摘译自 NVIDIA 官方英文认证页；首页点击路径名称或认证价格按钮弹出可拖拽详情面板
 - `courses/<code>.html` — 课程详情页（课程介绍 / 学习目标 / 主题 / 大纲 / 先修要求 / 版本与官方链接 / 来源说明），官方目录课程与目录外课程各有一页；页头附 NVIDIA 官方课程页链接（简中 / 英文 / 繁体）
 - `downloads/nv-dli-courses.xlsx` — 课程清单 Excel：分类、简介、本站详情页与 NVIDIA 官方页双链接
 - `downloads/nvidia-training-course-catalog.pdf` — NVIDIA 官方培训课程目录（2026 年 10 月，英文，23 页；页面不再挂链接，仅作存档与译文依据）

@@ -173,6 +173,7 @@
     body.textContent = '';
     titleEl.textContent = c.name;
     codeEl.textContent = code + ' · ' + c.level;
+    if (c.en) body.appendChild(el('p', 'modal-en-name', c.en.name));
     body.appendChild(el('p', 'modal-desc', c.desc));
 
     var grid = el('div', 'modal-grid');
